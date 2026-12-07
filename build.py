@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).parent
 SITE = "Philosophy and Knowledge"
 BY = "by Javed Alam"
 ESSAYS = [
- ("selfhood-myth-meaning", "selfhood", "1. Selfhood, myth, and meaning", "Jung, Pirsig, Campbell, Shah, Nietzsche, Iqbal, and the examined life."),
+ ("selfhood-myth-meaning", "selfhood", "1. Selfhood, myth, and meaning", "Jung, Pirsig, Campbell, Shah, Nietzsche, Iqbal, Camus, Sartre, and the examined life."),
  ("knowledge-language-reality", "language", "2. Knowledge, language, and reality", "Maps and territories: Sapir and Whorf, Korzybski, Lakoff and Johnson, Merlin Donald."),
  ("reason-revelation-experience", "reason", "3. Reason, revelation, and direct experience", "What a translation imports: rūḥ, nafs, psyche, prāṇa, qi; Iqbal's khudi; Vivekananda and Rajneesh on attention and breath."),
  ("mathematics-physical-reality", "math", "4. Mathematics and physical reality", "Poincaré, Hilbert, Gödel, Schrödinger's equation, Shannon, chaos, and simple rules."),
@@ -31,6 +31,8 @@ THINKERS = {
   ("Idries Shah", "shah"),
   ("Friedrich Nietzsche", "nietzsche-iqbal"),
   ("Muhammad Iqbal", "nietzsche-iqbal"),
+  ("Albert Camus", "camus"),
+  ("Jean-Paul Sartre", "sartre"),
   ("Robert M. Pirsig", "pirsig"),
   ("Arthur Schopenhauer", "schopenhauer"),
   ("G. I. Gurdjieff", "gurdjieff"),
