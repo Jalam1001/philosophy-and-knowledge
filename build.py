@@ -157,15 +157,12 @@ def page(slug, title, desc, body, bodyclass=""):
         nxt = f'<a href="{ESSAYS[i+1][0]}.html">{ESSAYS[i+1][2]} →</a>' if i<len(ESSAYS)-1 else '<a href="thinkers.html">Thinker index →</a>'
         pager = f'<nav class="pager" aria-label="Essay navigation">{prev}{nxt}</nav>'
     cls = f' class="{bodyclass}"' if bodyclass else ""
-    listen_btns = ""
-    listen_script = ""
-    if slug == "index":
-        listen_btns = (
-            '<div class="bar-actions">'
-            '<button type="button" class="listen" id="listen" hidden aria-label="Listen to this page" aria-pressed="false">Listen</button>'
-            '<button type="button" class="listen-stop" id="listen-stop" hidden aria-label="Stop reading">Stop</button>'
-            )
-        listen_script = '<script src="listen.js" defer></script>\n'
+    listen_btns = (
+        '<div class="bar-actions">'
+        '<button type="button" class="listen" id="listen" hidden aria-label="Listen to this page" aria-pressed="false">Listen</button>'
+        '<button type="button" class="listen-stop" id="listen-stop" hidden aria-label="Stop reading">Stop</button>'
+        )
+    listen_script = '<script src="listen.js" defer></script>\n'
     chrome = ""
     tail = ""
     if slug in slugs or slug in ("thinkers", "readings"):
@@ -193,7 +190,7 @@ def page(slug, title, desc, body, bodyclass=""):
 <a class="brand" href="index.html">{SITE}<span>{BY}</span></a>
 {listen_btns}<details class="menu"><summary aria-label="Open contents menu">Contents ▾</summary><nav aria-label="Site">
 {nav(slug)}
-</nav></details>{"" if slug != "index" else "</div>"}
+</nav></details></div>
 </div></header>
 <main id="top">
 {body}

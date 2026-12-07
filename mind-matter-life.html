@@ -17,7 +17,7 @@
 <a class="to-top" href="#top">Top</a>
 <header class="site"><div class="bar">
 <a class="brand" href="index.html">Philosophy and Knowledge<span>by Javed Alam</span></a>
-<details class="menu"><summary aria-label="Open contents menu">Contents ▾</summary><nav aria-label="Site">
+<div class="bar-actions"><button type="button" class="listen" id="listen" hidden aria-label="Listen to this page" aria-pressed="false">Listen</button><button type="button" class="listen-stop" id="listen-stop" hidden aria-label="Stop reading">Stop</button><details class="menu"><summary aria-label="Open contents menu">Contents ▾</summary><nav aria-label="Site">
 <a href="index.html">Home</a>
 <hr>
 <a class="e-selfhood" href="selfhood-myth-meaning.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.4c-3.9 0-7 3.1-7 7.5 0 3.5 1.7 6.6 3.7 8.3.9.8 2.3 1.4 3.3 1.4s2.4-.6 3.3-1.4c2-1.7 3.7-4.8 3.7-8.3 0-4.4-3.1-7.5-7-7.5z"/>
@@ -40,7 +40,7 @@
 <a href="index.html#by-question">Enter by a question</a>
 <a href="thinkers.html">Thinker index</a>
 <a href="readings.html">Suggested readings</a>
-</nav></details>
+</nav></details></div>
 </div></header>
 <main id="top">
 <header class="essay-band"><svg class="watermark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.4 12.15c.15-1.55 1.55-2.05 2.45-1.25 1.25 1.15.55 3.4-1.3 4.2-2.55 1.15-5.15-.85-5.1-3.4.05-3.4 3.15-5.65 6.4-5.15 4.15.65 6.9 4.25 6.35 8.35C20.5 19.4 16 22.6 11.1 21.95"/></svg><div class="essay-head"><p class="kicker">Essay 6</p>
@@ -273,6 +273,7 @@
 <footer class="site"><div>
 <p>Philosophy and Knowledge by Javed Alam · First edition, December 2026 · <a href="https://jalam1001.github.io/bio/">About the author</a> · <a href="thinkers.html">Thinker index</a> · <a href="readings.html">Readings</a> · <a href="#top">Back to top</a></p>
 </div></footer>
+<script src="listen.js" defer></script>
 <script>(()=>{const d=document.querySelector(".essay-nav details");if(!d)return;d.addEventListener("click",e=>{if(e.target.closest("a"))d.removeAttribute("open")});})();</script>
 </body>
 </html>
