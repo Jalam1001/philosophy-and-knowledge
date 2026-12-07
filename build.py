@@ -63,7 +63,8 @@ def page(slug, title, desc, body):
 '''
 
 def strip_ids(html):
-    return re.sub(r'\s id="[^"]*"', '', html)
+    html = re.sub(r'<h2[^>]*>Suggested readings</h2>', '', html)
+    return re.sub(r'\sid="[^"]*"', '', html)
 
 def main():
     descs = {s: d for s, _, d in ESSAYS}
