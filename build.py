@@ -5,34 +5,64 @@ ROOT = pathlib.Path(__file__).parent
 SITE = "Philosophy and Knowledge"
 BY = "by Javed Alam"
 ESSAYS = [
- ("selfhood-myth-meaning", "1. Selfhood, myth, and meaning", "Jung, Pirsig, Campbell, Shah, Nietzsche, Iqbal, and the examined life."),
- ("knowledge-language-reality", "2. Knowledge, language, and reality", "Maps and territories: Sapir and Whorf, Korzybski, Lakoff and Johnson, Merlin Donald."),
- ("reason-revelation-experience", "3. Reason, revelation, and direct experience", "What a translation imports: rūḥ, nafs, psyche, prāṇa, qi; Iqbal's khudi and the Light Verse."),
- ("mathematics-physical-reality", "4. Mathematics and physical reality", "Poincaré, Hilbert, Gödel, Schrödinger's equation, Shannon, chaos, and simple rules."),
- ("pattern-form-wholeness", "5. Pattern, form, and wholeness", "Alexander's carpets, naqsh and remembrance, and three ways of seeing one carpet."),
- ("mind-matter-life", "6. Mind, matter, and life", "Bucke's cosmic consciousness, Donald on evolution, Schrödinger, Spinoza, Chalmers."),
+ ("selfhood-myth-meaning", "selfhood", "1. Selfhood, myth, and meaning", "Jung, Pirsig, Campbell, Shah, Nietzsche, Iqbal, and the examined life."),
+ ("knowledge-language-reality", "language", "2. Knowledge, language, and reality", "Maps and territories: Sapir and Whorf, Korzybski, Lakoff and Johnson, Merlin Donald."),
+ ("reason-revelation-experience", "reason", "3. Reason, revelation, and direct experience", "What a translation imports: rūḥ, nafs, psyche, prāṇa, qi; Iqbal's khudi and the Light Verse."),
+ ("mathematics-physical-reality", "math", "4. Mathematics and physical reality", "Poincaré, Hilbert, Gödel, Schrödinger's equation, Shannon, chaos, and simple rules."),
+ ("pattern-form-wholeness", "pattern", "5. Pattern, form, and wholeness", "Alexander's carpets, naqsh and remembrance, and three ways of seeing one carpet."),
+ ("mind-matter-life", "mind", "6. Mind, matter, and life", "Bucke's cosmic consciousness, Donald on evolution, Schrödinger, Spinoza, Chalmers."),
 ]
 OTHER = [("index","Home"),("thinkers","Thinker index"),("readings","Suggested readings")]
+ICONS = {
+    "selfhood": "<path d=\"M12 3.4c-3.9 0-7 3.1-7 7.5 0 3.5 1.7 6.6 3.7 8.3.9.8 2.3 1.4 3.3 1.4s2.4-.6 3.3-1.4c2-1.7 3.7-4.8 3.7-8.3 0-4.4-3.1-7.5-7-7.5z\"/>\n<ellipse cx=\"9.1\" cy=\"10.6\" rx=\"1.55\" ry=\"1.15\"/>\n<ellipse cx=\"14.9\" cy=\"10.6\" rx=\"1.55\" ry=\"1.15\"/>\n<path d=\"M12 11.1v2.6\"/>\n<path d=\"M10.2 16.15h3.6\"/>",
+    "language": "<path d=\"M4 6.4 9.2 4.2l5.6 2.2L20 4.2v13.4l-5.2 2.2-5.6-2.2L4 19.8z\"/>\n<path d=\"M9.2 4.3v13.3M14.8 6.4v13.4\"/>\n<circle cx=\"12\" cy=\"12.2\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>",
+    "reason": "<path d=\"M5.2 21V11.2C5.2 7 8.1 3.3 12 3.3s6.8 3.7 6.8 7.9V21\"/>\n<path d=\"M12 8.1c-1.85 1.45-2.75 2.85-2.75 4.45 0 1.85 2.75 2.65 2.75 2.65s2.75-.8 2.75-2.65c0-1.6-.9-3-2.75-4.45z\"/>\n<path d=\"M12 15.2v3.2M10.3 18.4h3.4\"/>",
+    "math": "<path d=\"M18.6 5H6.1l7.4 7.1L6.1 19.2h12.5\"/>",
+    "pattern": "<path d=\"M8.2 8.2h7.6v7.6H8.2z\"/>\n<path d=\"M12 4.6 19.4 12 12 19.4 4.6 12z\"/>\n<circle cx=\"12\" cy=\"12\" r=\"2.1\"/>",
+    "mind": "<path d=\"M12.4 12.15c.15-1.55 1.55-2.05 2.45-1.25 1.25 1.15.55 3.4-1.3 4.2-2.55 1.15-5.15-.85-5.1-3.4.05-3.4 3.15-5.65 6.4-5.15 4.15.65 6.9 4.25 6.35 8.35C20.5 19.4 16 22.6 11.1 21.95\"/>",
+}
+
+def icon(key, cls="icon"):
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            f'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+            f'{ICONS[key]}</svg>')
+
 
 def nav(current):
     items = [f'<a href="index.html"{" aria-current=page" if current=="index" else ""}>Home</a>', "<hr>"]
-    for slug, title, _ in ESSAYS:
-        items.append(f'<a href="{slug}.html"{" aria-current=page" if current==slug else ""}>{title}</a>')
+    for slug, key, title, _ in ESSAYS:
+        cur = " aria-current=page" if current==slug else ""
+        items.append(f'<a class="e-{key}" href="{slug}.html"{cur}>{icon(key)}{title}</a>')
     items.append("<hr>")
     items.append(f'<a href="index.html#by-question">Enter by a question</a>')
     items.append(f'<a href="thinkers.html"{" aria-current=page" if current=="thinkers" else ""}>Thinker index</a>')
     items.append(f'<a href="readings.html"{" aria-current=page" if current=="readings" else ""}>Suggested readings</a>')
     return "\n".join(items)
 
-def page(slug, title, desc, body):
+def wrap_essay_band(body, key):
+    m = re.search(r'(<p class="kicker">.*?</p>\s*<h1>.*?</h1>\s*<p class="question">.*?</p>)', body, re.S)
+    if not m:
+        raise SystemExit(f"essay band wrap failed for {key}")
+    wrapped = f'<header class="essay-band">{icon(key, "watermark")}<div class="essay-head">{m.group(1)}</div></header>'
+    return body[:m.start()] + wrapped + body[m.end():]
+
+def inject_card_icons(body):
+    for slug, key, _, _ in ESSAYS:
+        tag = f'<li class="e-{key}">'
+        if tag in body:
+            body = body.replace(tag, tag + icon(key), 1)
+    return body
+
+def page(slug, title, desc, body, bodyclass=""):
     full = SITE + " " + BY if slug=="index" else f"{title} · {SITE}"
     pager = ""
     slugs = [e[0] for e in ESSAYS]
     if slug in slugs:
         i = slugs.index(slug)
-        prev = f'<a href="{ESSAYS[i-1][0]}.html">← {ESSAYS[i-1][1]}</a>' if i>0 else '<a href="index.html">← Home</a>'
-        nxt = f'<a href="{ESSAYS[i+1][0]}.html">{ESSAYS[i+1][1]} →</a>' if i<len(ESSAYS)-1 else '<a href="thinkers.html">Thinker index →</a>'
+        prev = f'<a href="{ESSAYS[i-1][0]}.html">← {ESSAYS[i-1][2]}</a>' if i>0 else '<a href="index.html">← Home</a>'
+        nxt = f'<a href="{ESSAYS[i+1][0]}.html">{ESSAYS[i+1][2]} →</a>' if i<len(ESSAYS)-1 else '<a href="thinkers.html">Thinker index →</a>'
         pager = f'<nav class="pager" aria-label="Essay navigation">{prev}{nxt}</nav>'
+    cls = f' class="{bodyclass}"' if bodyclass else ""
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -42,9 +72,12 @@ def page(slug, title, desc, body):
 <meta name="description" content="{desc}">
 <meta name="author" content="Javed Alam">
 <meta name="theme-color" content="#fff8ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body{cls}>
 <header class="site"><div class="bar">
 <a class="brand" href="index.html">{SITE}<span>{BY}</span></a>
 <details class="menu"><summary aria-label="Open contents menu">Contents ▾</summary><nav aria-label="Site">
@@ -67,12 +100,11 @@ def strip_ids(html):
     return re.sub(r'\sid="[^"]*"', '', html)
 
 def main():
-    descs = {s: d for s, _, d in ESSAYS}
-    titles = {s: t for s, t, _ in ESSAYS}
     readings_parts = []
-    for slug, title, desc in ESSAYS:
+    for slug, key, title, desc in ESSAYS:
         body = (ROOT/"src"/f"{slug}.html").read_text()
-        (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body))
+        body = wrap_essay_band(body, key)
+        (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body, f"essay e-{key}"))
         m = re.search(r'<!--READINGS-->(.*?)<!--/READINGS-->', body, re.S)
         if m:
             readings_parts.append(f'<h2 id="r-{slug}"><a href="{slug}.html">{title}</a></h2>\n' + strip_ids(m.group(1)))
@@ -82,10 +114,13 @@ def main():
             body = intro + "\n".join(readings_parts)
         else:
             body = (ROOT/"src"/f"{slug}.html").read_text()
+        if slug == "index":
+            body = inject_card_icons(body)
         d = {"index":"A personal philosophy repository: six connected essays on selfhood, language, revelation, mathematics, pattern, and consciousness, with a thinker index.",
              "thinkers":"Index of thinkers, linked to the passages where each appears.",
              "readings":"Suggested readings for each essay, with the question each helps answer."}[slug]
-        (ROOT/f"{slug}.html").write_text(page(slug, title, d, body))
+        bclass = {"index":"home","thinkers":"thinkers-page","readings":"readings-page"}[slug]
+        (ROOT/f"{slug}.html").write_text(page(slug, title, d, body, bclass))
     p404 = page("404","Page not found","Page not found",'<h1>Page not found</h1><p>That page does not exist. Try the <a href="index.html">home page</a> or the <a href="thinkers.html">thinker index</a>.</p>')
     (ROOT/"404.html").write_text(p404.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<base href="/philosophy-and-knowledge/">'))
     print("built")
