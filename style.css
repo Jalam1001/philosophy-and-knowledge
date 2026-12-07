@@ -260,3 +260,20 @@ figure.ill .credit{display:block;font-size:.8rem}
   .hero-bg{opacity:.12}
   a.to-top,details.menu nav,.essay-nav ol{box-shadow:0 6px 20px rgba(0,0,0,.45)}
 }
+
+
+/* Listen (read-aloud) — home page only */
+.bar-actions{display:flex;align-items:center;gap:.45rem;flex-shrink:0}
+button.listen,button.listen-stop{
+  font-family:var(--sans);font-size:.95rem;font-weight:500;line-height:1;color:var(--ink);
+  cursor:pointer;padding:.55rem .9rem;border:1px solid var(--rule);border-radius:6px;
+  background:var(--surface);min-height:44px;min-width:44px;
+  display:inline-flex;align-items:center;justify-content:center}
+button.listen[aria-pressed="true"],
+button.listen:hover,button.listen:focus-visible,
+button.listen-stop:hover,button.listen-stop:focus-visible{background:var(--box)}
+button.listen:focus-visible,button.listen-stop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.listen[hidden],button.listen-stop[hidden]{display:none}
+@media (prefers-color-scheme: dark){
+  button.listen,button.listen-stop{box-shadow:none}
+}
