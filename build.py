@@ -22,6 +22,64 @@ ICONS = {
     "mind": "<path d=\"M12.4 12.15c.15-1.55 1.55-2.05 2.45-1.25 1.25 1.15.55 3.4-1.3 4.2-2.55 1.15-5.15-.85-5.1-3.4.05-3.4 3.15-5.65 6.4-5.15 4.15.65 6.9 4.25 6.35 8.35C20.5 19.4 16 22.6 11.1 21.95\"/>",
 }
 
+
+# Main thinkers in each essay, linked to an existing section anchor.
+THINKERS = {
+ "selfhood-myth-meaning": [
+  ("Carl Jung", "jung"),
+  ("Joseph Campbell", "campbell"),
+  ("Idries Shah", "shah"),
+  ("Friedrich Nietzsche", "nietzsche-iqbal"),
+  ("Muhammad Iqbal", "nietzsche-iqbal"),
+  ("Robert M. Pirsig", "pirsig"),
+  ("Arthur Schopenhauer", "schopenhauer"),
+  ("G. I. Gurdjieff", "gurdjieff"),
+  ("P. D. Ouspensky", "ouspensky"),
+ ],
+ "knowledge-language-reality": [
+  ("Ludwig Wittgenstein", "wittgenstein"),
+  ("Immanuel Kant", "wittgenstein"),
+  ("Edward Sapir and Benjamin Lee Whorf", "sapir-whorf"),
+  ("Alfred Korzybski", "korzybski"),
+  ("Carlos Castaneda", "castaneda"),
+  ("George Lakoff and Mark Johnson", "lakoff-johnson"),
+  ("Merlin Donald", "donald"),
+ ],
+ "reason-revelation-experience": [
+  ("Ibn Sina", "ibn-sina"),
+  ("Al-Ghazali", "ghazali"),
+  ("Ibn ʿArabi", "ibn-arabi"),
+  ("Rumi", "rumi"),
+  ("Laozi", "laozi"),
+  ("Seyyed Hossein Nasr", "nasr"),
+  ("Muhammad Iqbal", "iqbal"),
+ ],
+ "mathematics-physical-reality": [
+  ("Henri Poincaré", "poincare"),
+  ("David Hilbert", "hilbert"),
+  ("Kurt Gödel", "godel"),
+  ("Erwin Schrödinger", "schrodinger"),
+  ("Claude Shannon", "shannon"),
+  ("Mitchell Feigenbaum", "feigenbaum"),
+  ("Stephen Wolfram", "wolfram"),
+ ],
+ "pattern-form-wholeness": [
+  ("Christopher Alexander", "alexander"),
+  ("Robert M. Pirsig", "three-readings"),
+  ("Carl Jung", "three-readings"),
+  ("Michael Levin", "levin"),
+ ],
+ "mind-matter-life": [
+  ("Richard Maurice Bucke", "bucke"),
+  ("Merlin Donald", "bucke-donald"),
+  ("James H. Austin", "austin"),
+  ("Erwin Schrödinger", "schrodinger-life"),
+  ("Baruch Spinoza", "spinoza"),
+  ("Albert Einstein", "spinoza"),
+  ("David Chalmers", "chalmers"),
+ ],
+}
+
 def icon(key, cls="icon"):
     return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
             f'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
@@ -38,6 +96,38 @@ def nav(current):
     items.append(f'<a href="thinkers.html"{" aria-current=page" if current=="thinkers" else ""}>Thinker index</a>')
     items.append(f'<a href="readings.html"{" aria-current=page" if current=="readings" else ""}>Suggested readings</a>')
     return "\n".join(items)
+
+
+def inject_sticky_toc(body):
+    m = re.search(r'<div class="toc">.*?<ol>(.*?)</ol>', body, re.S)
+    if not m:
+        raise SystemExit("toc ol missing")
+    ol = m.group(1).strip()
+    nav = (
+        '<nav class="essay-nav" aria-label="Essay sections">'
+        '<div class="essay-nav-inner"><details>'
+        '<summary>In this essay</summary>'
+        f'<ol>{ol}</ol>'
+        '</details></div></nav>\n'
+    )
+    close = "</header>"
+    i = body.find(close)
+    if i < 0:
+        raise SystemExit("essay-band header missing")
+    return body[: i + len(close)] + "\n" + nav + body[i + len(close) :]
+
+def inject_cast(body, slug):
+    people = THINKERS[slug]
+    items = "".join(f'<li><a href="#{a}">{name}</a></li>' for name, a in people)
+    panel = (
+        '<aside class="cast" aria-labelledby="cast-h">'
+        '<p class="tag" id="cast-h">Thinkers in this essay</p>'
+        f'<ul>{items}</ul></aside>\n'
+    )
+    m = re.search(r'<div class="toc">.*?</div>', body, re.S)
+    if not m:
+        raise SystemExit(f"toc missing for {slug}")
+    return body[: m.end()] + "\n" + panel + body[m.end() :]
 
 def wrap_essay_band(body, key):
     m = re.search(r'(<p class="kicker">.*?</p>\s*<h1>.*?</h1>\s*<p class="question">.*?</p>)', body, re.S)
@@ -63,6 +153,14 @@ def page(slug, title, desc, body, bodyclass=""):
         nxt = f'<a href="{ESSAYS[i+1][0]}.html">{ESSAYS[i+1][2]} →</a>' if i<len(ESSAYS)-1 else '<a href="thinkers.html">Thinker index →</a>'
         pager = f'<nav class="pager" aria-label="Essay navigation">{prev}{nxt}</nav>'
     cls = f' class="{bodyclass}"' if bodyclass else ""
+    chrome = ""
+    tail = ""
+    if slug in slugs or slug in ("thinkers", "readings"):
+        chrome += '<a class="to-top" href="#top">Top</a>\n'
+    if slug in slugs:
+        chrome = '<div class="progress" aria-hidden="true"></div>\n' + chrome
+        tail += ('<script>(()=>{const d=document.querySelector(".essay-nav details");'
+                 'if(!d)return;d.addEventListener("click",e=>{if(e.target.closest("a"))d.removeAttribute("open")});})();</script>\n')
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -78,7 +176,7 @@ def page(slug, title, desc, body, bodyclass=""):
 <link rel="stylesheet" href="style.css">
 </head>
 <body{cls}>
-<header class="site"><div class="bar">
+{chrome}<header class="site"><div class="bar">
 <a class="brand" href="index.html">{SITE}<span>{BY}</span></a>
 <details class="menu"><summary aria-label="Open contents menu">Contents ▾</summary><nav aria-label="Site">
 {nav(slug)}
@@ -91,7 +189,7 @@ def page(slug, title, desc, body, bodyclass=""):
 <footer class="site"><div>
 <p>{SITE} {BY} · First edition, December 2026 · <a href="https://jalam1001.github.io/bio/">About the author</a> · <a href="thinkers.html">Thinker index</a> · <a href="readings.html">Readings</a> · <a href="#top">Back to top</a></p>
 </div></footer>
-</body>
+{tail}</body>
 </html>
 '''
 
@@ -104,6 +202,8 @@ def main():
     for slug, key, title, desc in ESSAYS:
         body = (ROOT/"src"/f"{slug}.html").read_text()
         body = wrap_essay_band(body, key)
+        body = inject_sticky_toc(body)
+        body = inject_cast(body, slug)
         (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body, f"essay e-{key}"))
         m = re.search(r'<!--READINGS-->(.*?)<!--/READINGS-->', body, re.S)
         if m:
