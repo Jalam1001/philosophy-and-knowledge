@@ -7,7 +7,7 @@ BY = "by Javed Alam"
 ESSAYS = [
  ("selfhood-myth-meaning", "selfhood", "1. Selfhood, myth, and meaning", "Jung, Pirsig, Campbell, Shah, Nietzsche, Iqbal, and the examined life."),
  ("knowledge-language-reality", "language", "2. Knowledge, language, and reality", "Maps and territories: Sapir and Whorf, Korzybski, Lakoff and Johnson, Merlin Donald."),
- ("reason-revelation-experience", "reason", "3. Reason, revelation, and direct experience", "What a translation imports: rūḥ, nafs, psyche, prāṇa, qi; Iqbal's khudi and the Light Verse."),
+ ("reason-revelation-experience", "reason", "3. Reason, revelation, and direct experience", "What a translation imports: rūḥ, nafs, psyche, prāṇa, qi; Iqbal's khudi; Vivekananda and Rajneesh on attention and breath."),
  ("mathematics-physical-reality", "math", "4. Mathematics and physical reality", "Poincaré, Hilbert, Gödel, Schrödinger's equation, Shannon, chaos, and simple rules."),
  ("pattern-form-wholeness", "pattern", "5. Pattern, form, and wholeness", "Alexander's carpets, naqsh and remembrance, and three ways of seeing one carpet."),
  ("mind-matter-life", "mind", "6. Mind, matter, and life", "Bucke's cosmic consciousness, Donald on evolution, Schrödinger, Spinoza, Chalmers."),
@@ -53,6 +53,8 @@ THINKERS = {
   ("Laozi", "laozi"),
   ("Seyyed Hossein Nasr", "nasr"),
   ("Muhammad Iqbal", "iqbal"),
+  ("Swami Vivekananda", "vivekananda"),
+  ("Acharya Rajneesh (Osho)", "rajneesh"),
  ],
  "mathematics-physical-reality": [
   ("Henri Poincaré", "poincare"),
