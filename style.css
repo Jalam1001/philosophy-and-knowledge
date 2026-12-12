@@ -247,6 +247,11 @@ figure.ill{margin:1.5rem 0 1.7rem;max-width:20rem}
 figure.ill.wide{max-width:28rem}
 figure.ill img{display:block;max-width:100%;width:auto;height:auto;max-height:22rem;
   border-radius:4px;border:1px solid var(--rule);background:var(--box)}
+figure.ill.poster{max-width:30rem}
+figure.ill.poster img{max-height:none;width:100%;border-radius:4px}
+figure.ill.poster a{display:block}
+ol.refs li{margin:.9rem 0;overflow-wrap:anywhere}
+ol.refs a{font-size:.92rem}
 figure.ill figcaption{font-family:var(--sans);font-size:.88rem;color:var(--muted);margin-top:.45rem;line-height:1.45}
 figure.ill .cap{display:block;color:var(--ink);margin:0 0 .2rem}
 figure.ill .credit{display:block;font-size:.8rem}

@@ -12,6 +12,10 @@ ESSAYS = [
  ("pattern-form-wholeness", "pattern", "5. Pattern, form, and wholeness", "Alexander's carpets, naqsh and remembrance, and three ways of seeing one carpet."),
  ("mind-matter-life", "mind", "6. Mind, matter, and life", "Bucke's cosmic consciousness, Donald on evolution, Schrödinger, Spinoza, Chalmers."),
 ]
+# Single-thinker essays that sit beside the six numbered essays (not part of their sequence).
+PROFILES = [
+ ("muhammad-iqbal", "selfhood", "Thinker essay: Muhammad Iqbal", "Muhammad Iqbal: From Indian Patriotism to Muslim Nationalism. Nietzsche, the Superman, and the Sufi ideal of human perfection, with Rumi, Ibn Arabi, and Teilhard de Chardin."),
+]
 OTHER = [("index","Home"),("thinkers","Thinker index"),("readings","Suggested readings")]
 ICONS = {
     "selfhood": "<path d=\"M12 3.4c-3.9 0-7 3.1-7 7.5 0 3.5 1.7 6.6 3.7 8.3.9.8 2.3 1.4 3.3 1.4s2.4-.6 3.3-1.4c2-1.7 3.7-4.8 3.7-8.3 0-4.4-3.1-7.5-7-7.5z\"/>\n<ellipse cx=\"9.1\" cy=\"10.6\" rx=\"1.55\" ry=\"1.15\"/>\n<ellipse cx=\"14.9\" cy=\"10.6\" rx=\"1.55\" ry=\"1.15\"/>\n<path d=\"M12 11.1v2.6\"/>\n<path d=\"M10.2 16.15h3.6\"/>",
@@ -73,6 +77,13 @@ THINKERS = {
   ("Carl Jung", "three-readings"),
   ("Michael Levin", "levin"),
  ],
+ "muhammad-iqbal": [
+  ("Muhammad Iqbal", "iqbal-early"),
+  ("Friedrich Nietzsche", "iqbal-nietzsche"),
+  ("Ibn ʿArabi and al-Jili", "insan-al-kamil"),
+  ("Rumi", "iqbal-rumi"),
+  ("Pierre Teilhard de Chardin", "iqbal-teilhard"),
+ ],
  "mind-matter-life": [
   ("Richard Maurice Bucke", "bucke"),
   ("Merlin Donald", "bucke-donald"),
@@ -93,6 +104,9 @@ def icon(key, cls="icon"):
 def nav(current):
     items = [f'<a href="index.html"{" aria-current=page" if current=="index" else ""}>Home</a>', "<hr>"]
     for slug, key, title, _ in ESSAYS:
+        cur = " aria-current=page" if current==slug else ""
+        items.append(f'<a class="e-{key}" href="{slug}.html"{cur}>{icon(key)}{title}</a>')
+    for slug, key, title, _ in PROFILES:
         cur = " aria-current=page" if current==slug else ""
         items.append(f'<a class="e-{key}" href="{slug}.html"{cur}>{icon(key)}{title}</a>')
     items.append("<hr>")
@@ -156,6 +170,10 @@ def page(slug, title, desc, body, bodyclass=""):
         prev = f'<a href="{ESSAYS[i-1][0]}.html">← {ESSAYS[i-1][2]}</a>' if i>0 else '<a href="index.html">← Home</a>'
         nxt = f'<a href="{ESSAYS[i+1][0]}.html">{ESSAYS[i+1][2]} →</a>' if i<len(ESSAYS)-1 else '<a href="thinkers.html">Thinker index →</a>'
         pager = f'<nav class="pager" aria-label="Essay navigation">{prev}{nxt}</nav>'
+    profiles = [p[0] for p in PROFILES]
+    if slug in profiles:
+        pager = ('<nav class="pager" aria-label="Essay navigation">'
+                 '<a href="thinkers.html">← Thinker index</a><a href="readings.html">Suggested readings →</a></nav>')
     cls = f' class="{bodyclass}"' if bodyclass else ""
     listen_btns = (
         '<div class="bar-actions">'
@@ -165,9 +183,9 @@ def page(slug, title, desc, body, bodyclass=""):
     listen_script = '<script src="listen.js" defer></script>\n'
     chrome = ""
     tail = ""
-    if slug in slugs or slug in ("thinkers", "readings"):
+    if slug in slugs or slug in profiles or slug in ("thinkers", "readings"):
         chrome += '<a class="to-top" href="#top">Top</a>\n'
-    if slug in slugs:
+    if slug in slugs or slug in profiles:
         chrome = '<div class="progress" aria-hidden="true"></div>\n' + chrome
         tail += ('<script>(()=>{const d=document.querySelector(".essay-nav details");'
                  'if(!d)return;d.addEventListener("click",e=>{if(e.target.closest("a"))d.removeAttribute("open")});})();</script>\n')
@@ -218,6 +236,12 @@ def main():
         m = re.search(r'<!--READINGS-->(.*?)<!--/READINGS-->', body, re.S)
         if m:
             readings_parts.append(f'<h2 id="r-{slug}"><a href="{slug}.html">{title}</a></h2>\n' + strip_ids(m.group(1)))
+    for slug, key, title, desc in PROFILES:
+        body = (ROOT/"src"/f"{slug}.html").read_text()
+        body = wrap_essay_band(body, key)
+        body = inject_sticky_toc(body)
+        body = inject_cast(body, slug)
+        (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body, f"essay e-{key} profile"))
     for slug, title in OTHER:
         if slug == "readings":
             intro = (ROOT/"src"/"readings.html").read_text()

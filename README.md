@@ -1,6 +1,6 @@
 # Philosophy and Knowledge by Javed Alam
 
-A personal philosophy repository: six connected essays, a thinker index, and suggested readings.
+A personal philosophy repository: six connected essays, a thinker essay on Muhammad Iqbal (`src/muhammad-iqbal.html`, with poster `iqbal-poster.png`), a thinker index, and suggested readings.
 
 Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
