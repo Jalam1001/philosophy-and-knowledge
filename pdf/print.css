@@ -1,0 +1,91 @@
+/* Print stylesheet for the PDF edition (WeasyPrint). Fonts are bundled in pdf/fonts (SIL OFL). */
+@font-face{font-family:"PK Serif";src:url(fonts/SourceSerif4-Regular.ttf);font-weight:400;font-style:normal}
+@font-face{font-family:"PK Serif";src:url(fonts/SourceSerif4-Semibold.ttf);font-weight:600;font-style:normal}
+@font-face{font-family:"PK Serif";src:url(fonts/SourceSerif4-Italic.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:"PK Serif";src:url(fonts/SourceSerif4-SemiboldItalic.ttf);font-weight:600;font-style:italic}
+@font-face{font-family:"PK Sans";src:url(fonts/Inter-Regular.ttf);font-weight:400}
+@font-face{font-family:"PK Sans";src:url(fonts/Inter-SemiBold.ttf);font-weight:600}
+
+@page{size:A4;margin:22mm 20mm 22mm 22mm;
+  @top-center{content:string(chapter);font-family:"PK Sans";font-size:8pt;color:#7a756c}
+  @bottom-center{content:counter(page);font-family:"PK Sans";font-size:8.5pt;color:#5a5854}}
+@page :first{@top-center{content:none}@bottom-center{content:none}}
+@page front{@top-center{content:none}}
+
+html{font-family:"PK Serif",serif;font-size:10.6pt;line-height:1.5;color:#222;hyphens:auto}
+body{margin:0}
+a{color:#7a3b12;text-decoration:none}
+p{margin:0 0 .62em;text-align:justify;orphans:2;widows:2}
+h1,h2,h3,h4{font-family:"PK Serif",serif;font-weight:600;color:#1b1b1b;line-height:1.25;page-break-after:avoid;hyphens:manual;text-align:left}
+h1{font-size:21pt;margin:0 0 .35em}
+h2{font-size:14pt;margin:1.25em 0 .45em}
+h3{font-size:11.6pt;margin:1.05em 0 .35em}
+em{font-style:italic}
+strong{font-weight:600}
+
+/* Title page and contents */
+section.titlepage{page:front;height:240mm;display:block;text-align:center;padding-top:55mm}
+.titlepage h1{font-size:32pt;margin:0 0 .3em;text-align:center;string-set:none}
+.titlepage .by{font-family:"PK Sans";font-size:13pt;color:#5a5854;margin:0 0 2.2em;text-align:center}
+.titlepage .epi{font-style:italic;font-size:12pt;max-width:120mm;margin:0 auto 3em;text-align:center}
+.titlepage .ed{font-family:"PK Sans";font-size:9pt;color:#5a5854;text-align:center;margin:0}
+section.contents{page:front;page-break-before:always}
+section.contents h1{font-size:18pt;string-set:none}
+ol.pdf-toc{list-style:none;padding:0;margin:0;font-family:"PK Sans";font-size:9.4pt}
+ol.pdf-toc li{margin:0}
+ol.pdf-toc li.ch{margin-top:.75em;font-weight:600;font-size:10.2pt}
+ol.pdf-toc li.sec{padding-left:1.4em;color:#333}
+ol.pdf-toc a{color:#222}
+ol.pdf-toc a::after{content:leader('.') target-counter(attr(href),page)}
+
+/* Chapters */
+section.chapter{page-break-before:always}
+section.chapter > h1.ch-title, section.chapter h1:first-of-type{string-set:chapter content(text)}
+.kicker{font-family:"PK Sans";font-size:8pt;letter-spacing:.08em;text-transform:uppercase;color:#7a3b12;margin:0 0 .4em}
+.question{font-style:italic;border-left:3px solid #7a3b12;padding:.3em 0 .3em .8em;margin:.5em 0 1em;color:#333}
+.lede,.epigraph{font-size:11.5pt;font-style:italic}
+.byline{font-family:"PK Sans";color:#5a5854}
+p.from{font-family:"PK Sans";font-size:8.2pt;color:#6a655d;margin:-.2em 0 .8em;text-align:left}
+.small{font-size:9pt;color:#5a5854}
+p.see-also{font-size:9.2pt;color:#444;text-align:left}
+.toc{border:.6pt solid #e2d9c9;background:#fbf8f2;padding:.5em .9em;margin:.6em 0 1.1em;font-family:"PK Sans";font-size:8.6pt;page-break-inside:avoid}
+.toc p{font-weight:600;margin:0 0 .25em}
+.toc ol{margin:0;padding-left:1.3em}
+.toc li{margin:.05em 0}
+aside.cmp,aside.note,section.abstract{padding:.55em .9em .25em;margin:1em 0;border-left:3pt solid #3f6f62;background:#eef3f1}
+aside.note{border-left-color:#7a3b12;background:#f6f1e8}
+section.abstract{border-left-color:#7C2D30;background:#faf6f0;border-top:.5pt solid #e2d9c9;border-bottom:.5pt solid #e2d9c9}
+aside .tag,section.abstract .tag{font-family:"PK Sans";font-size:7.6pt;letter-spacing:.07em;text-transform:uppercase;color:#3f6f62;font-weight:600;margin:0 0 .3em;text-align:left}
+aside.note .tag,section.abstract .tag{color:#7a3b12}
+section.abstract .subtitle{font-style:italic;color:#5a5854}
+blockquote{margin:.6em 1.5em;font-style:italic}
+p.pull{font-style:italic;font-size:11.4pt;margin:.9em 1.2em;color:#333;text-align:left}
+ul,ol{padding-left:1.4em;margin:.3em 0 .7em}
+li{margin:.15em 0}
+figure{margin:1em auto;page-break-inside:avoid;text-align:center}
+figure img{max-width:100%;height:auto;max-height:95mm}
+figure.ill{max-width:85mm}
+figure.poster{max-width:100%}
+figure.poster img{max-height:205mm;width:auto;max-width:100%}
+figure.diagram{max-width:110mm}
+figure.diagram svg{width:100%;height:auto}
+figcaption{font-family:"PK Sans";font-size:8pt;color:#5a5854;text-align:left;margin-top:.35em;line-height:1.35}
+figcaption .cap{display:block;color:#222}
+figcaption .credit{display:block}
+p.ref-url{font-size:8.6pt;margin-top:-.35em;text-align:left}
+ol.refs li,ul.readings li{margin:.35em 0;text-align:left}
+ul.readings{font-size:9.8pt}
+ul.cards,ol.cards{list-style:none;padding:0}
+ul.cards li,ol.cards li{margin:.45em 0;page-break-inside:avoid}
+ul.cards li p,ol.cards li p{margin:.1em 0 0;font-size:9.6pt;color:#444}
+.cards a.t{font-weight:600}
+.cards svg.icon{width:11pt;height:11pt;vertical-align:-2pt;margin-right:.3em}
+header.hero{text-align:left;margin-bottom:1em}
+header.hero h1{font-size:24pt}
+nav.alpha{font-family:"PK Sans";font-size:9pt;margin:.5em 0 1em}
+nav.alpha a{margin-right:.5em}
+dl.thinkers{font-size:9.4pt}
+dl.thinkers dt{font-weight:600;margin-top:.45em;page-break-after:avoid}
+dl.thinkers dt.letter{font-size:13pt !important;margin-top:1em}
+dl.thinkers dd{margin:0 0 0 1.2em;text-align:left}
+p.pdf-link,.pager,.to-top,.essay-nav,aside.cast,svg.watermark,svg.hero-bg{display:none}

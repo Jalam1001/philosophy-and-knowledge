@@ -15,6 +15,7 @@ ESSAYS = [
 # Single-thinker essays that sit beside the six numbered essays (not part of their sequence).
 PROFILES = [
  ("muhammad-iqbal", "selfhood", "Thinker essay: Muhammad Iqbal", "Muhammad Iqbal: From Indian Patriotism to Muslim Nationalism. Nietzsche, the Superman, and the Sufi ideal of human perfection, with Rumi, Ibn Arabi, and Teilhard de Chardin."),
+ ("robert-pirsig", "selfhood", "Thinker essay: Robert M. Pirsig", "Robert M. Pirsig: A Life in Pursuit of Quality. From motorcycle maintenance to the Metaphysics of Quality: classical and romantic understanding, Dynamic and Static Quality, and the four levels of value."),
 ]
 OTHER = [("index","Home"),("thinkers","Thinker index"),("readings","Suggested readings")]
 ICONS = {
@@ -76,6 +77,14 @@ THINKERS = {
   ("Robert M. Pirsig", "three-readings"),
   ("Carl Jung", "three-readings"),
   ("Michael Levin", "levin"),
+ ],
+ "robert-pirsig": [
+  ("Robert M. Pirsig", "young-scientist"),
+  ("Sarah Vinke", "classroom"),
+  ("Chris Pirsig", "phaedrus-chris"),
+  ("Plato and Aristotle", "greek-excellence"),
+  ("William James", "james"),
+  ("Rumi and Ibn ʿArabi", "mystical"),
  ],
  "muhammad-iqbal": [
   ("Muhammad Iqbal", "iqbal-early"),
@@ -215,7 +224,7 @@ def page(slug, title, desc, body, bodyclass=""):
 {pager}
 </main>
 <footer class="site"><div>
-<p>{SITE} {BY} · First edition, December 2026 · <a href="https://jalam1001.github.io/bio/">About the author</a> · <a href="thinkers.html">Thinker index</a> · <a href="readings.html">Readings</a> · <a href="#top">Back to top</a></p>
+<p>{SITE} {BY} · First edition, December 2026 · <a href="https://jalam1001.github.io/bio/">About the author</a> · <a href="philosophy-and-knowledge.pdf">PDF edition</a> · <a href="thinkers.html">Thinker index</a> · <a href="readings.html">Readings</a> · <a href="#top">Back to top</a></p>
 </div></footer>
 {listen_script}{tail}</body>
 </html>

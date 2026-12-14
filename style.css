@@ -282,3 +282,16 @@ button.listen[hidden],button.listen-stop[hidden]{display:none}
 @media (prefers-color-scheme: dark){
   button.listen,button.listen-stop{box-shadow:none}
 }
+
+/* Thinker-essay additions: abstract box, inline diagrams, reference URLs, PDF link */
+section.abstract{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:.9rem 1.15rem .4rem;margin:1.8rem 0}
+section.abstract .tag{font-family:var(--sans);font-size:.76rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 .3rem;font-weight:600}
+section.abstract h3{margin-top:.2rem}
+section.abstract .subtitle{font-style:italic;color:var(--muted);margin-top:-.4rem}
+section.abstract .read-full a,p.pdf-link a{font-family:var(--sans);font-weight:600}
+figure.diagram{margin:1.8rem auto;text-align:center;max-width:34rem}
+figure.diagram svg{display:block;width:100%;max-width:100%;height:auto;margin:0 auto}
+figure.diagram figcaption{font-family:var(--sans);font-size:.88rem;color:var(--muted);margin-top:.5rem;line-height:1.45;text-align:left}
+p.ref-url{margin-top:-.6rem;font-size:.9rem;overflow-wrap:anywhere}
+p.pdf-link{font-size:1.02rem}
+p.pdf-link .small{display:block;margin-top:.15rem}
