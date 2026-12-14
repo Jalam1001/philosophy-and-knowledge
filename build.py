@@ -17,7 +17,7 @@ PROFILES = [
  ("muhammad-iqbal", "selfhood", "Thinker essay: Muhammad Iqbal", "Muhammad Iqbal: From Indian Patriotism to Muslim Nationalism. Nietzsche, the Superman, and the Sufi ideal of human perfection, with Rumi, Ibn Arabi, and Teilhard de Chardin."),
  ("robert-pirsig", "selfhood", "Thinker essay: Robert M. Pirsig", "Robert M. Pirsig: A Life in Pursuit of Quality. From motorcycle maintenance to the Metaphysics of Quality: classical and romantic understanding, Dynamic and Static Quality, and the four levels of value."),
 ]
-OTHER = [("index","Home"),("thinkers","Thinker index"),("readings","Suggested readings")]
+OTHER = [("index","Home"),("thinkers","Thinker index"),("knowledge-graph","Knowledge graph"),("readings","Suggested readings")]
 ICONS = {
     "selfhood": "<path d=\"M12 3.4c-3.9 0-7 3.1-7 7.5 0 3.5 1.7 6.6 3.7 8.3.9.8 2.3 1.4 3.3 1.4s2.4-.6 3.3-1.4c2-1.7 3.7-4.8 3.7-8.3 0-4.4-3.1-7.5-7-7.5z\"/>\n<ellipse cx=\"9.1\" cy=\"10.6\" rx=\"1.55\" ry=\"1.15\"/>\n<ellipse cx=\"14.9\" cy=\"10.6\" rx=\"1.55\" ry=\"1.15\"/>\n<path d=\"M12 11.1v2.6\"/>\n<path d=\"M10.2 16.15h3.6\"/>",
     "language": "<path d=\"M4 6.4 9.2 4.2l5.6 2.2L20 4.2v13.4l-5.2 2.2-5.6-2.2L4 19.8z\"/>\n<path d=\"M9.2 4.3v13.3M14.8 6.4v13.4\"/>\n<circle cx=\"12\" cy=\"12.2\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>",
@@ -121,6 +121,7 @@ def nav(current):
     items.append("<hr>")
     items.append(f'<a href="index.html#by-question">Enter by a question</a>')
     items.append(f'<a href="thinkers.html"{" aria-current=page" if current=="thinkers" else ""}>Thinker index</a>')
+    items.append(f'<a href="knowledge-graph.html"{" aria-current=page" if current=="knowledge-graph" else ""}>Knowledge graph</a>')
     items.append(f'<a href="readings.html"{" aria-current=page" if current=="readings" else ""}>Suggested readings</a>')
     return "\n".join(items)
 
@@ -192,7 +193,8 @@ def page(slug, title, desc, body, bodyclass=""):
     listen_script = '<script src="listen.js" defer></script>\n'
     chrome = ""
     tail = ""
-    if slug in slugs or slug in profiles or slug in ("thinkers", "readings"):
+    extra_script = '<script src="knowledge-graph.js" defer></script>\n' if slug == "knowledge-graph" else ""
+    if slug in slugs or slug in profiles or slug in ("thinkers", "readings", "knowledge-graph"):
         chrome += '<a class="to-top" href="#top">Top</a>\n'
     if slug in slugs or slug in profiles:
         chrome = '<div class="progress" aria-hidden="true"></div>\n' + chrome
@@ -224,9 +226,9 @@ def page(slug, title, desc, body, bodyclass=""):
 {pager}
 </main>
 <footer class="site"><div>
-<p>{SITE} {BY} · First edition, December 2026 · <a href="https://jalam1001.github.io/bio/">About the author</a> · <a href="philosophy-and-knowledge.pdf">PDF edition</a> · <a href="thinkers.html">Thinker index</a> · <a href="readings.html">Readings</a> · <a href="#top">Back to top</a></p>
+<p>{SITE} {BY} · First edition, December 2026 · <a href="https://jalam1001.github.io/bio/">About the author</a> · <a href="philosophy-and-knowledge.pdf">PDF edition</a> · <a href="thinkers.html">Thinker index</a> · <a href="knowledge-graph.html">Knowledge graph</a> · <a href="readings.html">Readings</a> · <a href="#top">Back to top</a></p>
 </div></footer>
-{listen_script}{tail}</body>
+{listen_script}{extra_script}{tail}</body>
 </html>
 '''
 
@@ -255,14 +257,20 @@ def main():
         if slug == "readings":
             intro = (ROOT/"src"/"readings.html").read_text()
             body = intro + "\n".join(readings_parts)
+        elif slug == "knowledge-graph":
+            body = (ROOT/"src"/"knowledge-graph.html").read_text()
+            data = (ROOT/"src"/"knowledge-graph-data.json").read_text(encoding="utf-8").replace("</", "<\\/")
+            body = body.replace("<!--GRAPH-JSON-->", f'<script type="application/json" id="graph-data">{data}</script>')
+            body = body.replace("<!--GRAPH-INDEX-->", (ROOT/"src"/"knowledge-graph-index.html").read_text(encoding="utf-8"))
         else:
             body = (ROOT/"src"/f"{slug}.html").read_text()
         if slug == "index":
             body = inject_card_icons(body)
         d = {"index":"A personal philosophy repository: six connected essays on selfhood, language, revelation, mathematics, pattern, and consciousness, with a thinker index.",
              "thinkers":"Index of thinkers, linked to the passages where each appears.",
-             "readings":"Suggested readings for each essay, with the question each helps answer."}[slug]
-        bclass = {"index":"home","thinkers":"thinkers-page","readings":"readings-page"}[slug]
+             "readings":"Suggested readings for each essay, with the question each helps answer.",
+             "knowledge-graph":"An interactive knowledge graph of the whole book: essays, questions, thinkers, works, and concepts, joined by the connections the book itself draws."}[slug]
+        bclass = {"index":"home","thinkers":"thinkers-page","readings":"readings-page","knowledge-graph":"graph-page"}[slug]
         (ROOT/f"{slug}.html").write_text(page(slug, title, d, body, bclass))
     p404 = page("404","Page not found","Page not found",'<h1>Page not found</h1><p>That page does not exist. Try the <a href="index.html">home page</a> or the <a href="thinkers.html">thinker index</a>.</p>')
     (ROOT/"404.html").write_text(p404.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<base href="/philosophy-and-knowledge/">'))

@@ -1,0 +1,1362 @@
+{
+ "_comment": "Hand-curated concept tags for the knowledge graph. Each concept points to a place in the book (anchor), names a word that must occur in that section (term, checked by build_graph.py), lists the Thinker-index entries that develop it, and carries a one-sentence description paraphrasing the book. Add a concept here and re-run tools/build_graph.py.",
+ "guiding_questions": [
+  {
+   "anchor": "index.html#equation",
+   "label": "How does mathematics relate to nature?",
+   "text": "An equation that works raises the question of how mathematics relates to nature.",
+   "concepts": [
+    "axioms-conventions",
+    "permitted-realized"
+   ]
+  },
+  {
+   "anchor": "index.html#mechanic",
+   "label": "How do we recognize quality before we can define it?",
+   "text": "The mechanic who hears a bad engine raises the question of how we recognize quality before we can define it.",
+   "concepts": [
+    "quality",
+    "quality-without-a-name",
+    "centers-wholeness"
+   ]
+  },
+  {
+   "anchor": "index.html#same-word",
+   "label": "How does language serve thought and quietly shape it?",
+   "text": "Two people using one word raise the question of how language both serves thought and quietly shapes it.",
+   "concepts": [
+    "map-territory",
+    "habits-of-attention",
+    "two-senses-consciousness"
+   ]
+  },
+  {
+   "anchor": "index.html#beyond-words",
+   "label": "When experience outruns language, what can still be hinted at?",
+   "text": "Experience that cannot be put into words raises the question of what can still be hinted at, and what would count as understanding it.",
+   "concepts": [
+    "hinting",
+    "cosmic-consciousness",
+    "samadhi",
+    "dhawq"
+   ]
+  },
+  {
+   "anchor": "index.html#what-this-is",
+   "label": "Who is doing the knowing, and how does that person grow?",
+   "text": "Behind the four sits the older question of the self: who is the one doing the knowing, and how does that person grow?",
+   "concepts": [
+    "individuation",
+    "khudi",
+    "self-overcoming"
+   ],
+   "essays": [
+    "selfhood-myth-meaning.html"
+   ]
+  }
+ ],
+ "index_kinds": {
+  "person": "default",
+  "work": [
+   "cosmic-consciousness",
+   "i-ching",
+   "tao-te-ching",
+   "vijnana-bhairava-tantra",
+   "zen-and-the-brain"
+  ],
+  "term": [
+   "dhawq",
+   "hush-dar-dam",
+   "qayd"
+  ],
+  "school": [
+   "mevlevi",
+   "sarmoung"
+  ],
+  "figure": [
+   "don-juan",
+   "nasruddin--mulla"
+  ]
+ },
+ "name_keys": {
+  "_comment": "Words used to spot a thinker's name in running text (comparison boxes, question cards). Default is the surname before the comma.",
+  "alexander--christopher": [
+   "Alexander"
+  ],
+  "ghazali": [
+   "Ghazali",
+   "Ghazālī"
+  ],
+  "ibn-arabi": [
+   "Ibn ʿArabi",
+   "Ibn Arabi"
+  ],
+  "ibn-sina--avicenna": [
+   "Ibn Sina"
+  ],
+  "laozi": [
+   "Laozi",
+   "Lao Tzu",
+   "Tao Te Ching"
+  ],
+  "rajneesh--acharya": [
+   "Rajneesh",
+   "Osho"
+  ],
+  "james--william": [
+   "William James"
+  ],
+  "lakoff--george--and-mark-johnson": [
+   "Lakoff"
+  ],
+  "sapir--edward--and-benjamin-lee-whorf": [
+   "Sapir",
+   "Whorf"
+  ],
+  "jung--carl-gustav": [
+   "Jung"
+  ],
+  "lao-tzu": [],
+  "block--ned": [],
+  "owen--adrian": [],
+  "lord--albert": [
+   "Albert Lord"
+  ],
+  "reps--paul": [
+   "Reps"
+  ],
+  "singh--jaideva": [],
+  "strauss--leo": [],
+  "wilhelm--richard": [],
+  "don-juan": [
+   "don Juan"
+  ],
+  "nasruddin--mulla": [
+   "Nasrudin",
+   "Nasruddin"
+  ],
+  "teilhard-de-chardin--pierre": [
+   "Teilhard"
+  ],
+  "gödel--kurt": [
+   "Gödel"
+  ],
+  "poincaré--henri": [
+   "Poincaré"
+  ],
+  "schrödinger--erwin": [
+   "Schrödinger"
+  ],
+  "jili--abd-al-karim": [
+   "Jili",
+   "Jīlī"
+  ],
+  "mevlevi": [
+   "Mevlevi"
+  ],
+  "sarmoung": [
+   "Sarmoung"
+  ],
+  "vinke--sarah": [
+   "Vinke"
+  ],
+  "vijnana-bhairava-tantra": [],
+  "i-ching": [],
+  "tao-te-ching": [],
+  "cosmic-consciousness": [],
+  "zen-and-the-brain": [],
+  "dhawq": [
+   "dhawq"
+  ],
+  "hush-dar-dam": [],
+  "qayd": [],
+  "patanjali": [
+   "Patanjali"
+  ],
+  "bucke--richard-maurice": [
+   "Bucke"
+  ],
+  "euclid": [
+   "Euclid"
+  ],
+  "darwin--charles": [
+   "Darwin"
+  ],
+  "einstein--albert": [
+   "Einstein"
+  ],
+  "kant--immanuel": [
+   "Kant"
+  ],
+  "levin--michael": [
+   "Levin"
+  ],
+  "donald--merlin": [
+   "Donald"
+  ],
+  "freud--sigmund": [
+   "Freud"
+  ],
+  "plato": [
+   "Plato"
+  ],
+  "socrates": [
+   "Socrates"
+  ],
+  "aristotle": [
+   "Aristotle"
+  ],
+  "shah--idries": [
+   "Shah"
+  ],
+  "austin--james-h": [
+   "Austin"
+  ],
+  "nasr--seyyed-hossein": [
+   "Nasr"
+  ],
+  "vivekananda--swami": [
+   "Vivekananda"
+  ],
+  "herrigel--eugen": [
+   "Herrigel"
+  ],
+  "gopi-krishna": [
+   "Gopi Krishna"
+  ],
+  "naqshband--baha-al-din": [
+   "Naqshband"
+  ],
+  "csikszentmihalyi--mihaly": [
+   "Csikszentmihalyi"
+  ]
+ },
+ "concepts": [
+  {
+   "id": "quality",
+   "label": "Quality",
+   "anchor": "selfhood-myth-meaning.html#pirsig",
+   "term": "Quality",
+   "people": [
+    "pirsig--robert-m"
+   ],
+   "text": "Pirsig's name for what a mechanic or craftsman recognizes as good before it can be defined."
+  },
+  {
+   "id": "dynamic-quality",
+   "label": "Dynamic Quality",
+   "anchor": "robert-pirsig.html#dynamic-quality",
+   "term": "Dynamic Quality",
+   "people": [
+    "pirsig--robert-m"
+   ],
+   "text": "The undefined, creative edge of experience from which new possibilities and new patterns emerge."
+  },
+  {
+   "id": "static-quality",
+   "label": "Static Quality",
+   "anchor": "robert-pirsig.html#static-quality",
+   "term": "Static Quality",
+   "people": [
+    "pirsig--robert-m"
+   ],
+   "text": "The stable patterns that preserve what Dynamic Quality has achieved: structures, institutions, systems of knowledge."
+  },
+  {
+   "id": "four-levels",
+   "label": "Four levels of Static Quality",
+   "anchor": "robert-pirsig.html#four-levels",
+   "term": "inorganic",
+   "people": [
+    "pirsig--robert-m"
+   ],
+   "text": "Inorganic, biological, social, and intellectual patterns, each depending on the one before and introducing patterns the earlier level cannot explain."
+  },
+  {
+   "id": "classical-romantic",
+   "label": "Classical and romantic understanding",
+   "anchor": "selfhood-myth-meaning.html#classical-romantic",
+   "term": "romantic understanding",
+   "people": [
+    "pirsig--robert-m"
+   ],
+   "text": "Two modes of understanding: the immediate appearance of things, and their underlying form and function."
+  },
+  {
+   "id": "subject-object",
+   "label": "Subject–object split",
+   "anchor": "robert-pirsig.html#subject-object",
+   "term": "subject",
+   "people": [
+    "pirsig--robert-m"
+   ],
+   "text": "The Western assumption that the world divides into observing subjects and observed objects, which Pirsig traces to a prior experience of Quality."
+  },
+  {
+   "id": "gumption",
+   "label": "Gumption",
+   "anchor": "robert-pirsig.html#gumption",
+   "term": "gumption",
+   "people": [
+    "pirsig--robert-m"
+   ],
+   "text": "The enthusiasm and constructive energy that sustain a person through a difficult task, and the traps that drain it."
+  },
+  {
+   "id": "morality-levels",
+   "label": "Morality as conflict between levels",
+   "anchor": "robert-pirsig.html#morality-levels",
+   "term": "conflicts between patterns",
+   "people": [
+    "pirsig--robert-m"
+   ],
+   "text": "In Lila, moral conflicts are read as conflicts between patterns belonging to different levels of value."
+  },
+  {
+   "id": "arete",
+   "label": "Aretē (Greek excellence)",
+   "anchor": "robert-pirsig.html#greek-excellence",
+   "term": "aretē",
+   "people": [
+    "pirsig--robert-m",
+    "plato",
+    "aristotle"
+   ],
+   "text": "The Greek idea of excellence or virtue that Pirsig sets against the authority of dialectical reasoning."
+  },
+  {
+   "id": "radical-empiricism",
+   "label": "Radical empiricism",
+   "anchor": "robert-pirsig.html#james",
+   "term": "radical empiricism",
+   "people": [
+    "james--william",
+    "pirsig--robert-m"
+   ],
+   "text": "James's claim that experience is not first divided into subjective consciousness and objective matter, which Pirsig finds congenial."
+  },
+  {
+   "id": "quality-without-a-name",
+   "label": "The quality without a name",
+   "anchor": "pattern-form-wholeness.html#quality-without-a-name",
+   "term": "quality without a name",
+   "people": [
+    "alexander--christopher"
+   ],
+   "text": "Alexander's phrase for what good towns, buildings, and gardens have: recognizable, though every word for it says too little."
+  },
+  {
+   "id": "centers-wholeness",
+   "label": "Centers and wholeness",
+   "anchor": "pattern-form-wholeness.html#centers",
+   "term": "center",
+   "people": [
+    "alexander--christopher"
+   ],
+   "text": "A center is any region we perceive as coherent and distinct; centers are made of other centers and help create larger ones."
+  },
+  {
+   "id": "pattern-language",
+   "label": "A pattern language",
+   "anchor": "pattern-form-wholeness.html#pattern-language",
+   "term": "253 patterns",
+   "people": [
+    "alexander--christopher"
+   ],
+   "text": "Named recurring problems of the built environment, each with a solution that has worked again and again."
+  },
+  {
+   "id": "naqsh",
+   "label": "Naqsh (pattern, imprint)",
+   "anchor": "pattern-form-wholeness.html#naqsh",
+   "term": "naqsh",
+   "people": [
+    "naqshband--baha-al-din"
+   ],
+   "text": "The Persian word for pattern, image, and imprint, from which the Naqshbandi order takes its name."
+  },
+  {
+   "id": "discovered-constructed",
+   "label": "Discovered, constructed, or accessed?",
+   "anchor": "pattern-form-wholeness.html#levin",
+   "term": "Discovered",
+   "people": [
+    "levin--michael"
+   ],
+   "text": "Three answers to what a pattern is when it recurs in a mandala, a carpet, a sunflower, and an equation."
+  },
+  {
+   "id": "what-is-a-pattern",
+   "label": "What a pattern is",
+   "anchor": "pattern-form-wholeness.html#what-is-a-pattern",
+   "term": "pattern",
+   "people": [],
+   "text": "What carpet designs, mathematical structures, habits, and recurring dreams have in common as patterns."
+  },
+  {
+   "id": "khudi",
+   "label": "Khudi (selfhood)",
+   "anchor": "muhammad-iqbal.html#iqbal-khudi",
+   "term": "Khudi",
+   "people": [
+    "iqbal--muhammad"
+   ],
+   "text": "Iqbal's concept of selfhood, strengthened through knowledge, disciplined action, creativity, and moral responsibility."
+  },
+  {
+   "id": "self-overcoming",
+   "label": "Self-overcoming",
+   "anchor": "selfhood-myth-meaning.html#nietzsche-iqbal",
+   "term": "self-overcoming",
+   "people": [
+    "nietzsche--friedrich",
+    "iqbal--muhammad"
+   ],
+   "text": "Nietzsche's law of life, that whatever lives must keep surpassing what it has been, and Iqbal's response to it."
+  },
+  {
+   "id": "perfect-human",
+   "label": "The Perfect Human (insān kāmil)",
+   "anchor": "reason-revelation-experience.html#perfect-human",
+   "term": "Perfect Human",
+   "people": [
+    "ibn-arabi",
+    "jili--abd-al-karim",
+    "iqbal--muhammad"
+   ],
+   "text": "The human being in whom all the divine names are reflected together, which Iqbal turned toward action in history."
+  },
+  {
+   "id": "renewed-creation",
+   "label": "Renewed creation (tajallī)",
+   "anchor": "reason-revelation-experience.html#ibn-arabi-tajalli",
+   "term": "tajallī",
+   "people": [
+    "ibn-arabi"
+   ],
+   "text": "Ibn ʿArabi's view that the world is created anew at every instant while appearing continuous."
+  },
+  {
+   "id": "imaginal-world",
+   "label": "The imaginal world",
+   "anchor": "reason-revelation-experience.html#ibn-arabi-imagination",
+   "term": "imagination",
+   "people": [
+    "ibn-arabi",
+    "corbin--henry"
+   ],
+   "text": "An intermediate realm between pure meaning and physical body, where an image must be interpreted to reach what it carries."
+  },
+  {
+   "id": "rumi-transformation",
+   "label": "Rumi on transformation",
+   "anchor": "reason-revelation-experience.html#rumi-transformation",
+   "term": "Nicholson",
+   "people": [
+    "rumi--jalal-al-din",
+    "iqbal--muhammad",
+    "darwin--charles"
+   ],
+   "text": "The two passages usually merged into one famous quotation about passing from mineral to plant to animal to human."
+  },
+  {
+   "id": "soul-translation",
+   "label": "What “soul” translates",
+   "anchor": "reason-revelation-experience.html#translation",
+   "term": "soul",
+   "people": [
+    "ibn-sina--avicenna"
+   ],
+   "text": "The rule of asking first what a term does in its own setting, tested on five words: nafs, rūḥ, psyche, prāṇa, qi."
+  },
+  {
+   "id": "nafs",
+   "label": "Nafs",
+   "anchor": "reason-revelation-experience.html#nafs",
+   "term": "nafs",
+   "people": [],
+   "text": "In the Qur'an a self or living person, also described in moral stages: urging to evil, self-reproaching, at peace."
+  },
+  {
+   "id": "ruh",
+   "label": "Rūḥ",
+   "anchor": "reason-revelation-experience.html#ruh",
+   "term": "Rūḥ",
+   "people": [],
+   "text": "Related to breath and wind; less a personal possession than a gift or sending from God."
+  },
+  {
+   "id": "psyche",
+   "label": "Psyche",
+   "anchor": "reason-revelation-experience.html#psyche",
+   "term": "psyche",
+   "people": [
+    "plato",
+    "aristotle"
+   ],
+   "text": "For Plato the immortal part imprisoned in the body; for Aristotle the form of a living body."
+  },
+  {
+   "id": "prana",
+   "label": "Prāṇa",
+   "anchor": "reason-revelation-experience.html#prana",
+   "term": "prāṇa",
+   "people": [],
+   "text": "Breath and the vital force that sustains life in Indian thought, distinct from ātman, the innermost self."
+  },
+  {
+   "id": "qi",
+   "label": "Qi",
+   "anchor": "reason-revelation-experience.html#qi",
+   "term": "qi",
+   "people": [],
+   "text": "Vapour and breath that became the stuff and energy of all things, physical and moral at once."
+  },
+  {
+   "id": "light-verse",
+   "label": "The Light Verse",
+   "anchor": "reason-revelation-experience.html#light-verse",
+   "term": "Light",
+   "people": [
+    "ghazali",
+    "nasr--seyyed-hossein"
+   ],
+   "text": "A Qur'anic passage used to show how scripture, commentary, and philosophy build on one another."
+  },
+  {
+   "id": "tao-naming",
+   "label": "The Tao and what cannot be named",
+   "anchor": "reason-revelation-experience.html#laozi-naming",
+   "term": "Chapter One",
+   "people": [
+    "laozi",
+    "nasr--seyyed-hossein"
+   ],
+   "text": "The Tao Te Ching opens with a sentence about its own language: what can be said about the Way at all."
+  },
+  {
+   "id": "wu-wei",
+   "label": "Wu wei",
+   "anchor": "reason-revelation-experience.html#wu-wei",
+   "term": "Wu wei",
+   "people": [
+    "laozi"
+   ],
+   "text": "Often rendered non-action, better understood as action that does not force."
+  },
+  {
+   "id": "samadhi",
+   "label": "Samādhi",
+   "anchor": "reason-revelation-experience.html#vivekananda-ladder",
+   "term": "samādhi",
+   "people": [
+    "vivekananda--swami",
+    "patanjali"
+   ],
+   "text": "The last of three steps on one object, after dhāraṇā (holding attention) and dhyāna (unbroken flow of knowledge)."
+  },
+  {
+   "id": "breath-attention",
+   "label": "Attention between two breaths",
+   "anchor": "reason-revelation-experience.html#rajneesh-breath",
+   "term": "breath",
+   "people": [
+    "rajneesh--acharya",
+    "vijnana-bhairava-tantra",
+    "reps--paul"
+   ],
+   "text": "A technique from the Vijñāna Bhairava Tantra: notice the gap between breathing in and breathing out."
+  },
+  {
+   "id": "dhawq",
+   "label": "Dhawq (tasting)",
+   "anchor": "reason-revelation-experience.html#ghazali-dhawq",
+   "term": "tast",
+   "people": [
+    "ghazali",
+    "shah--idries"
+   ],
+   "text": "Knowing a state by being in it: knowing the definition of drunkenness is not the same as being drunk."
+  },
+  {
+   "id": "flow",
+   "label": "Flow",
+   "anchor": "reason-revelation-experience.html#vivekananda-flow",
+   "term": "Flow",
+   "people": [
+    "csikszentmihalyi--mihaly",
+    "vivekananda--swami"
+   ],
+   "text": "Csikszentmihalyi's name for absorbed engagement, set beside Vivekananda's claims for concentration."
+  },
+  {
+   "id": "hinting",
+   "label": "What can be hinted at",
+   "anchor": "reason-revelation-experience.html#hinting",
+   "term": "hinted at",
+   "people": [
+    "bucke--richard-maurice",
+    "ghazali",
+    "shah--idries",
+    "vivekananda--swami",
+    "gurdjieff--g-i",
+    "ouspensky--p-d"
+   ],
+   "text": "The experience of the world itself that cannot be described in words but can be pointed toward."
+  },
+  {
+   "id": "authority",
+   "label": "Whose authority?",
+   "anchor": "reason-revelation-experience.html#authority",
+   "term": "authority",
+   "people": [
+    "laozi",
+    "ghazali",
+    "iqbal--muhammad",
+    "kierkegaard--søren"
+   ],
+   "text": "What weight to give scripture, argument, tradition, testimony, and one's own disciplined attention."
+  },
+  {
+   "id": "elephant",
+   "label": "Blind doctors and the elephant",
+   "anchor": "reason-revelation-experience.html#elephant",
+   "term": "elephant",
+   "people": [
+    "nasruddin--mulla"
+   ],
+   "text": "A story of how each sincere observer arrives at a partial understanding."
+  },
+  {
+   "id": "cosmic-consciousness",
+   "label": "Cosmic consciousness",
+   "anchor": "mind-matter-life.html#bucke",
+   "term": "cosmic consciousness",
+   "people": [
+    "bucke--richard-maurice"
+   ],
+   "text": "Bucke's name for a third form of consciousness, reported as illumination that is hard to put into words."
+  },
+  {
+   "id": "three-forms",
+   "label": "Three forms of consciousness",
+   "anchor": "mind-matter-life.html#three-forms",
+   "term": "Simple consciousness",
+   "people": [
+    "bucke--richard-maurice"
+   ],
+   "text": "Simple consciousness, self-consciousness, and cosmic consciousness."
+  },
+  {
+   "id": "evolutionary-inference",
+   "label": "Bucke's evolutionary inference",
+   "anchor": "mind-matter-life.html#bucke-evolution",
+   "term": "fourteen",
+   "people": [
+    "bucke--richard-maurice"
+   ],
+   "text": "Bucke's claim that his cases point to a new faculty emerging in the human race."
+  },
+  {
+   "id": "absorption",
+   "label": "Absorption and the falling away of “I”",
+   "anchor": "mind-matter-life.html#austin-absorption",
+   "term": "absorption",
+   "people": [
+    "austin--james-h",
+    "zen-and-the-brain"
+   ],
+   "text": "Austin's states in which attention turns inward and the physical sense of self drops away."
+  },
+  {
+   "id": "hard-problem",
+   "label": "The hard problem",
+   "anchor": "mind-matter-life.html#chalmers",
+   "term": "hard problem",
+   "people": [
+    "chalmers--david",
+    "nagel--thomas"
+   ],
+   "text": "Why functions of the brain should be accompanied by experience at all."
+  },
+  {
+   "id": "two-senses-consciousness",
+   "label": "Two senses of “consciousness”",
+   "anchor": "knowledge-language-reality.html#consciousness-test",
+   "term": "consciousness",
+   "people": [
+    "chalmers--david",
+    "block--ned"
+   ],
+   "text": "A clinician's testable sense and a philosopher's sense of what it is like, tested with Korzybski's tool."
+  },
+  {
+   "id": "working-proposition",
+   "label": "Matter to consciousness as a continuum",
+   "anchor": "mind-matter-life.html#proposition",
+   "term": "continuum",
+   "people": [],
+   "text": "Javed's working proposal that matter, energy, information, organization, life, and consciousness lie along one continuum."
+  },
+  {
+   "id": "intelligible-nature",
+   "label": "God or Nature (one substance)",
+   "anchor": "mind-matter-life.html#spinoza",
+   "term": "one substance",
+   "people": [
+    "spinoza--baruch",
+    "einstein--albert"
+   ],
+   "text": "Spinoza's view that thought and extension are two aspects of a single intelligible nature."
+  },
+  {
+   "id": "organization-of-life",
+   "label": "How living things stay organized",
+   "anchor": "mind-matter-life.html#schrodinger-life",
+   "term": "second law",
+   "people": [
+    "schrödinger--erwin"
+   ],
+   "text": "Schrödinger's question of how a living thing stays organized in the face of the second law of thermodynamics."
+  },
+  {
+   "id": "map-territory",
+   "label": "Maps and territories",
+   "anchor": "knowledge-language-reality.html#korzybski",
+   "term": "territory",
+   "people": [
+    "korzybski--alfred"
+   ],
+   "text": "A map is not the territory it represents but, if correct, has a similar structure to it."
+  },
+  {
+   "id": "habits-of-attention",
+   "label": "Habits of attention",
+   "anchor": "knowledge-language-reality.html#sapir-whorf",
+   "term": "habit",
+   "people": [
+    "sapir--edward--and-benjamin-lee-whorf"
+   ],
+   "text": "Whorf's claim that the grammatical categories of a language guide its speakers' habitual ways of thinking."
+  },
+  {
+   "id": "metaphor",
+   "label": "Metaphors we live by",
+   "anchor": "knowledge-language-reality.html#lakoff-johnson",
+   "term": "ARGUMENT IS WAR",
+   "people": [
+    "lakoff--george--and-mark-johnson"
+   ],
+   "text": "Much ordinary thought is organized by metaphor, and we conduct arguments the way we talk about war."
+  },
+  {
+   "id": "three-cultures",
+   "label": "Mimetic, mythic, and theoretic culture",
+   "anchor": "knowledge-language-reality.html#donald",
+   "term": "mimetic",
+   "people": [
+    "donald--merlin"
+   ],
+   "text": "Donald's three stages in which knowledge moves from gesture to story to externally stored symbols."
+  },
+  {
+   "id": "mental-models",
+   "label": "Mental models",
+   "anchor": "knowledge-language-reality.html#mental-models",
+   "term": "models",
+   "people": [
+    "craik--kenneth"
+   ],
+   "text": "The mind carries small-scale models of reality and uses them to try out actions before taking them."
+  },
+  {
+   "id": "language-games",
+   "label": "Language games",
+   "anchor": "knowledge-language-reality.html#wittgenstein",
+   "term": "language games",
+   "people": [
+    "wittgenstein--ludwig",
+    "kant--immanuel"
+   ],
+   "text": "Words get their meaning from their use in particular activities."
+  },
+  {
+   "id": "stopping-the-world",
+   "label": "Stopping the world",
+   "anchor": "knowledge-language-reality.html#castaneda",
+   "term": "stop the world",
+   "people": [
+    "castaneda--carlos",
+    "don-juan"
+   ],
+   "text": "Castaneda's dramatization of Korzybski's warning as an apprenticeship in seeing without the world's usual description."
+  },
+  {
+   "id": "cash-value",
+   "label": "Cash-value of a belief",
+   "anchor": "knowledge-language-reality.html#pragmatism",
+   "term": "cash-value",
+   "people": [
+    "james--william"
+   ],
+   "text": "James's test: what difference would a belief make in practice if it were true?"
+  },
+  {
+   "id": "shadow",
+   "label": "The shadow",
+   "anchor": "selfhood-myth-meaning.html#shadow",
+   "term": "shadow",
+   "people": [
+    "jung--carl-gustav"
+   ],
+   "text": "The qualities we do not acknowledge as ours, usually seen only when projected onto others."
+  },
+  {
+   "id": "individuation",
+   "label": "Individuation",
+   "anchor": "selfhood-myth-meaning.html#individuation",
+   "term": "individuation",
+   "people": [
+    "jung--carl-gustav"
+   ],
+   "text": "The lifelong process of the conscious ego coming into relationship with the larger Self; wholeness, not perfection."
+  },
+  {
+   "id": "monomyth",
+   "label": "The monomyth",
+   "anchor": "selfhood-myth-meaning.html#campbell-hero",
+   "term": "monomyth",
+   "people": [
+    "campbell--joseph"
+   ],
+   "text": "The hero leaves the ordinary world, passes through ordeal, and returns transformed with something of value."
+  },
+  {
+   "id": "teaching-story",
+   "label": "The teaching story",
+   "anchor": "selfhood-myth-meaning.html#shah",
+   "term": "teaching story",
+   "people": [
+    "shah--idries",
+    "nasruddin--mulla"
+   ],
+   "text": "A story that works on several levels and can show a listener a pattern of his own thinking."
+  },
+  {
+   "id": "reconstructive-memory",
+   "label": "Memory as reconstruction",
+   "anchor": "selfhood-myth-meaning.html#oral-tradition",
+   "term": "Bartlett",
+   "people": [
+    "bartlett--frederic",
+    "lord--albert"
+   ],
+   "text": "Singers recompose a song at each performance, and retellers reshape a story: the tale stays recognizable while the words change."
+  },
+  {
+   "id": "bad-faith",
+   "label": "Bad faith",
+   "anchor": "selfhood-myth-meaning.html#sartre",
+   "term": "bad faith",
+   "people": [
+    "sartre--jean-paul"
+   ],
+   "text": "A kind of lie in which the liar and the deceived are the same person."
+  },
+  {
+   "id": "lucid-revolt",
+   "label": "Lucidity and revolt",
+   "anchor": "selfhood-myth-meaning.html#camus",
+   "term": "absurd",
+   "people": [
+    "camus--albert"
+   ],
+   "text": "Facing the absurd without suicide or the leap into a comforting system."
+  },
+  {
+   "id": "will-representation",
+   "label": "Will and representation",
+   "anchor": "selfhood-myth-meaning.html#schopenhauer",
+   "term": "Will",
+   "people": [
+    "schopenhauer--arthur"
+   ],
+   "text": "Schopenhauer's account of knowing one's own body in two ways, from outside and from within."
+  },
+  {
+   "id": "self-remembering",
+   "label": "Self-remembering",
+   "anchor": "selfhood-myth-meaning.html#ouspensky",
+   "term": "self-remembering",
+   "people": [
+    "ouspensky--p-d",
+    "gurdjieff--g-i"
+   ],
+   "text": "Noticing oneself while one is acting, the practice Ouspensky reports from Gurdjieff's teaching."
+  },
+  {
+   "id": "waking-sleep",
+   "label": "Waking sleep",
+   "anchor": "selfhood-myth-meaning.html#gurdjieff",
+   "term": "sleep",
+   "people": [
+    "gurdjieff--g-i"
+   ],
+   "text": "Gurdjieff's claim that ordinary people live in a kind of sleep, with the river and the crowd as his images."
+  },
+  {
+   "id": "axioms-conventions",
+   "label": "Axioms as conventions",
+   "anchor": "mathematics-physical-reality.html#poincare",
+   "term": "convention",
+   "people": [
+    "poincaré--henri",
+    "euclid"
+   ],
+   "text": "Poincaré: the axioms of geometry are neither self-evident nor found by experiment, but chosen for convenience."
+  },
+  {
+   "id": "formalism",
+   "label": "Formalism",
+   "anchor": "mathematics-physical-reality.html#hilbert",
+   "term": "formal",
+   "people": [
+    "hilbert--david"
+   ],
+   "text": "Hilbert's program of grounding mathematics in formal systems."
+  },
+  {
+   "id": "incompleteness",
+   "label": "Incompleteness",
+   "anchor": "mathematics-physical-reality.html#godel",
+   "term": "incompleteness",
+   "people": [
+    "gödel--kurt",
+    "tarski--alfred"
+   ],
+   "text": "What Gödel's theorems say about formal systems, and what they do not say."
+  },
+  {
+   "id": "proof-evidence",
+   "label": "Proof versus evidence about nature",
+   "anchor": "mathematics-physical-reality.html#proof-observation",
+   "term": "proof",
+   "people": [],
+   "text": "A proof shows that if the axioms are true the conclusion is; it does not say whether the axioms are true of anything."
+  },
+  {
+   "id": "permitted-realized",
+   "label": "Permitted versus realized states",
+   "anchor": "mathematics-physical-reality.html#permitted-realized",
+   "term": "realized",
+   "people": [
+    "schrödinger--erwin",
+    "bohr--niels"
+   ],
+   "text": "A state the mathematics permits is not the same as a state realized in an experiment."
+  },
+  {
+   "id": "information-meaning",
+   "label": "Information without meaning",
+   "anchor": "mathematics-physical-reality.html#shannon",
+   "term": "meaning",
+   "people": [
+    "shannon--claude"
+   ],
+   "text": "Shannon set aside meaning and measured how many messages are possible and how likely each is."
+  },
+  {
+   "id": "limits-of-prediction",
+   "label": "Limits on prediction",
+   "anchor": "mathematics-physical-reality.html#chaos",
+   "term": "prediction",
+   "people": [
+    "lorenz--edward",
+    "poincaré--henri"
+   ],
+   "text": "Exact, deterministic equations can still defeat prediction by amplifying tiny uncertainties."
+  },
+  {
+   "id": "universality",
+   "label": "The same number everywhere",
+   "anchor": "mathematics-physical-reality.html#feigenbaum",
+   "term": "constant",
+   "people": [
+    "feigenbaum--mitchell"
+   ],
+   "text": "Period-doubling in simple nonlinear rules produces a constant that recurs across different systems."
+  },
+  {
+   "id": "irreducible-simple-rules",
+   "label": "Simple rules, irreducible behaviour",
+   "anchor": "mathematics-physical-reality.html#wolfram",
+   "term": "Rule 30",
+   "people": [
+    "wolfram--stephen"
+   ],
+   "text": "Very simple cell-by-cell rules can produce behaviour that cannot be shortcut."
+  }
+ ],
+ "relations": [
+  [
+   "quality",
+   "dynamic-quality",
+   "is developed as"
+  ],
+  [
+   "quality",
+   "static-quality",
+   "is developed as"
+  ],
+  [
+   "dynamic-quality",
+   "static-quality",
+   "contrasts with"
+  ],
+  [
+   "static-quality",
+   "four-levels",
+   "is arranged in"
+  ],
+  [
+   "quality",
+   "classical-romantic",
+   "joins"
+  ],
+  [
+   "quality",
+   "subject-object",
+   "comes before"
+  ],
+  [
+   "four-levels",
+   "morality-levels",
+   "grounds"
+  ],
+  [
+   "quality",
+   "arete",
+   "echoes"
+  ],
+  [
+   "subject-object",
+   "radical-empiricism",
+   "parallels"
+  ],
+  [
+   "quality",
+   "quality-without-a-name",
+   "echoed by"
+  ],
+  [
+   "quality",
+   "tao-naming",
+   "substituted for"
+  ],
+  [
+   "dynamic-quality",
+   "renewed-creation",
+   "compared with"
+  ],
+  [
+   "dynamic-quality",
+   "khudi",
+   "compared with"
+  ],
+  [
+   "four-levels",
+   "three-forms",
+   "compared with"
+  ],
+  [
+   "four-levels",
+   "rumi-transformation",
+   "compared with"
+  ],
+  [
+   "quality",
+   "map-territory",
+   "compared with"
+  ],
+  [
+   "quality-without-a-name",
+   "centers-wholeness",
+   "produced by"
+  ],
+  [
+   "centers-wholeness",
+   "pattern-language",
+   "grows out of"
+  ],
+  [
+   "what-is-a-pattern",
+   "discovered-constructed",
+   "is argued as"
+  ],
+  [
+   "what-is-a-pattern",
+   "naqsh",
+   "includes"
+  ],
+  [
+   "khudi",
+   "self-overcoming",
+   "compared with"
+  ],
+  [
+   "khudi",
+   "perfect-human",
+   "draws on"
+  ],
+  [
+   "khudi",
+   "rumi-transformation",
+   "draws on"
+  ],
+  [
+   "perfect-human",
+   "renewed-creation",
+   "both from Ibn ʿArabi"
+  ],
+  [
+   "soul-translation",
+   "nafs",
+   "includes"
+  ],
+  [
+   "soul-translation",
+   "ruh",
+   "includes"
+  ],
+  [
+   "soul-translation",
+   "psyche",
+   "includes"
+  ],
+  [
+   "soul-translation",
+   "prana",
+   "includes"
+  ],
+  [
+   "soul-translation",
+   "qi",
+   "includes"
+  ],
+  [
+   "tao-naming",
+   "wu-wei",
+   "leads to"
+  ],
+  [
+   "samadhi",
+   "hinting",
+   "is a case of"
+  ],
+  [
+   "dhawq",
+   "hinting",
+   "is a case of"
+  ],
+  [
+   "cosmic-consciousness",
+   "hinting",
+   "is a case of"
+  ],
+  [
+   "cosmic-consciousness",
+   "three-forms",
+   "is the third of"
+  ],
+  [
+   "cosmic-consciousness",
+   "evolutionary-inference",
+   "supports"
+  ],
+  [
+   "samadhi",
+   "flow",
+   "compared with"
+  ],
+  [
+   "samadhi",
+   "absorption",
+   "compared with"
+  ],
+  [
+   "samadhi",
+   "breath-attention",
+   "compared with"
+  ],
+  [
+   "self-remembering",
+   "waking-sleep",
+   "responds to"
+  ],
+  [
+   "self-remembering",
+   "absorption",
+   "compared with"
+  ],
+  [
+   "shadow",
+   "individuation",
+   "is worked through in"
+  ],
+  [
+   "monomyth",
+   "teaching-story",
+   "contrasted with"
+  ],
+  [
+   "map-territory",
+   "habits-of-attention",
+   "extends to"
+  ],
+  [
+   "map-territory",
+   "mental-models",
+   "extends to"
+  ],
+  [
+   "map-territory",
+   "stopping-the-world",
+   "dramatized by"
+  ],
+  [
+   "map-territory",
+   "two-senses-consciousness",
+   "tested on"
+  ],
+  [
+   "map-territory",
+   "cash-value",
+   "ends with"
+  ],
+  [
+   "habits-of-attention",
+   "metaphor",
+   "compared with"
+  ],
+  [
+   "three-cultures",
+   "three-forms",
+   "compared with"
+  ],
+  [
+   "hard-problem",
+   "two-senses-consciousness",
+   "sharpens"
+  ],
+  [
+   "hard-problem",
+   "working-proposition",
+   "set beside"
+  ],
+  [
+   "axioms-conventions",
+   "formalism",
+   "leads to"
+  ],
+  [
+   "formalism",
+   "incompleteness",
+   "is limited by"
+  ],
+  [
+   "incompleteness",
+   "proof-evidence",
+   "is kept apart from"
+  ],
+  [
+   "proof-evidence",
+   "permitted-realized",
+   "leads to"
+  ],
+  [
+   "information-meaning",
+   "limits-of-prediction",
+   "belongs with"
+  ],
+  [
+   "limits-of-prediction",
+   "universality",
+   "belongs with"
+  ],
+  [
+   "universality",
+   "irreducible-simple-rules",
+   "belongs with"
+  ],
+  [
+   "working-proposition",
+   "organization-of-life",
+   "builds on"
+  ],
+  [
+   "working-proposition",
+   "intelligible-nature",
+   "builds on"
+  ],
+  [
+   "authority",
+   "elephant",
+   "is illustrated by"
+  ],
+  [
+   "authority",
+   "hinting",
+   "follows from"
+  ],
+  [
+   "monomyth",
+   "reconstructive-memory",
+   "compared with"
+  ]
+ ],
+ "merge_index": {
+  "dhawq": "dhawq"
+ },
+ "display": {
+  "lakoff--george--and-mark-johnson": "George Lakoff and Mark Johnson",
+  "sapir--edward--and-benjamin-lee-whorf": "Edward Sapir and Benjamin Lee Whorf",
+  "rajneesh--acharya": "Acharya Rajneesh (Osho)",
+  "jili--abd-al-karim": "ʿAbd al-Karīm al-Jīlī",
+  "ghazali": "al-Ghazali",
+  "ibn-arabi": "Ibn ʿArabi",
+  "ibn-sina--avicenna": "Ibn Sina (Avicenna)",
+  "laozi": "Laozi",
+  "hush-dar-dam": "Hush dar dam",
+  "i-ching": "I Ching",
+  "tao-te-ching": "Tao Te Ching",
+  "qayd": "Qayd (delimitation)",
+  "mevlevi": "Mevlevi order",
+  "don-juan": "don Juan Matus",
+  "naqshband--baha-al-din": "Baha al-Din Naqshband",
+  "gopi-krishna": "Gopi Krishna",
+  "nasruddin--mulla": "Mulla Nasruddin",
+  "vijnana-bhairava-tantra": "Vijñāna Bhairava Tantra",
+  "cosmic-consciousness": "Cosmic Consciousness (book)",
+  "zen-and-the-brain": "Zen and the Brain (book)"
+ },
+ "profile_subjects": {
+  "muhammad-iqbal": "iqbal--muhammad",
+  "robert-pirsig": "pirsig--robert-m"
+ },
+ "box_overrides": {
+  "cmp-hinting": {
+   "remove": [
+    "laozi",
+    "rajneesh--acharya",
+    "austin--james-h"
+   ]
+  },
+  "cmp-carpet": {
+   "add": [
+    "alexander--christopher",
+    "pirsig--robert-m",
+    "jung--carl-gustav"
+   ]
+  }
+ }
+}

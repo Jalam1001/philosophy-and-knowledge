@@ -34,12 +34,12 @@
   }
 
   function skipped(el) {
-    return !el || !!el.closest("nav, .toc, .essay-nav, .listen-bar, .bar-actions, footer, header.site, .credit");
+    return !el || !!el.closest("nav, .toc, .essay-nav, .listen-bar, .bar-actions, footer, header.site, .credit, .no-listen");
   }
 
   function textOf(el) {
     var clone = el.cloneNode(true);
-    var drop = clone.querySelectorAll("nav, .credit, .listen-bar, .bar-actions, script, style, svg");
+    var drop = clone.querySelectorAll("nav, .credit, .no-listen, .gi-rel, .listen-bar, .bar-actions, script, style, svg");
     for (var i = 0; i < drop.length; i++) drop[i].parentNode.removeChild(drop[i]);
     // Detached nodes may not insert breaks between a heading/link and a following <p>.
     var blocks = clone.querySelectorAll("p, h1, h2, h3, h4, h5, h6, li, blockquote, dd, dt, figcaption");

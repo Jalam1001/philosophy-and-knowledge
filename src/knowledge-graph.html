@@ -1,0 +1,44 @@
+<p class="kicker">Map</p>
+<h1>Knowledge graph</h1>
+<p class="lede">A map of the whole book: the essays and the questions that open them, every thinker in the Thinker index, and the main concepts the essays follow, joined by the connections the book itself draws.</p>
+
+<p>Tap or click any node to light up what it connects to and to read where it sits in the book. Search by name, switch whole kinds of node on and off, and zoom in on a neighbourhood. Everything shown here is also written out as a plain list <a href="#graph-text-index">below the graph</a>, which works without scripts and can be read aloud with the Listen button.</p>
+
+<div class="kg no-listen" id="kg" hidden>
+  <div class="kg-controls" role="group" aria-label="Graph controls">
+    <div class="kg-search">
+      <label for="kg-q">Search the graph</label>
+      <input type="search" id="kg-q" placeholder="Pirsig, khudi, map and territory…" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <ul id="kg-results" class="kg-results" aria-label="Search results" hidden></ul>
+    </div>
+    <div class="kg-filters" role="group" aria-label="Show or hide kinds of node" id="kg-filters"></div>
+  </div>
+  <div class="kg-main">
+    <div class="kg-stage" id="kg-stage">
+          <div class="kg-tools" role="group" aria-label="View">
+      <button type="button" id="kg-zin" aria-label="Zoom in">+</button>
+      <button type="button" id="kg-zout" aria-label="Zoom out">−</button>
+      <button type="button" id="kg-reset" class="kg-reset">Reset view</button>
+    </div>
+      <svg id="kg-svg" tabindex="0" role="group" aria-label="Knowledge graph of the book. Use the search box and the node details panel, or read the text index below the graph." preserveAspectRatio="xMidYMid meet"></svg>
+      <aside class="kg-panel" id="kg-panel" aria-label="Node details" aria-live="polite">
+        <div class="kg-panel-empty"><p>Select a node to see what it is, where it appears in the book, and what it connects to.</p><p class="small">The links in this panel go straight to the passage in the book.</p></div>
+      </aside>
+    </div>
+  </div>
+  <p class="kg-hint small">Drag to move the map; pinch or use the + and − buttons to zoom (on a computer, hold Ctrl or ⌘ and scroll). To scroll the page on a phone, drag from outside the map.</p>
+  <p class="kg-status small" id="kg-status" role="status" aria-live="polite"></p>
+</div>
+<noscript><p class="kg-nojs">The interactive map needs JavaScript. The complete list of nodes and connections is below, and it works without it.</p></noscript>
+
+<aside class="note no-listen" id="graph-key">
+<p class="tag">Reading the map</p>
+<p><strong>Shapes.</strong> Rounded squares are essays (coloured as on the home page); diamonds are questions; circles are thinkers, schools, and figures from the Thinker index; hexagons are concepts; triangles are works that have their own entry in the index.</p>
+<p><strong>Lines.</strong> A thin grey line means a thinker appears in an essay, a concept is treated in it, or a question opens into it. A heavier line joins two thinkers who are compared in one of the "New comparison" boxes. A dashed line joins two concepts the essays relate, or two essays that link to each other.</p>
+<p><strong>Where it comes from.</strong> The connections are read from the book itself by <code>tools/build_graph.py</code>: the Thinker index, the "New comparison" boxes, the links between essays, and the home page. The concepts are listed by hand in <code>tools/graph_concepts.json</code>, and each one is checked against the passage it points to. A line shows that the book connects two things, not that they agree.</p>
+<p><a href="img/knowledge-graph.svg">The whole graph as one picture (SVG)</a> · <a href="img/knowledge-graph.png">PNG</a></p>
+</aside>
+
+<!--GRAPH-JSON-->
+
+<!--GRAPH-INDEX-->

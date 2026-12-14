@@ -38,6 +38,7 @@ def clean(body):
     body = drop(body, r'<svg class="watermark".*?</svg>')
     body = drop(body, r'<svg class="hero-bg".*?</svg>')
     body = drop(body, r'<p class="pdf-link">.*?</p>')
+    body = drop(body, r'<p class="graph-link">.*?</p>')
     body = body.replace(' loading="lazy"', "")
     return body
 
