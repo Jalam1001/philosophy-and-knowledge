@@ -16,9 +16,12 @@
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   root.hidden = false;
 
-  var TYPE = { essay: "Essay", question: "Question", thinker: "Thinker", concept: "Concept", work: "Work" };
-  var TYPE_PLURAL = { essay: "Essays", question: "Questions", thinker: "Thinkers", concept: "Concepts", work: "Works" };
-  var MINPX = { essay: 11, question: 5, thinker: 4, concept: 5, work: 4.5 };
+  var TYPE = { essay: "Essay", question: "Question", thinker: "Thinker", concept: "Concept", work: "Work",
+    text: "Religious text", mechanism: "Scientific mechanism", discipline: "Research discipline" };
+  var TYPE_PLURAL = { essay: "Essays", question: "Questions", thinker: "Thinkers", concept: "Concepts", work: "Works",
+    text: "Religious texts", mechanism: "Mechanisms", discipline: "Disciplines" };
+  var TYPES = ["essay", "question", "thinker", "concept", "work", "text", "mechanism", "discipline"];
+  var MINPX = { essay: 11, question: 5, thinker: 4, concept: 5, work: 4.5, text: 6, mechanism: 5, discipline: 5 };
   var PHRASE = {
     appears: ["Appears in", "Thinkers who appear"], subject: ["Has a thinker essay or page", "About"],
     compared: ["Compared with", "Compared with"], crosslink: ["Cross-linked with", "Cross-linked with"],
@@ -27,9 +30,28 @@
     influenced: ["Influenced (documented)", "Influenced by (documented)"], authored: ["Wrote", "Written by"],
     translated: ["Translated", "Translated by"], commentary: ["Commentary on", "Commentary by"], studied: ["Wrote about", "Written about by"],
     discusses: ["Discusses", "Discussed in"], part: ["Part of", "Includes"], distinguished: ["Distinguished from", "Distinguished from"],
-    collaborated: ["Worked with", "Worked with"]
+    collaborated: ["Worked with", "Worked with"],
+    precursor: ["Preceded (precursor, not a documented influence)", "Preceded by (precursor, not a documented influence)"],
+    interpreted: ["Interpreted", "Interpreted by"], parallel: ["Philosophical parallel with", "Philosophical parallel with"],
+    foundation: ["Theological foundation for", "Theological foundation"],
+    mechanism: ["Scientific mechanism: leads to", "Scientific mechanism: comes from"],
+    crossdisc: ["Cross-disciplinary connection to", "Cross-disciplinary connection from"],
+    field: ["Studied in (field)", "Studies"], researched: ["Investigated", "Investigated by"],
+    theme: ["Takes up the theme of", "A theme for"]
   };
-  var ORDER = ["subject", "part", "influenced", "authored", "commentary", "translated", "collaborated", "studied", "discusses", "distinguished",
+  /* connection families for the connection filter */
+  var FAMILY = [
+    ["influence", "Influence and interpretation", ["influenced", "precursor", "interpreted", "studied", "collaborated"]],
+    ["parallel", "Comparisons and parallels", ["compared", "parallel"]],
+    ["theology", "Theological foundation", ["foundation"]],
+    ["science", "Scientific mechanism and research", ["mechanism", "field", "researched"]],
+    ["cross", "Cross-disciplinary and conceptual", ["crossdisc", "theme", "relates", "distinguished"]],
+    ["writings", "Writings and pages", ["authored", "translated", "commentary", "discusses", "part", "subject"]],
+    ["book", "Where it sits in the book", ["appears", "treated", "develops", "crosslink", "opens", "guides", "names"]]
+  ];
+  var FAM_OF = {}; FAMILY.forEach(function (f) { f[2].forEach(function (k) { FAM_OF[k] = f[0]; }); });
+  var ORDER = ["subject", "part", "foundation", "influenced", "precursor", "interpreted", "authored", "commentary", "translated", "collaborated",
+    "studied", "mechanism", "field", "researched", "crossdisc", "theme", "parallel", "discusses", "distinguished",
     "relates", "compared", "develops", "treated", "appears", "crosslink", "opens", "guides", "names"];
 
   var nodes = {}, list = D.nodes, edges = D.edges, adj = {};
@@ -59,6 +81,7 @@
   edges.forEach(function (e) {
     var a = nodes[e.s], b = nodes[e.t];
     e.el = el("line", { x1: a.x, y1: a.y, x2: b.x, y2: b.y, "class": "e e-" + e.k }, gE);
+    e.fam = FAM_OF[e.k] || "book";
   });
   function shapeFor(n, g) {
     var r = n.r, t = n.t;
@@ -70,14 +93,21 @@
       return el("polygon", { points: pts.join(" ") }, g);
     }
     if (t === "work") return el("path", { d: "M0 " + (-r * 1.2) + " L" + r * 1.1 + " " + r * 0.85 + " L" + (-r * 1.1) + " " + r * 0.85 + "Z" }, g);
+    if (t === "text" || t === "discipline") {
+      var n2 = t === "text" ? 8 : 5, a0 = t === "text" ? Math.PI / 8 : -Math.PI / 2, rr = r * (t === "text" ? 1.12 : 1.2), p2 = [];
+      for (var j = 0; j < n2; j++) p2.push((rr * Math.cos(a0 + 2 * Math.PI / n2 * j)).toFixed(1) + "," + (rr * Math.sin(a0 + 2 * Math.PI / n2 * j)).toFixed(1));
+      return el("polygon", { points: p2.join(" ") }, g);
+    }
+    if (t === "mechanism") return el("rect", { x: -r * 1.35, y: -r * 0.8, width: r * 2.7, height: r * 1.6, rx: r * 0.8 }, g);
     return el("circle", { r: r }, g);
   }
   list.forEach(function (n) {
-    var cls = "n n-" + n.t + (n.t === "essay" ? " k-" + n.key : "") + (n.guide ? " guide" : "");
+    var cls = "n n-" + n.t + (n.t === "essay" ? " k-" + n.key : "") + (n.guide ? " guide" : "") + (n.hub ? " hub" : "");
     var g = el("g", { "class": cls, "data-id": n.id, role: "button", "aria-label": n.l + ", " + (n.sub || TYPE[n.t]).toLowerCase() + ", " + n.deg + " connections" }, gN);
     if (n.t === "essay") g.setAttribute("tabindex", "0");
     n.g = g;
     el("circle", { "class": "halo", r: n.r * 1.9 + 3 }, g);
+    if (n.hub) el("circle", { "class": "hub-ring", r: n.r * 1.55 }, g);
     shapeFor(n, g);
     n.lab = el("text", { "class": "lab", "aria-hidden": "true", y: n.r + 13, "text-anchor": "middle" }, g);
     n.lab.textContent = n.t === "essay" ? (n.profile ? (n.sl || n.short.split(" ").slice(-1)[0] + " essay") : n.num + " " + n.short.split(",")[0].split(" and ")[0]) : n.l;
@@ -125,7 +155,7 @@
   function updateLabels() {
     var pu = geo.pu0 * view.k;
     list.forEach(function (n) {
-      var show = n.t === "essay" || n === selected || neigh[n.id] || hits[n.id] ||
+      var show = n.t === "essay" || n.hub || n === selected || neigh[n.id] || hits[n.id] ||
         (!selected && (n.deg * pu * (n.t === "thinker" || n.t === "work" ? 1 : 0.85) >= 8));
       n.g.classList.toggle("lab-on", !!show);
     });
@@ -173,8 +203,28 @@
 
   /* ---------- selection ---------- */
   var selected = null, neigh = {}, nEdges = {}, hits = {};
+  function edgeShown(e) { return famOn[e.fam] !== false && nodes[e.s].on && nodes[e.t].on; }
+  var focusOn = false;
+  function setFocus(on) {
+    focusOn = !!on && !!selected;
+    root.classList.toggle("focus", focusOn);
+    var fb = panel.querySelector(".kg-focus");
+    if (fb) { fb.setAttribute("aria-pressed", focusOn ? "true" : "false"); fb.textContent = focusOn ? "Show the whole map" : "Focus on this neighbourhood"; }
+    if (focusOn) fitNeighbourhood(); 
+    status.textContent = focusOn ? "Showing only " + selected.l + " and its connections." : "Showing the whole map.";
+  }
+  function fitNeighbourhood() {
+    var ids = [selected.id].concat(Object.keys(neigh)), x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    ids.forEach(function (i) { var q = nodes[i]; x0 = Math.min(x0, q.x); y0 = Math.min(y0, q.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y); });
+    var pad = 40, bw = Math.max(80, x1 - x0 + 2 * pad), bh = Math.max(80, y1 - y0 + 2 * pad);
+    var fy = visibleFrac(), visH = (panelCoversBottom() ? geo.h * 2 * fy : geo.h) / geo.pu0, visW = geo.w / geo.pu0;
+    var k = clampK(Math.min(visW / bw, visH / bh));
+    var vy = (geo.h * fy - geo.offY) / geo.pu0, vx = (geo.w / 2 - geo.offX) / geo.pu0;
+    animateTo(k, vx - (x0 + x1) / 2 * k, vy - (y0 + y1) / 2 * k);
+  }
   function clearSel() {
     selected = null; neigh = {}; nEdges = {};
+    focusOn = false; root.classList.remove("focus");
     root.classList.remove("has-sel"); panel.classList.remove("open");
     list.forEach(function (n) { n.g.classList.remove("sel", "nb"); });
     edges.forEach(function (e) { e.el.classList.remove("on"); });
@@ -189,6 +239,7 @@
     selected = n; root.classList.add("has-sel");
     n.g.classList.add("sel");
     adj[id].forEach(function (a) {
+      if (!edgeShown(a.e)) return;
       neigh[a.o] = true; nEdges[a.e.i] = true;
       nodes[a.o].g.classList.add("nb"); a.e.el.classList.add("on");
     });
@@ -199,7 +250,8 @@
     updateLabels();
     status.textContent = "Selected " + n.l + ", " + (n.sub || TYPE[n.t]).toLowerCase() + ", with " + n.deg + " connections.";
     if (history.replaceState) history.replaceState(null, "", "#n=" + encodeURIComponent(id));
-    if (opts.center !== false) focusNode(n, opts.k || 1);
+    if (focusOn) { root.classList.add("focus"); fitNeighbourhood(); }
+    else if (opts.center !== false) focusNode(n, opts.k || 1);
   }
   function clearSelQuiet() {
     list.forEach(function (n) { n.g.classList.remove("sel", "nb"); });
@@ -228,8 +280,18 @@
     close.addEventListener("click", function () { clearSel(); });
     h("h2", { "class": "kg-pt" }, n.l, panel);
     if (n.d) h("p", { "class": "kg-pd" }, n.d, panel);
+    if (n.cau) { var cz = h("p", { "class": "kg-cau" }, null, panel); h("strong", null, "Caution: ", cz); cz.appendChild(document.createTextNode(n.cau)); }
     var po = h("p", { "class": "kg-po" }, null, panel);
     po.appendChild(link(n.t === "essay" ? "Read this page →" : "Read in the book →", n.h, "kg-open"));
+    var fbtn2 = h("button", { type: "button", "class": "kg-focus", "aria-pressed": focusOn ? "true" : "false" }, focusOn ? "Show the whole map" : "Focus on this neighbourhood", po);
+    fbtn2.addEventListener("click", function () { setFocus(!focusOn); });
+    if (n.ext && n.ext.length) {
+      var ex = h("div", { "class": "kg-read kg-ext" }, null, panel);
+      h("p", { "class": "kg-read-h" }, "In the companion book, The Energy of Life", ex);
+      var ulx = h("ul", null, null, ex);
+      n.ext.forEach(function (x) { var a2 = link(x[0], x[1], "ext"); h("li", null, null, ulx).appendChild(a2); });
+      h("p", { "class": "kg-ext-note" }, "These links leave this book and open the companion book.", ex);
+    }
     // essays and pages about this node (a thinker's own page and essays, or the thinker page an essay belongs to)
     var reads = adj[n.id].filter(function (a) { return (a.e.k === "subject" || a.e.k === "part") && nodes[a.o].t === "essay"; });
     if (n.also) n.also.forEach(function (hh) { reads.push({ href: hh }); });
@@ -265,7 +327,9 @@
         var note = "";
         if (a.e.k === "relates") note = a.side === "s" ? " (" + a.e.l + ")" : " (" + a.e.l + " this)";
         else if (a.e.k === "compared") note = " (" + a.e.l.replace("compared in ", "") + ")";
+        else if ((a.e.k === "mechanism" || a.e.k === "crossdisc") && a.e.l) note = " (" + a.e.l.replace(/:$/, "") + ")";
         if (note) li.appendChild(document.createTextNode(note));
+        if (!edgeShown(a.e)) { li.classList.add("kg-hidden-edge"); li.appendChild(document.createTextNode(" (hidden on the map by a filter)")); }
         if (a.e.w && a.e.cur) h("span", { "class": "kg-why" }, a.e.w, li);
         if (a.e.refs && a.e.refs.length && (a.e.k === "appears" || a.e.k === "compared" || a.e.cur || a.e.k === "treated")) {
           var refs = h("span", { "class": "kg-refs" }, null, li);
@@ -280,7 +344,7 @@
   var fbox = document.getElementById("kg-filters");
   var counts = {}; list.forEach(function (n) { counts[n.t] = (counts[n.t] || 0) + 1; });
   var fbtn = {};
-  ["essay", "question", "thinker", "concept", "work"].forEach(function (t) {
+  TYPES.forEach(function (t) {
     var b = h("button", { type: "button", "class": "kg-f f-" + t, "aria-pressed": "true", "data-t": t }, null, fbox);
     var ic = el("svg", { viewBox: "-12 -12 24 24", "class": "kg-ico i-" + t, "aria-hidden": "true" });
     var tmp = { r: 8, t: t }; shapeFor(tmp, ic); b.appendChild(ic);
@@ -289,10 +353,31 @@
     b.addEventListener("click", function () { setType(t, b.getAttribute("aria-pressed") !== "true"); });
     fbtn[t] = b;
   });
+  var famOn = {}, rbox = document.getElementById("kg-rfilters"), rbtn = {};
+  if (rbox) FAMILY.forEach(function (f) {
+    famOn[f[0]] = true;
+    var n0 = edges.filter(function (e) { return e.fam === f[0]; }).length;
+    var b = h("button", { type: "button", "class": "kg-f kg-rf rf-" + f[0], "aria-pressed": "true" }, null, rbox);
+    var ic = el("svg", { viewBox: "0 0 24 12", "class": "kg-ico kg-lico", "aria-hidden": "true" });
+    el("line", { x1: 1, y1: 6, x2: 23, y2: 6, "class": "e-" + f[2][0] }, ic); b.appendChild(ic);
+    b.appendChild(document.createTextNode(f[1] + " "));
+    h("span", { "class": "kg-cnt" }, n0, b);
+    b.addEventListener("click", function () { setFam(f[0], b.getAttribute("aria-pressed") !== "true"); });
+    rbtn[f[0]] = b;
+  });
+  function setFam(f, on) {
+    famOn[f] = on; rbtn[f].setAttribute("aria-pressed", on ? "true" : "false");
+    refreshEdges();
+    if (selected) select(selected.id, { center: false });
+    status.textContent = rbtn[f].textContent.replace(/\s*\d+$/, "") + (on ? " connections shown." : " connections hidden.");
+  }
+  function refreshEdges() { edges.forEach(function (e) { e.el.classList.toggle("off", !edgeShown(e)); }); }
+  var more = document.getElementById("kg-more");
+  if (more && window.matchMedia && matchMedia("(min-width: 821px)").matches) more.open = true;
   function setType(t, on) {
     fbtn[t].setAttribute("aria-pressed", on ? "true" : "false");
     list.forEach(function (n) { if (n.t === t) { n.on = on; n.g.classList.toggle("off", !on); } });
-    edges.forEach(function (e) { e.el.classList.toggle("off", !(nodes[e.s].on && nodes[e.t].on)); });
+    refreshEdges();
     if (selected && !selected.on) clearSel();
     runSearch();
     status.textContent = TYPE_PLURAL[t] + (on ? " shown." : " hidden.");
@@ -417,6 +502,7 @@
   document.getElementById("kg-zout").addEventListener("click", function () { zoomAt(1 / 1.4, W / 2, H / 2); });
   document.getElementById("kg-reset").addEventListener("click", function () {
     qEl.value = ""; Object.keys(fbtn).forEach(function (t) { if (fbtn[t].getAttribute("aria-pressed") !== "true") setType(t, true); });
+    Object.keys(rbtn).forEach(function (f) { if (!famOn[f]) { famOn[f] = true; rbtn[f].setAttribute("aria-pressed", "true"); } }); refreshEdges();
     runSearch(); clearSel(); resetView(); status.textContent = "View reset.";
   });
 
@@ -431,5 +517,5 @@
     var mm = /^#n=(.+)$/.exec(location.hash);
     if (mm && nodes[decodeURIComponent(mm[1])]) select(decodeURIComponent(mm[1]), { center: true, k: 1.8 });
   });
-  window.kg = { select: select, nodes: nodes, view: view, resetView: resetView };
+  window.kg = { select: select, nodes: nodes, view: view, resetView: resetView, setFocus: setFocus, setFam: setFam, setType: setType };
 })();

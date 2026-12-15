@@ -2,6 +2,27 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.4 (December 14, 2026)
+
+**Suhrawardi**
+- New thinker page, `suhrawardi.html`: the illustrated poster (reproduced unchanged), the summary *Suhrawardi (1154–1191)* (verbatim), an editorial "At a glance" sourced to the Stanford Encyclopedia of Philosophy, related thinkers and concepts, links to the companion book, and references and readings.
+- The complete article, *Shihab al-Din Yahya Suhrawardi (1154–1191): The Philosophy of Illumination: Light, Consciousness, Knowledge and the Energy of Life*, on its own page, `suhrawardi-essay.html`, verbatim with its three figures. `tools/check_verbatim.py` now also compares captions, footers and inline SVG figures.
+- Editor's notes: the article's wording of Qur'an 24:35 differs by one word from Pickthall's ("likeness" for "similitude") and is left as written; al-Ghazali is shown as a precursor, not a documented influence, following the Stanford Encyclopedia; contested science (biophoton signalling, quantum biology, photobiomodulation) is marked as such; the poster's one misspelling ("wavelengnhs") is noted, not corrected.
+- Links added from the thinker index, the home page, the Contents menu, the readings page, the Nasr pages, and the Light Verse and Ibn ʿArabi sections of essay 3. New index entries for the scientists the article names: Maxwell, Planck, Mitchell, Lane, Hamblin, Jeffery, Fosbury and Moore-Ede.
+- The Nasr page now records his collaboration with Henry Corbin on *Histoire de la philosophie islamique* (1964).
+
+**Knowledge graph**
+- **Light** is a new hub joining theological, philosophical and scientific threads: Qur'an 24:35, al-Ghazali's *Niche of Lights*, Suhrawardi's Light of Lights and knowledge by presence, Ibn ʿArabi, Rumi, Corbin and Nasr; electromagnetic radiation, photons, photosynthesis, mitochondrial respiration, ATP, photobiomodulation, circadian biology and biophotons; and the researchers behind them.
+- Three new node types, each with its own shape and colour: religious text, scientific mechanism, research discipline.
+- New connection kinds: precursor, intellectual interpretation, philosophical parallel, theological foundation, scientific mechanism, cross-disciplinary connection, studied in, investigated, theme. Influence is shown only where sources document it (Plato, Avicenna and ancient Persian wisdom on Suhrawardi; Suhrawardi on Mulla Sadra); metaphysics is never shown as a scientific mechanism.
+- Nasr now connects to Suhrawardi, Corbin, Islamic philosophy, traditional metaphysics, modern science and the critique of modernity, besides his earlier connections.
+- Scientific nodes link to sections of the companion book *The Energy of Life*; contested science carries a caution.
+- Usability: stronger dimming of unrelated nodes, a filter by family of connection, a "Focus on this neighbourhood" mode, and type filters for all eight node types.
+- Graph size: 263 nodes and 915 connections (was 226 and 742).
+
+**PDF edition**
+- The two Suhrawardi pages have been added; the PDF has grown from 175 to 196 pages.
+
 ## v0.3 (December 14, 2026)
 
 **Seyyed Hossein Nasr**

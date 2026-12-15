@@ -21,7 +21,7 @@ CHAPTERS = [("index", "Introduction")]
 CHAPTERS += [(s, t) for s, _, t, _ in build.ESSAYS]
 for s, _, t, _ in build.PROFILES:
     CHAPTERS.append((s, t))
-    CHAPTERS += [(a[0], a[2].replace("Essay: ", "Essay on Nasr: ")) for a in build.ARTICLES if a[4] == s]
+    CHAPTERS += [(a[0], a[2].replace("Essay: ", "Essay on " + t.split(": ", 1)[-1].split()[-1] + ": ")) for a in build.ARTICLES if a[4] == s]
 CHAPTERS += [("thinkers", "Thinker index")]
 SLUGS = {s for s, _ in CHAPTERS}
 
@@ -62,7 +62,7 @@ def rewrite(body, slug):
 def poster_jpegs(tmp):
     """Full-resolution JPEG copies of the posters for the PDF (smaller than the PNGs, same pixels)."""
     out = {}
-    for name in ("iqbal-poster", "pirsig-poster", "nasr-poster"):
+    for name in ("iqbal-poster", "pirsig-poster", "nasr-poster", "suhrawardi-poster"):
         src = ROOT / f"{name}.png"
         if src.exists():
             dst = pathlib.Path(tmp) / f"{name}.jpg"

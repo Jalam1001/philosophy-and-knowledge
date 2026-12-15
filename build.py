@@ -16,10 +16,12 @@ ESSAYS = [
 PROFILES = [
  ("muhammad-iqbal", "selfhood", "Thinker essay: Muhammad Iqbal", "Muhammad Iqbal: From Indian Patriotism to Muslim Nationalism. Nietzsche, the Superman, and the Sufi ideal of human perfection, with Rumi, Ibn Arabi, and Teilhard de Chardin."),
  ("robert-pirsig", "selfhood", "Thinker essay: Robert M. Pirsig", "Robert M. Pirsig: A Life in Pursuit of Quality. From motorcycle maintenance to the Metaphysics of Quality: classical and romantic understanding, Dynamic and Static Quality, and the four levels of value."),
+ ("suhrawardi", "reason", "Thinker page: Suhrawardi", "Suhrawardi (1154–1191): The Philosophy of Illumination. Light, consciousness, knowledge and the energy of life: the poster, a summary, and the complete article on the Light Verse, the Light of Lights, knowledge by presence, the imaginal world, and light in physics and biology."),
  ("seyyed-hossein-nasr", "reason", "Thinker page: Seyyed Hossein Nasr", "Seyyed Hossein Nasr: Sacred Knowledge, Universal Wisdom, and the Crisis of Modern Civilization. A summary, a poster, and two essays on sacred knowledge, perennial philosophy, Sufism, science and nature, and his Sufi commentary on the Tao Te Ching."),
 ]
 # Essays that belong to a thinker page (listed under it in the menu; pager goes back to the thinker page).
 ARTICLES = [
+ ("suhrawardi-essay", "reason", "Essay: The complete article", "Shihab al-Din Yahya Suhrawardi (1154–1191). The Philosophy of Illumination: Light, Consciousness, Knowledge and the Energy of Life. The Light Verse, al-Ghazali, the Light of Lights, knowledge by presence, the imaginal world, Corbin and Nasr, and light in physics, photosynthesis, mitochondria and biological rhythms.", "suhrawardi"),
  ("nasr-essay", "reason", "Essay: Sacred Knowledge and Modern Civilization", "Seyyed Hossein Nasr: Sacred Knowledge, Traditional Wisdom, and the Crisis of Modern Civilization. Perennial philosophy, Knowledge and the Sacred, the three Muslim sages, Mulla Sadra, Sufism, science and nature, sacred art, AI, and a critical evaluation.", "seyyed-hossein-nasr"),
  ("nasr-tao-te-ching", "reason", "Essay: Nasr, Lao Tzu, and the Tao Te Ching", "Nasr, Lao Tzu, and the Tao Te Ching: A Sufi Commentary on the Tao Te Ching: The Way and Its Virtue (2025). The Tao as ultimate reality, wu wei and surrender, unity and multiplicity.", "seyyed-hossein-nasr"),
 ]
@@ -98,6 +100,24 @@ THINKERS = {
   ("Ibn ʿArabi and al-Jili", "insan-al-kamil"),
   ("Rumi", "iqbal-rumi"),
   ("Pierre Teilhard de Chardin", "iqbal-teilhard"),
+ ],
+ "suhrawardi": [
+  ("Suhrawardi", "suhrawardi-bio"),
+  ("al-Ghazali", "s-quran"),
+  ("Ibn ʿArabi and Rumi", "s-knowledge"),
+  ("Henry Corbin and Seyyed Hossein Nasr", "s-knowledge"),
+ ],
+ "suhrawardi-essay": [
+  ("Suhrawardi", "sx-early-life"),
+  ("al-Ghazali", "sx-ghazali"),
+  ("Plato and Avicenna", "sx-illumination"),
+  ("Ibn ʿArabi and Rumi", "sx-ibn-arabi-rumi"),
+  ("Henry Corbin and Seyyed Hossein Nasr", "sx-corbin-nasr"),
+  ("Maxwell, Planck, Einstein", "sx-physics"),
+  ("Peter Mitchell and Nick Lane", "sx-mitochondria"),
+  ("Hamblin, Jeffery, Fosbury", "sx-photobiomodulation"),
+  ("Martin Moore-Ede", "sx-rhythms"),
+  ("Mulla Sadra", "sx-legacy"),
  ],
  "seyyed-hossein-nasr": [
   ("Seyyed Hossein Nasr", "nasr-bio"),

@@ -2,16 +2,20 @@
 <h1>Knowledge graph</h1>
 <p class="lede">A map of the whole book: the essays and the questions that open them, every thinker in the Thinker index, and the main concepts the essays follow, joined by the connections the book itself draws.</p>
 
-<p>Tap or click any node to light up what it connects to and to read where it sits in the book. Search by name, switch whole kinds of node on and off, and zoom in on a neighbourhood. Everything shown here is also written out as a plain list <a href="#graph-text-index">below the graph</a>, which works without scripts and can be read aloud with the Listen button.</p>
+<p>Tap or click any node to light up what it connects to and to read where it sits in the book; "Focus on this neighbourhood" in the details panel hides everything else. Search by name, switch kinds of node and kinds of connection on and off, and zoom in on a neighbourhood. For a place to start, try <a href="#n=c%3Alight">Light</a>, which joins the theological, philosophical and scientific threads, or <a href="#n=t%3Asuhrawardi">Suhrawardi</a>. Everything shown here is also written out as a plain list <a href="#graph-text-index">below the graph</a>, which works without scripts and can be read aloud with the Listen button.</p>
 
 <div class="kg no-listen" id="kg" hidden>
   <div class="kg-controls" role="group" aria-label="Graph controls">
     <div class="kg-search">
       <label for="kg-q">Search the graph</label>
-      <input type="search" id="kg-q" placeholder="Pirsig, khudi, Nasr, sacred knowledge…" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <input type="search" id="kg-q" placeholder="Light, Suhrawardi, Pirsig, khudi…" autocomplete="off" autocapitalize="off" spellcheck="false">
       <ul id="kg-results" class="kg-results" aria-label="Search results" hidden></ul>
     </div>
     <div class="kg-filters" role="group" aria-label="Show or hide kinds of node" id="kg-filters"></div>
+    <details class="kg-more" id="kg-more">
+      <summary>Filter by kind of connection</summary>
+      <div class="kg-filters kg-rfilters" role="group" aria-label="Show or hide kinds of connection" id="kg-rfilters"></div>
+    </details>
   </div>
   <div class="kg-main">
     <div class="kg-stage" id="kg-stage">
@@ -33,8 +37,10 @@
 
 <aside class="note no-listen" id="graph-key">
 <p class="tag">Reading the map</p>
-<p><strong>Shapes.</strong> Rounded squares are essays (coloured as on the home page); diamonds are questions; circles are thinkers, schools, and figures from the Thinker index; hexagons are concepts; triangles are works that have their own entry in the index.</p>
+<p><strong>Shapes.</strong> Rounded squares are essays and thinker pages (coloured as on the home page); diamonds are questions; circles are thinkers, schools, scientists and figures from the Thinker index; hexagons are concepts; triangles are works that have their own entry in the index; octagons are religious texts, such as Qur'an 24:35; pills are scientific mechanisms, such as photosynthesis; pentagons are research disciplines, such as circadian biology. The ringed hexagon is Light, a hub that gathers the theological, philosophical and scientific threads.</p>
 <p><strong>Lines.</strong> A thin grey line means a thinker appears in an essay, a concept is treated in it, or a question opens into it. A heavier line joins two thinkers who are compared in one of the "New comparison" boxes or in the essays. The heaviest line marks a documented influence, such as René Guénon on Nasr; a comparison is never shown as an influence. A dashed line joins two concepts the essays relate, or two essays that link to each other; a dotted line joins two ideas the book distinguishes, such as sacred and rational knowledge. Every connection carries a reason, shown in the details panel, and works both ways: select either end to see it.</p>
+<p><strong>Kinds of connection.</strong> The map keeps apart things that are easily run together. A <em>historical influence</em> is shown only where sources document it (Plato, Avicenna and ancient Persian wisdom on Suhrawardi; Suhrawardi on Mulla Sadra). A <em>precursor</em> came earlier and treated the same theme without a documented line of influence (al-Ghazali's Niche of Lights). An <em>intellectual interpretation</em> is a later scholar reading a thinker (Corbin and Nasr on Suhrawardi). A <em>philosophical parallel</em> is a likeness of ideas, not a claim of contact. A <em>theological foundation</em> is a scripture a thinker builds on. A <em>scientific mechanism</em> is a physical or biological process; metaphysical ideas are never shown as mechanisms, and where light meets consciousness the link is labelled philosophical symbolism. Contested science, such as biophoton signalling, quantum biology and photobiomodulation, carries a caution in the details panel. "Filter by kind of connection" switches each family on and off.</p>
+<p><strong>The companion book.</strong> Some scientific nodes link to sections of <a href="https://jalam1001.github.io/the-energy-of-life/">The Energy of Life</a>, a separate book on bioenergetics; those links are marked ↗ and leave this book.</p>
 <p><strong>Where it comes from.</strong> The connections are read from the book itself by <code>tools/build_graph.py</code>: the Thinker index, the "New comparison" boxes, the links between essays, and the home page. The concepts, the works, and the typed connections (wrote, influenced, distinguished from, and so on) are listed by hand in <code>data/graph_curated.json</code>, and each one is checked against the passage it points to. The finished graph is <a href="data/graph.json">data/graph.json</a>. A line shows that the book connects two things, not that they agree.</p>
 <p><a href="img/knowledge-graph.svg">The whole graph as one picture (SVG)</a> · <a href="img/knowledge-graph.png">PNG</a></p>
 </aside>

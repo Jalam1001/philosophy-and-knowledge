@@ -106,7 +106,7 @@ for slug, key, title, desc, parent in SITE.ARTICLES:
     name = title.split(": ", 1)[1]
     add_node("essay:" + slug, "essay", f"Essay on {pname}: {name}", text_of(h1), slug + ".html", key=key, page=slug + ".html", profile=True,
              short=name, num=None, sub=f"Essay on {pname}", kind=f"essay on {pname}", parent="essay:" + parent,
-             sl=pname + ": " + ("Tao Te Ching" if "Tao" in name else name.split(" and ")[0].split(",")[0]))
+             sl=pname + ": " + ("Tao Te Ching" if "Tao" in name else "full article" if "complete article" in name else name.split(" and ")[0].split(",")[0]))
     essay_order.append("essay:" + slug)
 page_to_essay = {nodes[i]["page"]: i for i in essay_order}
 
@@ -121,7 +121,7 @@ def default_display(name):
 
 kinds = CONC["index_kinds"]
 def kind_of(tid):
-    for k in ("work", "term", "school", "figure"):
+    for k in ("work", "term", "school", "figure", "scientist"):
         if tid in kinds[k]: return k
     return "person"
 
@@ -145,8 +145,8 @@ for al, target in aliases.items():
     t.setdefault("also", []).append(entries[al]["name"])
 
 merge = CONC.get("merge_index", {})
-tk_type = {"person": "thinker", "figure": "thinker", "school": "thinker", "work": "work", "term": "concept"}
-sub_label = {"person": "Thinker", "figure": "Figure", "school": "School or order", "work": "Work", "term": "Term"}
+tk_type = {"person": "thinker", "figure": "thinker", "school": "thinker", "work": "work", "term": "concept", "scientist": "thinker"}
+sub_label = {"person": "Thinker", "figure": "Figure", "school": "School or order", "work": "Work", "term": "Term", "scientist": "Scientist"}
 thinker_ids = []
 for tid, e in entries.items():
     if tid in aliases or tid in merge:
@@ -160,6 +160,8 @@ for tid, e in entries.items():
 
 # ---------------------------------------------------------------- concepts (curated, verified)
 problems = []
+COMPANION = "https://jalam1001.github.io/the-energy-of-life/"   # the only external site nodes may link to (checked by the crawler)
+SUB_OF_TYPE = {"concept": "Concept", "text": "Religious text", "mechanism": "Scientific mechanism", "discipline": "Research discipline"}
 for c in CONC["concepts"]:
     page, anchor = c["anchor"].split("#")
     txt = section_text(page, anchor)
@@ -173,8 +175,17 @@ for c in CONC["concepts"]:
             problems.append(f"concept {c['id']}: also-anchor {an_} missing")
         elif term_.lower() not in t2.lower():
             problems.append(f"concept {c['id']}: term '{term_}' not found at {an_}")
-    add_node("c:" + c["id"], "concept", c["label"], c["text"], c["anchor"], sub="Concept", page=page,
-             **({"a": c["aliases"]} if c.get("aliases") else {}), **({"also": [x[0] for x in c["also"]]} if c.get("also") else {}))
+    ctype = c.get("type", "concept")
+    extra = {}
+    if c.get("aliases"): extra["a"] = c["aliases"]
+    if c.get("also"): extra["also"] = [x[0] for x in c["also"]]
+    if c.get("hub"): extra["hub"] = 1
+    if c.get("caution"): extra["cau"] = c["caution"]
+    if c.get("ext"): extra["ext"] = c["ext"]
+    for _, url in c.get("ext", []):
+        if not url.startswith(COMPANION):
+            problems.append(f"concept {c['id']}: external link {url} is not in the companion book")
+    add_node("c:" + c["id"], ctype, c["label"], c["text"], c["anchor"], sub=c.get("sub") or SUB_OF_TYPE[ctype], page=page, **extra)
 # curated works (books named in the essays that have no Thinker-index entry of their own)
 for w in CONC.get("works", []):
     page, anchor = w["anchor"].split("#")
@@ -205,7 +216,9 @@ def nid(tid):
 # ---------------------------------------------------------------- edges
 KIND_LABEL = {"influenced": "influenced", "authored": "wrote", "translated": "translated", "commentary": "wrote a commentary on",
               "studied": "wrote about", "discusses": "discusses", "part": "part of", "compared": "compared", "distinguished": "distinguished from",
-              "collaborated": "worked with"}
+              "collaborated": "worked with", "precursor": "preceded", "interpreted": "interpreted", "parallel": "philosophical parallel",
+              "foundation": "theological foundation for", "mechanism": "scientific mechanism", "crossdisc": "cross-disciplinary connection",
+              "field": "studied in", "researched": "investigated", "theme": "takes up the theme of"}
 def section_title(href):
     pg, _, an = href.partition("#")
     el = page_soup(pg).find(id=an) if an else None
@@ -216,7 +229,8 @@ def section_title(href):
         el = h or el
     return text_of(el)
 E = {}   # key -> edge
-DIRECTED = {"relates", "influenced", "authored", "translated", "commentary", "studied", "discusses", "part"}
+DIRECTED = {"relates", "influenced", "authored", "translated", "commentary", "studied", "discusses", "part",
+            "precursor", "interpreted", "foundation", "mechanism", "crossdisc", "field", "researched", "theme"}
 def add_edge(a, b, kind, label, ref=None, directed=False, why=None, cur=False):
     if a == b or a not in nodes or b not in nodes:
         if cur:
@@ -454,7 +468,8 @@ def layout(W=W, H=H):
     ang = {i: 2 * math.pi * k / len(main_essays) - math.pi / 2 for k, i in enumerate(main_essays)}
     key_essay = {nodes[i]["key"]: i for i in main_essays}
     offs = {"essay:muhammad-iqbal": (0.6, 0.40), "essay:robert-pirsig": (-0.6, 0.40),
-            "essay:seyyed-hossein-nasr": (0.42, 0.42), "essay:nasr-essay": (0.2, 0.47), "essay:nasr-tao-te-ching": (0.68, 0.46)}
+            "essay:seyyed-hossein-nasr": (0.42, 0.42), "essay:nasr-essay": (0.2, 0.47), "essay:nasr-tao-te-ching": (0.68, 0.46),
+            "essay:suhrawardi": (-0.30, 0.40), "essay:suhrawardi-essay": (-0.55, 0.46)}
     rad = {}
     for i in ess:
         if nodes[i]["profile"]:
@@ -473,9 +488,12 @@ def layout(W=W, H=H):
         pos[ix[k]] = base + rng.normal(0, 60, 2)
     wk = {"appears": 0.8, "compared": 1.2, "develops": 1.1, "relates": 1.0, "treated": 1.3, "crosslink": 0.3,
           "subject": 1.5, "opens": 1.0, "guides": 1.0, "names": 0.4, "influenced": 1.2, "authored": 1.4, "translated": 1.0,
-          "commentary": 1.0, "studied": 1.0, "discusses": 1.0, "part": 1.5, "distinguished": 1.0, "collaborated": 1.0}
+          "commentary": 1.0, "studied": 1.0, "discusses": 1.0, "part": 1.5, "distinguished": 1.0, "collaborated": 1.0,
+          "precursor": 1.2, "interpreted": 1.2, "parallel": 1.0, "foundation": 1.3, "mechanism": 1.6, "crossdisc": 1.2, "field": 1.4,
+          "researched": 1.5, "theme": 1.0}
     ei = np.array([[ix[e["s"]], ix[e["t"]]] for e in edges]); ew = np.array([wk[e["k"]] for e in edges])
-    radius = np.array([{"essay": 22, "question": 9, "thinker": 6 + min(math.sqrt(nodes[k]["deg"]), 4), "concept": 9, "work": 8}[nodes[k]["t"]] for k in ids])
+    radius = np.array([(16 if nodes[k].get("hub") else {"essay": 22, "question": 9, "thinker": 6 + min(math.sqrt(nodes[k]["deg"]), 4), "concept": 9, "work": 8,
+                        "text": 10, "mechanism": 9, "discipline": 9}[nodes[k]["t"]]) for k in ids])
     fixed = np.array([nodes[k]["t"] == "essay" for k in ids])
     home = pos.copy()
     ideal = 56.0
@@ -553,8 +571,18 @@ KINDS = {
  "part":         dict(name="part of",             s="Part of",                 t="Includes"),
  "distinguished": dict(name="distinguished from", s="Distinguished from",      t="Distinguished from"),
  "collaborated": dict(name="worked with",         s="Worked with",             t="Worked with"),
+ "precursor":    dict(name="preceded (precursor, not a documented influence)", s="Preceded", t="Preceded by"),
+ "interpreted":  dict(name="interpreted",         s="Interpreted",             t="Interpreted by"),
+ "parallel":     dict(name="philosophical parallel", s="Philosophical parallel with", t="Philosophical parallel with"),
+ "foundation":   dict(name="theological foundation", s="Theological foundation for", t="Theological foundation"),
+ "mechanism":    dict(name="scientific mechanism", s="Scientific mechanism: leads to", t="Scientific mechanism: comes from"),
+ "crossdisc":    dict(name="cross-disciplinary connection", s="Cross-disciplinary connection to", t="Cross-disciplinary connection from"),
+ "field":        dict(name="studied in (field)",   s="Studied in",              t="Studies"),
+ "researched":   dict(name="investigated",        s="Investigated",            t="Investigated by"),
+ "theme":        dict(name="takes up the theme of", s="Takes up the theme of", t="A theme for"),
 }
-TYPE_NAMES = {"essay": "Essay", "question": "Question", "thinker": "Thinker", "concept": "Concept", "work": "Work"}
+TYPE_NAMES = {"essay": "Essay", "question": "Question", "thinker": "Thinker", "concept": "Concept", "work": "Work",
+              "text": "Religious text", "mechanism": "Scientific mechanism", "discipline": "Research discipline"}
 
 def neighbours(nid_):
     out = []
@@ -573,11 +601,14 @@ def render_index():
            '<h2 id="gi-h">The graph as a text index</h2>',
            '<p>Every node in the graph is listed here with its connections, so the whole map can be read, searched, or listened to without the picture. '
            'Each name links to its place in the book; the connected names jump to their entries in this list. The Listen button reads the name and description of each entry, and leaves the connection lists to be read on the page.</p>']
-    order = [("essay", "Essays", "The six essays, the thinker essays on Iqbal and Pirsig, and the Nasr thinker page with its two essays."),
+    order = [("essay", "Essays", "The six essays, the thinker essays on Iqbal and Pirsig, and the thinker pages on Suhrawardi and Nasr with their essays."),
              ("question", "Questions", "The guiding questions from the introduction, then the questions on the home page that open into the essays."),
              ("thinker", "Thinkers", "Everyone in the Thinker index, with the schools and figures it lists."),
              ("work", "Works", "Books and classics that have their own entries in the Thinker index."),
-             ("concept", "Concepts", "Ideas followed through the book, and terms the Thinker index lists.")]
+             ("text", "Religious texts", "Scriptural passages the book reads closely."),
+             ("concept", "Concepts", "Ideas followed through the book, and terms the Thinker index lists. Light, the hub joining theology, philosophy and science, is one of them."),
+             ("mechanism", "Scientific mechanisms", "Physical and biological processes, from electromagnetic radiation to ATP production, as the Suhrawardi article describes them."),
+             ("discipline", "Research disciplines", "Fields of research the Suhrawardi article names; contested or emerging ones are marked as such.")]
     for t, title, intro in order:
         group = [n for n in nodes.values() if n["t"] == t]
         if t == "essay":
@@ -592,6 +623,11 @@ def render_index():
             li = [f'<li id="{slug_id(n["id"])}"><strong><a href="{n["h"]}">{html.escape(n["l"])}</a></strong> <span class="gi-type">({html.escape(sub.lower())})</span>']
             if n["d"]:
                 li.append(" " + html.escape(n["d"]))
+            if n.get("cau"):
+                li.append(' <span class="gi-cau"><em>Caution:</em> ' + html.escape(n["cau"]) + "</span>")
+            if n.get("ext"):
+                li.append(' <span class="gi-rel"><em>In the companion book, The Energy of Life:</em> ' + "; ".join(
+                    f'<a class="ext" href="{html.escape(u)}">{html.escape(t)}</a>' for t, u in n["ext"]) + ".</span>")
             groups = collections.OrderedDict()
             for other, e, side in sorted(neighbours(n["id"]), key=lambda x: (x[1]["k"], nodes[x[0]]["l"].lower())):
                 k = e["k"]
@@ -622,13 +658,16 @@ def render_index():
 
 # ---------------------------------------------------------------- static picture
 LIGHT = dict(bg="#fbf8f2", ink="#222", muted="#5a5854", edge="#a89d8a",
-             thinker="#b0651a", concept="#3f6f62", question="#5b4a9b", work="#6b6760",
+             thinker="#b0651a", concept="#3f6f62", question="#5b4a9b", work="#6b6760", text="#8a6a10", mechanism="#1f6a8f", discipline="#9b3d6b", hub="#c08a12",
              key=dict(selfhood="#7C2D30", language="#1A4F72", reason="#7A3B12", math="#1A4F40", pattern="#1B5C52", mind="#4A2E6B"))
 EDGE_STYLE = {"appears": (0.8, 0.28, ""), "subject": (1.6, 0.8, ""), "compared": (1.6, 0.75, ""), "crosslink": (1.6, 0.45, "5 3"),
               "treated": (0.8, 0.3, ""), "develops": (0.9, 0.4, ""), "relates": (1.1, 0.55, "3 2"), "opens": (0.9, 0.35, ""),
               "guides": (0.9, 0.4, ""), "names": (0.7, 0.2, ""), "influenced": (1.8, 0.85, ""), "authored": (1.2, 0.6, ""),
               "translated": (1.0, 0.5, ""), "commentary": (1.2, 0.6, ""), "studied": (1.0, 0.5, ""), "discusses": (0.9, 0.45, ""),
-              "part": (1.6, 0.8, ""), "distinguished": (1.2, 0.6, "1 3"), "collaborated": (1.2, 0.6, "")}
+              "part": (1.6, 0.8, ""), "distinguished": (1.2, 0.6, "1 3"), "collaborated": (1.2, 0.6, ""),
+              "precursor": (1.4, 0.7, "8 3"), "interpreted": (1.5, 0.75, ""), "parallel": (1.3, 0.65, "6 3"), "foundation": (1.8, 0.85, ""),
+              "mechanism": (1.7, 0.85, ""), "crossdisc": (1.3, 0.65, "6 2 1 2"), "field": (1.0, 0.5, ""), "researched": (1.0, 0.5, ""),
+              "theme": (1.0, 0.5, "2 2")}
 
 def shape(n, c, extra=""):
     x, y, r = n["x"], n["y"], n["r"]
@@ -642,6 +681,14 @@ def shape(n, c, extra=""):
         return f'<polygon points="{pts}" fill="{c}"{extra}/>'
     if t == "work":
         return f'<path d="M{x:.1f} {y-r*1.2:.1f} L{x+r*1.1:.1f} {y+r*0.85:.1f} L{x-r*1.1:.1f} {y+r*0.85:.1f}Z" fill="{c}"{extra}/>'
+    if t == "text":
+        pts = " ".join(f"{x+r*1.12*math.cos(math.pi/8+math.pi/4*i):.1f},{y+r*1.12*math.sin(math.pi/8+math.pi/4*i):.1f}" for i in range(8))
+        return f'<polygon points="{pts}" fill="{c}"{extra}/>'
+    if t == "mechanism":
+        return f'<rect x="{x-r*1.35:.1f}" y="{y-r*0.8:.1f}" width="{r*2.7:.1f}" height="{r*1.6:.1f}" rx="{r*0.8:.1f}" fill="{c}"{extra}/>'
+    if t == "discipline":
+        pts = " ".join(f"{x+r*1.2*math.cos(-math.pi/2+2*math.pi/5*i):.1f},{y+r*1.2*math.sin(-math.pi/2+2*math.pi/5*i):.1f}" for i in range(5))
+        return f'<polygon points="{pts}" fill="{c}"{extra}/>'
     return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}"{extra}/>'
 
 def static_svg():
@@ -650,7 +697,7 @@ def static_svg():
     wd, ht = W + 2 * PADX, H + TOP + 120 + PADY
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {wd} {ht}" width="{wd}" height="{ht}" role="img" aria-labelledby="kg-t kg-d" font-family="Inter, Helvetica, Arial, sans-serif">',
          '<title id="kg-t">Knowledge graph of Philosophy and Knowledge</title>',
-         f'<desc id="kg-d">{len([n for n in nodes.values()])} nodes (essays, questions, thinkers, works, concepts) joined by {len(edges)} connections derived from the book.</desc>',
+         f'<desc id="kg-d">{len([n for n in nodes.values()])} nodes (essays, questions, thinkers, works, concepts, religious texts, scientific mechanisms, research disciplines) joined by {len(edges)} connections derived from the book.</desc>',
          f'<rect width="{wd}" height="{ht}" fill="{LIGHT["bg"]}"/>',
          f'<text x="{PADX}" y="46" font-family="Source Serif 4, Georgia, serif" font-size="30" font-weight="600" fill="{LIGHT["ink"]}">Philosophy and Knowledge: a knowledge graph of the book</text>',
          f'<text x="{PADX}" y="72" font-size="14" fill="{LIGHT["muted"]}">{len(nodes)} nodes and {len(edges)} connections, all derived from the text and the Thinker index. Jalam1001.github.io/philosophy-and-knowledge</text>',
@@ -660,7 +707,7 @@ def static_svg():
         w, op, dash = EDGE_STYLE[e["k"]]
         o.append(f'<line x1="{a["x"]}" y1="{a["y"]}" x2="{b["x"]}" y2="{b["y"]}" stroke="{LIGHT["edge"]}" stroke-width="{w}" stroke-opacity="{op}"' + (f' stroke-dasharray="{dash}"' if dash else "") + "/>")
     for n in nodes.values():
-        c = LIGHT["key"][n["key"]] if n["t"] == "essay" else LIGHT[n["t"]]
+        c = LIGHT["key"][n["key"]] if n["t"] == "essay" else LIGHT["hub"] if n.get("hub") else LIGHT[n["t"]]
         o.append(shape(n, c, f' stroke="{LIGHT["bg"]}" stroke-width="1.2"'))
     lab = []
     for n in nodes.values():
@@ -669,6 +716,8 @@ def static_svg():
             txt = f'{n["num"]}. {n["short"]}' if n["num"] else (n["short"] + " (" + n.get("kind", "thinker essay") + ")" if not n.get("parent") else "")
             if not txt: continue
             lab.append((n, txt, 12.5, "600", n["r"] + 14, True))
+        elif n.get("hub"):
+            lab.append((n, n["l"], 13, "700", n["r"] + 16, True))
         elif t == "concept" and n["deg"] >= 5:
             lab.append((n, n["l"], 7.6, "500", n["r"] + 8, False))
         elif t == "thinker" and n["deg"] >= 9:
@@ -685,16 +734,17 @@ def static_svg():
     ly = TOP + H + 40
     o.append(f'<g transform="translate({PADX},{ly})" font-size="13" fill="{LIGHT["ink"]}">')
     items = [("essay", "Essay", LIGHT["key"]["selfhood"]), ("question", "Question", LIGHT["question"]), ("thinker", "Thinker", LIGHT["thinker"]),
-             ("concept", "Concept", LIGHT["concept"]), ("work", "Work", LIGHT["work"])]
+             ("concept", "Concept", LIGHT["concept"]), ("work", "Work", LIGHT["work"]), ("text", "Religious text", LIGHT["text"]),
+             ("mechanism", "Mechanism", LIGHT["mechanism"]), ("discipline", "Discipline", LIGHT["discipline"])]
     x = 0
     for t, name, col in items:
         n = dict(x=x + 12, y=12, r=8, t=t)
-        o.append(shape(n, col)); o.append(f'<text x="{x+30}" y="17">{name} ({sum(1 for q in nodes.values() if q["t"]==t)})</text>'); x += 150
+        o.append(shape(n, col)); o.append(f'<text x="{x+30}" y="17">{name} ({sum(1 for q in nodes.values() if q["t"]==t)})</text>'); x += 142 if len(items) > 6 else 150
     x = 0
-    for k in ["appears", "compared", "influenced", "crosslink", "relates"]:
+    for k in ["appears", "compared", "influenced", "mechanism", "crossdisc"]:
         w, op, dash = EDGE_STYLE[k]
         o.append(f'<line x1="{x}" y1="52" x2="{x+34}" y2="52" stroke="{LIGHT["edge"]}" stroke-width="{max(w,1.4)}" stroke-opacity="{max(op,0.6)}"' + (f' stroke-dasharray="{dash}"' if dash else "") + "/>")
-        o.append(f'<text x="{x+42}" y="57">{KINDS[k]["name"]}</text>'); x += 225
+        o.append(f'<text x="{x+42}" y="57">{KINDS[k]["name"]}</text>'); x += 225 if k != "crossdisc" else 280
     o.append(f'<text x="0" y="84" fill="{LIGHT["muted"]}" font-size="12">Essay colours follow the six essays. Larger thinker and concept nodes have more connections. Generated by tools/build_graph.py.</text>')
     o.append("</g></svg>")
     return "\n".join(o)

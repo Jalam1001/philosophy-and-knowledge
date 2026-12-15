@@ -69,6 +69,9 @@ figure.poster{max-width:100%}
 figure.poster img{max-height:205mm;width:auto;max-width:100%}
 figure.diagram{max-width:110mm}
 figure.diagram svg{width:100%;height:auto}
+.manuscript figure{max-width:80mm}
+.manuscript figure svg{width:100%;height:auto}
+.manuscript figure figcaption{font-size:8.5pt;text-align:left}
 figcaption{font-family:"PK Sans";font-size:8pt;color:#5a5854;text-align:left;margin-top:.35em;line-height:1.35}
 figcaption .cap{display:block;color:#222}
 figcaption .credit{display:block}

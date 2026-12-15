@@ -1,5 +1,5 @@
 {
- "_comment": "Hand-curated part of the knowledge graph. tools/build_graph.py reads this file and the built pages and writes data/graph.json. Every concept and work is checked against the text at its anchor (and at each 'also' anchor); every typed edge carries a one-line 'why' and a reference. See README.md, section 'Knowledge graph data', for the schema.",
+ "_comment": "Hand-curated part of the knowledge graph. tools/build_graph.py reads this file and the built pages and writes data/graph.json. Every concept and work is checked against the text at its anchor (and at each 'also' anchor); every typed edge carries a one-line 'why' and a reference. Concepts may carry a 'type' (concept, text = religious text, mechanism = scientific mechanism, discipline = research discipline), 'hub', 'caution' (contested or speculative science) and 'ext' (links to the companion book The Energy of Life). See README.md, section 'Knowledge graph data', for the schema.",
  "guiding_questions": [
   {
    "anchor": "index.html#equation",
@@ -76,6 +76,17 @@
   "figure": [
    "don-juan",
    "nasruddin--mulla"
+  ],
+  "scientist": [
+   "einstein--albert",
+   "fosbury--robert",
+   "hamblin--michael-r",
+   "jeffery--glen",
+   "lane--nick",
+   "maxwell--james-clerk",
+   "mitchell--peter",
+   "moore-ede--martin",
+   "planck--max"
   ]
  },
  "name_keys": {
@@ -229,6 +240,31 @@
   ],
   "csikszentmihalyi--mihaly": [
    "Csikszentmihalyi"
+  ],
+  "fosbury--robert": [
+   "Robert Fosbury"
+  ],
+  "hamblin--michael-r": [
+   "Michael Hamblin",
+   "Michael R. Hamblin"
+  ],
+  "jeffery--glen": [
+   "Glen Jeffery"
+  ],
+  "lane--nick": [
+   "Nick Lane"
+  ],
+  "maxwell--james-clerk": [
+   "James Clerk Maxwell"
+  ],
+  "mitchell--peter": [
+   "Peter Mitchell"
+  ],
+  "moore-ede--martin": [
+   "Martin Moore-Ede"
+  ],
+  "planck--max": [
+   "Max Planck"
   ]
  },
  "concepts": [
@@ -443,9 +479,21 @@
    "term": "imagination",
    "people": [
     "ibn-arabi",
-    "corbin--henry"
+    "corbin--henry",
+    "suhrawardi"
    ],
-   "text": "An intermediate realm between pure meaning and physical body, where an image must be interpreted to reach what it carries."
+   "text": "An intermediate realm between pure meaning and physical body, where an image must be interpreted to reach what it carries.",
+   "also": [
+    [
+     "suhrawardi-essay.html#sx-imaginal",
+     "imaginal"
+    ]
+   ],
+   "aliases": [
+    "ʿĀlam al-mithāl",
+    "Alam al-Mithal",
+    "mundus imaginalis"
+   ]
   },
   {
    "id": "rumi-transformation",
@@ -514,14 +562,32 @@
   },
   {
    "id": "light-verse",
-   "label": "The Light Verse",
+   "label": "Qur'an 24:35, the Light Verse",
    "anchor": "reason-revelation-experience.html#light-verse",
    "term": "Light",
    "people": [
     "ghazali",
     "nasr--seyyed-hossein"
    ],
-   "text": "A Qur'anic passage used to show how scripture, commentary, and philosophy build on one another."
+   "text": "Surah An-Nur 24:35, \"God is the Light of the heavens and the earth … Light upon Light.\" Essay 3 follows how scripture, commentary and philosophy build on it; the Suhrawardi article treats it as the theological foundation of his philosophy of illumination.",
+   "type": "text",
+   "aliases": [
+    "The Light Verse",
+    "Surah An-Nur",
+    "Ayat an-Nur",
+    "Qur'an 24:35",
+    "Quran 24:35"
+   ],
+   "also": [
+    [
+     "suhrawardi-essay.html#sx-quran",
+     "Surah An-Nur"
+    ],
+    [
+     "suhrawardi.html#s-quran",
+     "24:35"
+    ]
+   ]
   },
   {
    "id": "tao-naming",
@@ -716,6 +782,10 @@
    "also": [
     [
      "nasr-essay.html#ne-ai",
+     "consciousness"
+    ],
+    [
+     "suhrawardi-essay.html#sx-presence",
      "consciousness"
     ]
    ]
@@ -1141,7 +1211,9 @@
    "aliases": [
     "Direct Spiritual Experience",
     "spiritual realization",
-    "realization"
+    "realization",
+    "direct experience",
+    "immediate experience"
    ],
    "also": [
     [
@@ -1151,6 +1223,10 @@
     [
      "nasr-essay.html#ne-knowledge-sacred",
      "directly realizing"
+    ],
+    [
+     "suhrawardi-essay.html#sx-illumination",
+     "direct experiential knowledge"
     ]
    ]
   },
@@ -1243,7 +1319,8 @@
    "aliases": [
     "Traditional Cosmology",
     "sacred cosmology",
-    "cosmic order"
+    "cosmic order",
+    "Sacred Cosmology"
    ],
    "also": [
     [
@@ -1317,7 +1394,8 @@
    ],
    "aliases": [
     "Sacred Nature",
-    "desacralization of nature"
+    "desacralization of nature",
+    "nature and spirituality"
    ],
    "also": [
     [
@@ -1376,6 +1454,554 @@
     [
      "reason-revelation-experience.html#laozi-42",
      "One"
+    ]
+   ]
+  },
+  {
+   "id": "light",
+   "label": "Light",
+   "term": "light",
+   "anchor": "suhrawardi-essay.html#sx-unifying",
+   "hub": true,
+   "text": "A cross-disciplinary hub. In the Qur'an light expresses the relation between divine reality and existence; in al-Ghazali it frames levels of knowledge; in Suhrawardi it founds a whole metaphysics; in physics it is electromagnetic radiation; in biology its energy, captured by photosynthesis, sustains most life. The article keeps these frameworks apart: scientific findings do not establish metaphysical claims.",
+   "people": [
+    "suhrawardi"
+   ],
+   "aliases": [
+    "Nur",
+    "illumination"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-unifying",
+     "light"
+    ],
+    [
+     "reason-revelation-experience.html#light-verse",
+     "Light"
+    ]
+   ],
+   "ext": [
+    [
+     "Light and biological systems: Chapter 7, §7.1 Sunlight, waves, and photons",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/07-mitochondria-and-the-electromagnetic-spectrum.html#section-7-1"
+    ],
+    [
+     "Light and biological systems: Chapter 2, §2.11 Sunlight, infrared radiation and mitochondrial energetics",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-11"
+    ]
+   ]
+  },
+  {
+   "id": "light-upon-light",
+   "label": "Light upon Light (nūrun ʿalā nūr)",
+   "term": "Light upon Light",
+   "anchor": "suhrawardi-essay.html#sx-quran",
+   "text": "The phrase from Qur'an 24:35 that, the article says, has inspired generations of Muslim philosophers, theologians and mystics.",
+   "people": [],
+   "aliases": [
+    "Nurun ala Nur",
+    "Nur ala Nur"
+   ],
+   "also": [
+    [
+     "reason-revelation-experience.html#light-verse",
+     "Light upon light"
+    ]
+   ]
+  },
+  {
+   "id": "divine-illumination",
+   "label": "Divine illumination",
+   "term": "divine illumination",
+   "anchor": "suhrawardi-essay.html#sx-quran",
+   "text": "As light reveals what would otherwise stay hidden, and consciousness illuminates experience, divine illumination makes reality intelligible: the article's reading of the Light Verse.",
+   "people": [
+    "suhrawardi"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-unifying",
+     "Divine illumination"
+    ]
+   ]
+  },
+  {
+   "id": "illumination-philosophy",
+   "label": "Philosophy of Illumination (ishrāq)",
+   "term": "Philosophy of Illumination",
+   "anchor": "suhrawardi-essay.html#sx-illumination",
+   "text": "Suhrawardi's synthesis of Plato and Neoplatonism, Aristotle, Avicenna, ancient Persian wisdom, Hermetic philosophy and Islamic mysticism, in which the philosopher must be both a disciplined reasoner and capable of direct illumination.",
+   "people": [
+    "suhrawardi"
+   ],
+   "aliases": [
+    "Ishraq",
+    "Illuminationism",
+    "Illuminationist philosophy"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-quran",
+     "The Philosophy of Illumination"
+    ]
+   ]
+  },
+  {
+   "id": "nur-al-anwar",
+   "label": "Nur al-Anwar (Light of Lights)",
+   "term": "Nur al-Anwar",
+   "anchor": "suhrawardi-essay.html#sx-metaphysics",
+   "text": "The absolute, self-sufficient source of existence at the summit of Suhrawardi's hierarchy of lights. Reality is graded by the intensity and independence of lights; darkness is the absence of light, not a rival principle.",
+   "people": [
+    "suhrawardi"
+   ],
+   "aliases": [
+    "Light of Lights",
+    "hierarchy of light",
+    "hierarchy of lights"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-quran",
+     "Nur al-Anwar"
+    ]
+   ]
+  },
+  {
+   "id": "knowledge-by-presence",
+   "label": "Knowledge by presence (ʿilm al-ḥuḍūrī)",
+   "term": "knowledge by presence",
+   "anchor": "suhrawardi-essay.html#sx-presence",
+   "text": "Immediate awareness that needs no intermediary mental representation; self-awareness is the basic case. Suhrawardi's most significant contribution to epistemology, in the article's view.",
+   "people": [
+    "suhrawardi"
+   ],
+   "aliases": [
+    "Ilm al-Huduri",
+    "presential knowledge"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-knowledge",
+     "knowledge by presence"
+    ]
+   ]
+  },
+  {
+   "id": "acquired-knowledge",
+   "label": "Acquired knowledge (ʿilm al-ḥuṣūlī)",
+   "term": "Acquired knowledge",
+   "anchor": "suhrawardi-essay.html#sx-presence",
+   "text": "Knowledge obtained through concepts, descriptions, reasoning and mental representations, which Suhrawardi distinguishes from knowledge by presence.",
+   "people": [
+    "suhrawardi"
+   ],
+   "aliases": [
+    "Ilm al-Husuli",
+    "conceptual knowledge"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-knowledge",
+     "acquired conceptual knowledge"
+    ]
+   ]
+  },
+  {
+   "id": "persian-wisdom",
+   "label": "Ancient Persian wisdom",
+   "term": "ancient Persian wisdom",
+   "anchor": "suhrawardi-essay.html#sx-illumination",
+   "sub": "Tradition",
+   "text": "One of the traditions Suhrawardi drew together. Editorial note: the Stanford Encyclopedia records that he claimed the heritage of the ancient Persian sages, whom it names Husrawaniyyun (Khusrawani), and appealed to Zoroastrian motifs.",
+   "people": [],
+   "aliases": [
+    "Khusrawani sages",
+    "Husrawaniyyun",
+    "Persian sages",
+    "Zoroastrian motifs"
+   ],
+   "also": [
+    [
+     "suhrawardi-essay.html#sx-intro",
+     "ancient Persian wisdom"
+    ],
+    [
+     "suhrawardi.html#s-intro",
+     "ancient Persian wisdom"
+    ]
+   ]
+  },
+  {
+   "id": "islamic-philosophy",
+   "label": "Islamic philosophy",
+   "term": "Islamic philosophy",
+   "anchor": "nasr-essay.html#ne-three-sages",
+   "text": "Philosophy in Islamic civilization, which Nasr presents through Avicenna's rational philosophy, Suhrawardi's illumination and Ibn ʿArabi's metaphysics of unity, and which Corbin and Nasr brought to modern readers.",
+   "people": [
+    "nasr--seyyed-hossein",
+    "ibn-sina--avicenna",
+    "suhrawardi",
+    "ibn-arabi",
+    "mulla-sadra",
+    "corbin--henry"
+   ],
+   "aliases": [
+    "Islamic Philosophy",
+    "falsafa"
+   ],
+   "also": [
+    [
+     "suhrawardi-essay.html#sx-corbin-nasr",
+     "Islamic philosophy"
+    ],
+    [
+     "nasr-essay.html#ne-intro",
+     "Islamic philosophy"
+    ]
+   ]
+  },
+  {
+   "id": "traditional-metaphysics",
+   "label": "Traditional metaphysics",
+   "term": "metaphysical truth",
+   "anchor": "nasr-essay.html#ne-perennial",
+   "text": "On Nasr's perennialist view, the universal metaphysical truth that lies beneath the historical and cultural differences among religious traditions.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Traditional Metaphysics",
+    "metaphysics"
+   ],
+   "also": [
+    [
+     "nasr-essay.html#ne-science",
+     "metaphysical"
+    ]
+   ]
+  },
+  {
+   "id": "modern-science",
+   "label": "Modern science",
+   "term": "modern science",
+   "anchor": "nasr-essay.html#ne-science",
+   "text": "Nasr accepts the empirical methods of modern science but criticizes its separation from metaphysical understanding; the Suhrawardi article makes the same point about his critique of modernity.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Modern Science",
+    "empirical science"
+   ],
+   "also": [
+    [
+     "suhrawardi-essay.html#sx-corbin-nasr",
+     "scientific knowledge"
+    ]
+   ]
+  },
+  {
+   "id": "critique-of-modernity",
+   "label": "Critique of modernity",
+   "term": "critique of modernity",
+   "anchor": "suhrawardi-essay.html#sx-corbin-nasr",
+   "text": "Nasr's argument that modern civilization separated scientific knowledge from metaphysical understanding and lost a sacred conception of nature.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Critique of Modernity",
+    "crisis of modern civilization",
+    "modernity"
+   ],
+   "also": [
+    [
+     "nasr-essay.html#ne-modernity",
+     "modern civilization"
+    ]
+   ]
+  },
+  {
+   "id": "em-radiation",
+   "type": "mechanism",
+   "label": "Electromagnetic radiation",
+   "term": "electromagnetic radiation",
+   "anchor": "suhrawardi-essay.html#sx-physics",
+   "text": "Light as physics describes it since Maxwell: electromagnetic radiation, which exchanges energy with matter in discrete quanta and makes otherwise inaccessible aspects of physical reality observable.",
+   "people": [],
+   "aliases": [
+    "EM radiation",
+    "electromagnetic spectrum"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-energy",
+     "electromagnetic radiation"
+    ]
+   ],
+   "ext": [
+    [
+     "Light and biological systems: Chapter 7, §7.1 Sunlight, waves, and photons",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/07-mitochondria-and-the-electromagnetic-spectrum.html#section-7-1"
+    ]
+   ]
+  },
+  {
+   "id": "photons",
+   "type": "mechanism",
+   "label": "Photons",
+   "term": "photon",
+   "anchor": "suhrawardi-essay.html#sx-physics",
+   "text": "The quanta in which electromagnetic radiation exchanges energy. The energy of a photon is E = hν = hc/λ.",
+   "people": [],
+   "aliases": [
+    "photon"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-energy",
+     "photons"
+    ]
+   ],
+   "ext": [
+    [
+     "Chapter 7, §7.1 Sunlight, waves, and photons",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/07-mitochondria-and-the-electromagnetic-spectrum.html#section-7-1"
+    ]
+   ]
+  },
+  {
+   "id": "photosynthesis",
+   "type": "mechanism",
+   "label": "Photosynthesis",
+   "term": "Photosynthesis",
+   "anchor": "suhrawardi-essay.html#sx-photosynthesis",
+   "text": "Plants, algae and cyanobacteria capture photons and store the energy in chemical form: the energetic foundation of most ecosystems, with chemosynthesis as the exception. Its oxygen made complex aerobic life possible.",
+   "people": [],
+   "also": [
+    [
+     "suhrawardi.html#s-energy",
+     "photosynthesis"
+    ]
+   ]
+  },
+  {
+   "id": "mitochondria",
+   "type": "mechanism",
+   "label": "Mitochondrial respiration",
+   "term": "Mitochondria",
+   "anchor": "suhrawardi-essay.html#sx-mitochondria",
+   "text": "Mitochondria release the chemical energy of nutrients through the electron transport chain, which builds a proton gradient across the inner membrane; much of the energy for human thought and movement traces back to sunlight this way.",
+   "people": [],
+   "aliases": [
+    "mitochondria",
+    "cellular respiration",
+    "electron transport chain"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-energy",
+     "Mitochondria"
+    ]
+   ],
+   "ext": [
+    [
+     "Mitochondrial bioenergetics: Chapter 2, §2.4 How food becomes ATP and heat",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-4"
+    ],
+    [
+     "Brain energy: Chapter 6, §6.6 The energy it takes to think",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/06-metabolic-syndrome-obesity-type-2-diabetes-and-mitochondria.html#brain-energy"
+    ],
+    [
+     "Brain energy: Chapter 8, a small organ with a large energy bill",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/08-mitochondria-health-and-medicine.html#brain-energy"
+    ]
+   ]
+  },
+  {
+   "id": "atp-production",
+   "type": "mechanism",
+   "label": "ATP production (chemiosmosis)",
+   "term": "ATP synthase",
+   "anchor": "suhrawardi-essay.html#sx-mitochondria",
+   "text": "ATP synthase uses the proton gradient to make ATP, the mechanism explained by Peter Mitchell's chemiosmotic theory (Nobel Prize in Chemistry, 1978).",
+   "people": [],
+   "aliases": [
+    "ATP",
+    "chemiosmotic theory",
+    "ATP synthase"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-energy",
+     "ATP"
+    ]
+   ],
+   "ext": [
+    [
+     "Mitochondrial bioenergetics: Chapter 2, §2.5 Peter Mitchell and the chemiosmotic revolution",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-5"
+    ]
+   ]
+  },
+  {
+   "id": "biophotons",
+   "type": "mechanism",
+   "label": "Biophotons (ultraweak photon emission)",
+   "term": "biophoton",
+   "anchor": "suhrawardi-essay.html#sx-biophotons",
+   "text": "Living organisms emit extremely weak light, associated mainly with oxidative metabolic reactions and electronically excited molecules. The emission itself is experimentally established.",
+   "caution": "Proposals that biophotons form a cellular communication network remain speculative; their function is debated.",
+   "people": [],
+   "aliases": [
+    "ultraweak photon emission",
+    "biophoton emission"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-energy",
+     "ultraweak photons"
+    ]
+   ],
+   "ext": [
+    [
+     "Chapter 2, §2.13 Biophotons: light generated within living systems",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-13"
+    ],
+    [
+     "Chapter 7, §7.7 Biophotons: light coming from living tissue",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/07-mitochondria-and-the-electromagnetic-spectrum.html#section-7-7"
+    ]
+   ]
+  },
+  {
+   "id": "quantum-physics",
+   "type": "discipline",
+   "label": "Quantum physics",
+   "term": "quantum theory",
+   "anchor": "suhrawardi-essay.html#sx-physics",
+   "text": "The physics, to which Planck and Einstein contributed, in which electromagnetic radiation exchanges energy in discrete quantities.",
+   "people": [],
+   "aliases": [
+    "quantum theory",
+    "quantum mechanics"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-unifying",
+     "quantum physics"
+    ]
+   ]
+  },
+  {
+   "id": "quantum-biology",
+   "type": "discipline",
+   "label": "Quantum biology",
+   "term": "Quantum biology",
+   "anchor": "suhrawardi-essay.html#sx-biophotons",
+   "text": "The study of quantum phenomena in biological processes, including photosynthetic energy transfer and electron tunnelling.",
+   "caution": "An emerging field. In the article's words, these investigations do not establish Suhrawardi's metaphysical claims.",
+   "people": [],
+   "aliases": [
+    "quantum effects in biology"
+   ],
+   "ext": [
+    [
+     "Chapter 2, §2.10 Beyond electrochemistry: the quantum physics of mitochondria",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-10"
+    ],
+    [
+     "Chapter 5, §5.3 What quantum physics adds to the picture",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/05-traditional-healing-qi-prana-and-pneuma.html#quantum-physics"
+    ]
+   ]
+  },
+  {
+   "id": "photobiomodulation",
+   "type": "discipline",
+   "label": "Photobiomodulation",
+   "term": "photobiomodulation",
+   "anchor": "suhrawardi-essay.html#sx-photobiomodulation",
+   "text": "Research into how particular wavelengths of visible and near-infrared light influence cellular processes; one proposed target is cytochrome c oxidase, Complex IV of the electron transport chain.",
+   "caution": "The relative importance of the proposed mechanisms is still under research, and responses depend on wavelength, intensity, duration and tissue.",
+   "people": [],
+   "aliases": [
+    "PBM",
+    "red light therapy",
+    "near-infrared light"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-energy",
+     "photobiomodulation"
+    ]
+   ],
+   "ext": [
+    [
+     "Chapter 7, §7.4 Red and near infrared: from the cell to the glucose curve",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/07-mitochondria-and-the-electromagnetic-spectrum.html#section-7-4"
+    ],
+    [
+     "Chapter 2, §2.11 Sunlight, infrared radiation and mitochondrial energetics",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-11"
+    ]
+   ]
+  },
+  {
+   "id": "circadian-biology",
+   "type": "discipline",
+   "label": "Circadian biology",
+   "term": "circadian",
+   "anchor": "suhrawardi-essay.html#sx-rhythms",
+   "text": "Environmental light is a major signal for synchronizing biological rhythms with day and night: melanopsin-containing retinal cells inform the brain's circadian system, which influences sleep, hormones, body temperature, alertness and metabolism.",
+   "people": [],
+   "aliases": [
+    "circadian rhythms",
+    "biological rhythms",
+    "circadian regulation"
+   ],
+   "also": [
+    [
+     "suhrawardi.html#s-energy",
+     "circadian rhythms"
+    ]
+   ],
+   "ext": [
+    [
+     "Circadian regulation: Chapter 7, §7.3 Blue, green, and yellow, light as a timing signal",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/07-mitochondria-and-the-electromagnetic-spectrum.html#section-7-3"
+    ]
+   ]
+  },
+  {
+   "id": "bioenergetics",
+   "type": "discipline",
+   "label": "Bioenergetics",
+   "term": "bioenergetics",
+   "anchor": "suhrawardi-essay.html#sx-mitochondria",
+   "text": "The study of energy transformation in living systems, which Nick Lane's work links to mitochondrial evolution and the emergence of complex life.",
+   "people": [],
+   "aliases": [
+    "mitochondrial bioenergetics",
+    "biological energetics"
+   ],
+   "also": [
+    [
+     "suhrawardi-essay.html#sx-intro",
+     "mitochondrial bioenergetics"
+    ]
+   ],
+   "ext": [
+    [
+     "Chapter 2, §2.4 How food becomes ATP and heat",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-4"
+    ],
+    [
+     "Chapter 2, §2.5 Peter Mitchell and the chemiosmotic revolution",
+     "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-5"
     ]
    ]
   }
@@ -1727,7 +2353,9 @@
   "robert-pirsig": "pirsig--robert-m",
   "seyyed-hossein-nasr": "nasr--seyyed-hossein",
   "nasr-essay": "nasr--seyyed-hossein",
-  "nasr-tao-te-ching": "nasr--seyyed-hossein"
+  "nasr-tao-te-ching": "nasr--seyyed-hossein",
+  "suhrawardi": "suhrawardi",
+  "suhrawardi-essay": "suhrawardi"
  },
  "box_overrides": {
   "cmp-hinting": {
@@ -1853,6 +2481,68 @@
      "A Sufi Commentary on the Tao Te Ching"
     ]
    ]
+  },
+  {
+   "id": "hikmat-al-ishraq",
+   "label": "Hikmat al-Ishraq (The Philosophy of Illumination, 1186)",
+   "term": "Hikmat al-Ishraq",
+   "anchor": "suhrawardi-essay.html#sx-early-life",
+   "text": "Suhrawardi's masterpiece, completed in Aleppo in 1186, which develops a metaphysical hierarchy centred on the Light of Lights.",
+   "aliases": [
+    "The Philosophy of Illumination",
+    "Hikmat al-Ishraq"
+   ],
+   "also": [
+    [
+     "suhrawardi-essay.html#sx-works",
+     "Hikmat al-Ishraq"
+    ],
+    [
+     "suhrawardi.html#s-quran",
+     "Hikmat al-Ishraq"
+    ]
+   ]
+  },
+  {
+   "id": "hayakil-al-nur",
+   "label": "Hayakil al-Nur (The Temples of Light)",
+   "term": "Hayakil al-Nur",
+   "anchor": "suhrawardi-essay.html#sx-works",
+   "text": "One of Suhrawardi's principal works, listed in section 16 of the article.",
+   "aliases": [
+    "The Temples of Light"
+   ]
+  },
+  {
+   "id": "niche-of-lights",
+   "label": "The Niche of Lights (Mishkāt al-anwār)",
+   "term": "Mishkat al-Anwar",
+   "anchor": "suhrawardi-essay.html#sx-ghazali",
+   "text": "Al-Ghazali's extended interpretation of the Light Verse, ranking illumination from physical vision through intellectual perception to spiritual realization.",
+   "aliases": [
+    "Mishkat al-Anwar",
+    "Niche of Lights"
+   ],
+   "also": [
+    [
+     "reason-revelation-experience.html#ghazali",
+     "Niche of Lights"
+    ],
+    [
+     "suhrawardi.html#s-quran",
+     "Mishkat al-Anwar"
+    ]
+   ]
+  },
+  {
+   "id": "man-of-light",
+   "label": "The Man of Light in Iranian Sufism",
+   "term": "The Man of Light in Iranian Sufism",
+   "anchor": "suhrawardi-essay.html#sx-corbin-nasr",
+   "text": "Henry Corbin's study of illumination, spiritual experience and the inner transformation of the human being.",
+   "aliases": [
+    "Man of Light"
+   ]
   }
  ],
  "typed_edges": [
@@ -1930,7 +2620,7 @@
    "s": "t:nasr--seyyed-hossein",
    "t": "t:tao-te-ching",
    "k": "commentary",
-   "why": "Nasr wrote a Sufi metaphysical commentary on the whole text (English edition 2025).",
+   "why": "Comparative traditional philosophy: Nasr wrote a Sufi metaphysical commentary on the whole text (English edition 2025).",
    "ref": "nasr-tao-te-ching.html#nt-book"
   },
   {
@@ -1985,9 +2675,9 @@
   {
    "s": "t:nasr--seyyed-hossein",
    "t": "t:suhrawardi",
-   "k": "studied",
-   "why": "Nasr presents Suhrawardi's philosophy of illumination in Three Muslim Sages.",
-   "ref": "nasr-essay.html#ne-suhrawardi"
+   "k": "interpreted",
+   "why": "Tradition studied and interpreted: Nasr presents Suhrawardi in Three Muslim Sages and introduced generations of modern readers to him.",
+   "ref": "suhrawardi-essay.html#sx-corbin-nasr"
   },
   {
    "s": "t:nasr--seyyed-hossein",
@@ -2303,6 +2993,484 @@
    "k": "part",
    "why": "One of the two essays on the Nasr thinker page; the summary there condenses it.",
    "ref": "seyyed-hossein-nasr.html#essays"
+  },
+  {
+   "s": "c:light-verse",
+   "t": "t:suhrawardi",
+   "k": "foundation",
+   "why": "Theological foundation for illumination: Suhrawardi turned the verse's symbolism of light into a systematic metaphysical and epistemological framework.",
+   "ref": "suhrawardi-essay.html#sx-quran"
+  },
+  {
+   "s": "c:light-verse",
+   "t": "w:niche-of-lights",
+   "k": "foundation",
+   "why": "Al-Ghazali's Niche of Lights is an extended interpretation of the Light Verse.",
+   "ref": "suhrawardi-essay.html#sx-ghazali"
+  },
+  {
+   "s": "c:light-verse",
+   "t": "c:light",
+   "k": "foundation",
+   "why": "In the Qur'an, light expresses the relationship between divine reality and existence.",
+   "ref": "suhrawardi-essay.html#sx-unifying"
+  },
+  {
+   "s": "c:light-verse",
+   "t": "c:divine-illumination",
+   "k": "foundation",
+   "why": "The verse presents light as a way of understanding the relation between divine reality and the manifested universe.",
+   "ref": "suhrawardi-essay.html#sx-quran"
+  },
+  {
+   "s": "c:light-upon-light",
+   "t": "c:light-verse",
+   "k": "part",
+   "why": "Nurun ala Nur, Light upon Light, is the phrase at the heart of the verse.",
+   "ref": "suhrawardi-essay.html#sx-quran"
+  },
+  {
+   "s": "t:ghazali",
+   "t": "w:niche-of-lights",
+   "k": "authored",
+   "why": "Al-Ghazali's work on the Light Verse and the levels of illumination.",
+   "ref": "suhrawardi-essay.html#sx-ghazali"
+  },
+  {
+   "s": "t:ghazali",
+   "t": "t:suhrawardi",
+   "k": "precursor",
+   "why": "Preceding Islamic metaphysics of light. The article calls al-Ghazali an important predecessor; the Stanford Encyclopedia finds parallels in the Niche of Lights but calls Suhrawardi's theory of light distinctly original, so this is not shown as a documented influence.",
+   "ref": "suhrawardi-essay.html#sx-ghazali"
+  },
+  {
+   "s": "w:niche-of-lights",
+   "t": "c:light",
+   "k": "discusses",
+   "why": "Light as a framework for levels of knowing, from physical vision to intellectual perception and spiritual realization.",
+   "ref": "suhrawardi-essay.html#sx-ghazali"
+  },
+  {
+   "s": "t:plato",
+   "t": "t:suhrawardi",
+   "k": "influenced",
+   "why": "Historical influence: Suhrawardi drew on Plato and Neoplatonism and called Plato \"the guide and master of philosophy\" (Stanford Encyclopedia).",
+   "ref": "suhrawardi-essay.html#sx-illumination"
+  },
+  {
+   "s": "t:ibn-sina--avicenna",
+   "t": "t:suhrawardi",
+   "k": "influenced",
+   "why": "Historical influence: trained in Avicenna's Peripatetic philosophy, Suhrawardi built on it and departed from its predominantly Aristotelian approach.",
+   "ref": "suhrawardi-essay.html#sx-illumination"
+  },
+  {
+   "s": "c:persian-wisdom",
+   "t": "t:suhrawardi",
+   "k": "influenced",
+   "why": "Historical influence: he drew on ancient Persian wisdom and claimed the heritage of the ancient Persian sages (Stanford Encyclopedia).",
+   "ref": "suhrawardi-essay.html#sx-illumination"
+  },
+  {
+   "s": "t:suhrawardi",
+   "t": "t:mulla-sadra",
+   "k": "influenced",
+   "why": "Historical influence: Mulla Sadra is among those who developed his work; he took up Suhrawardi's gradation of light as a gradation of existence (Stanford Encyclopedia).",
+   "ref": "suhrawardi-essay.html#sx-legacy"
+  },
+  {
+   "s": "t:corbin--henry",
+   "t": "t:suhrawardi",
+   "k": "interpreted",
+   "why": "Intellectual interpretation: Corbin edited and published Suhrawardi's works, regarded him as essential for understanding the imaginal world, and with Nasr brought about his modern rediscovery.",
+   "ref": "suhrawardi-essay.html#sx-corbin-nasr"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:corbin--henry",
+   "k": "collaborated",
+   "why": "Documented collaboration: Corbin's Histoire de la philosophie islamique (1964) appeared \"with the collaboration of Seyyed Hossein Nasr and Osman Yahya\" (catalogue record cited on the Nasr page).",
+   "ref": "seyyed-hossein-nasr.html#related",
+   "ref_text": "Collaborators (editorial line on the Nasr page)"
+  },
+  {
+   "s": "t:corbin--henry",
+   "t": "w:man-of-light",
+   "k": "authored",
+   "why": "Corbin's study of illumination and inner transformation in the Persian tradition.",
+   "ref": "suhrawardi-essay.html#sx-corbin-nasr"
+  },
+  {
+   "s": "t:suhrawardi",
+   "t": "w:hikmat-al-ishraq",
+   "k": "authored",
+   "why": "His masterpiece, completed in Aleppo in 1186.",
+   "ref": "suhrawardi-essay.html#sx-early-life"
+  },
+  {
+   "s": "t:suhrawardi",
+   "t": "w:hayakil-al-nur",
+   "k": "authored",
+   "why": "One of his principal works.",
+   "ref": "suhrawardi-essay.html#sx-works"
+  },
+  {
+   "s": "w:hikmat-al-ishraq",
+   "t": "c:nur-al-anwar",
+   "k": "discusses",
+   "why": "The book's metaphysical hierarchy is centred on the Light of Lights.",
+   "ref": "suhrawardi.html#s-quran"
+  },
+  {
+   "s": "w:three-muslim-sages",
+   "t": "c:islamic-philosophy",
+   "k": "discusses",
+   "why": "Nasr's book presents three complementary currents of Islamic philosophy.",
+   "ref": "suhrawardi-essay.html#sx-corbin-nasr"
+  },
+  {
+   "s": "c:illumination-philosophy",
+   "t": "c:islamic-philosophy",
+   "k": "part",
+   "why": "Suhrawardi's school is one of the currents of Islamic philosophy that Nasr presents in Three Muslim Sages.",
+   "ref": "suhrawardi-essay.html#sx-corbin-nasr"
+  },
+  {
+   "s": "c:knowledge-by-presence",
+   "t": "c:acquired-knowledge",
+   "k": "distinguished",
+   "why": "Suhrawardi's two ways of knowing: immediate presence, and knowledge through concepts and representations.",
+   "ref": "suhrawardi-essay.html#sx-presence"
+  },
+  {
+   "s": "c:knowledge-by-presence",
+   "t": "c:direct-experience",
+   "k": "relates",
+   "why": "The article ties knowledge by presence to the question of intellectual knowledge and direct experience.",
+   "ref": "suhrawardi-essay.html#sx-presence",
+   "l": "bears on"
+  },
+  {
+   "s": "c:knowledge-by-presence",
+   "t": "c:two-senses-consciousness",
+   "k": "relates",
+   "why": "Self-awareness is the basic case: consciousness need not represent itself to know that it exists.",
+   "ref": "suhrawardi-essay.html#sx-presence",
+   "l": "takes as its basic case"
+  },
+  {
+   "s": "c:nur-al-anwar",
+   "t": "c:light",
+   "k": "relates",
+   "why": "In Suhrawardi's system the Light of Lights is the source from which all other lights derive.",
+   "ref": "suhrawardi-essay.html#sx-metaphysics",
+   "l": "is the source of all"
+  },
+  {
+   "s": "t:suhrawardi",
+   "t": "t:pirsig--robert-m",
+   "k": "parallel",
+   "why": "Thematic: direct experience. The article names Pirsig among thinkers concerned with intellectual knowledge and direct experience, beside knowledge by presence. A parallel, not an influence.",
+   "ref": "suhrawardi-essay.html#sx-presence"
+  },
+  {
+   "s": "t:suhrawardi",
+   "t": "t:gurdjieff--g-i",
+   "k": "parallel",
+   "why": "Thematic: transformation of consciousness and direct experience, named together in the article's discussion of knowledge by presence. A parallel, not an influence.",
+   "ref": "suhrawardi-essay.html#sx-presence"
+  },
+  {
+   "s": "t:suhrawardi",
+   "t": "t:ibn-arabi",
+   "k": "parallel",
+   "why": "Light and divine self-disclosure (tajallī): distinct systems sharing the conviction that reality is not grasped by discursive reasoning alone. A parallel, not a documented influence.",
+   "ref": "suhrawardi-essay.html#sx-ibn-arabi-rumi"
+  },
+  {
+   "s": "t:suhrawardi",
+   "t": "t:rumi--jalal-al-din",
+   "k": "parallel",
+   "why": "Light as spiritual awakening, divine love and the transformation of the knower. A parallel, not a documented influence.",
+   "ref": "suhrawardi-essay.html#sx-ibn-arabi-rumi"
+  },
+  {
+   "s": "c:light",
+   "t": "c:illumination-philosophy",
+   "k": "crossdisc",
+   "why": "In Suhrawardi, light becomes the foundation of a comprehensive metaphysical system.",
+   "ref": "suhrawardi-essay.html#sx-unifying",
+   "l": "foundation of Suhrawardi's metaphysics"
+  },
+  {
+   "s": "c:light",
+   "t": "c:knowledge-by-presence",
+   "k": "crossdisc",
+   "why": "Philosophical: in Suhrawardi's system light is self-manifest, and the soul shares in it through awareness and knowledge.",
+   "ref": "suhrawardi-essay.html#sx-metaphysics",
+   "l": "philosophical: light as self-manifest, like self-awareness"
+  },
+  {
+   "s": "c:light",
+   "t": "c:two-senses-consciousness",
+   "k": "crossdisc",
+   "why": "Philosophical symbolism of awareness, not a mechanism: in the article's words, illumination remains \"a powerful philosophical expression of the emergence of awareness and understanding.\"",
+   "ref": "suhrawardi-essay.html#sx-unifying",
+   "l": "philosophical symbolism of awareness"
+  },
+  {
+   "s": "c:light",
+   "t": "c:direct-experience",
+   "k": "crossdisc",
+   "why": "Philosophical: the illuminated philosopher knows by direct experience as well as by reasoning.",
+   "ref": "suhrawardi-essay.html#sx-illumination",
+   "l": "philosophical: illumination as direct knowing"
+  },
+  {
+   "s": "c:light",
+   "t": "c:divine-illumination",
+   "k": "crossdisc",
+   "why": "Theological: divine illumination makes reality intelligible, as light makes objects visible.",
+   "ref": "suhrawardi-essay.html#sx-quran",
+   "l": "theological: divine illumination"
+  },
+  {
+   "s": "c:light",
+   "t": "c:imaginal-world",
+   "k": "crossdisc",
+   "why": "Corbin explored the imaginal world together with the symbolism of light in Iranian spiritual philosophy.",
+   "ref": "suhrawardi-essay.html#sx-corbin-nasr",
+   "l": "symbolism explored by Corbin"
+  },
+  {
+   "s": "t:ibn-arabi",
+   "t": "c:light",
+   "k": "theme",
+   "why": "In Ibn ʿArabi's metaphysics light is an important symbol of the relation between the absolute and the manifested world.",
+   "ref": "suhrawardi-essay.html#sx-ibn-arabi-rumi"
+  },
+  {
+   "s": "t:rumi--jalal-al-din",
+   "t": "c:light",
+   "k": "theme",
+   "why": "In Rumi's poetry light frequently represents spiritual awakening, divine love and the transformation of consciousness.",
+   "ref": "suhrawardi-essay.html#sx-ibn-arabi-rumi"
+  },
+  {
+   "s": "t:corbin--henry",
+   "t": "c:light",
+   "k": "theme",
+   "why": "Corbin devoted substantial attention to the symbolism of light in Iranian spiritual philosophy.",
+   "ref": "suhrawardi-essay.html#sx-corbin-nasr"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "c:light",
+   "k": "theme",
+   "why": "Essay 3 reads Nasr's intellect as the descendant of al-Ghazali's light.",
+   "ref": "reason-revelation-experience.html#nasr-light"
+  },
+  {
+   "s": "t:ghazali",
+   "t": "c:light",
+   "k": "theme",
+   "why": "In al-Ghazali, light provides a framework for understanding different levels of knowledge.",
+   "ref": "suhrawardi-essay.html#sx-unifying"
+  },
+  {
+   "s": "c:light",
+   "t": "c:em-radiation",
+   "k": "crossdisc",
+   "why": "In physics, light is a fundamental form of electromagnetic radiation; divine light and electromagnetic radiation belong to different explanatory frameworks.",
+   "ref": "suhrawardi-essay.html#sx-unifying",
+   "l": "physics: light is electromagnetic radiation"
+  },
+  {
+   "s": "c:em-radiation",
+   "t": "c:photons",
+   "k": "mechanism",
+   "why": "Electromagnetic radiation exchanges energy in discrete quanta, photons, each with energy E = hν.",
+   "ref": "suhrawardi-essay.html#sx-physics",
+   "l": "exchanges energy as photons"
+  },
+  {
+   "s": "c:light",
+   "t": "c:photosynthesis",
+   "k": "mechanism",
+   "why": "Capture of electromagnetic energy: photosynthesis transforms light energy into chemical energy.",
+   "ref": "suhrawardi-essay.html#sx-photosynthesis",
+   "l": "capture of electromagnetic energy"
+  },
+  {
+   "s": "c:photosynthesis",
+   "t": "c:mitochondria",
+   "k": "mechanism",
+   "why": "Chemical energy supporting cellular respiration: photosynthesis stores light energy in chemical form, and mitochondrial respiration releases it.",
+   "ref": "suhrawardi-essay.html#sx-mitochondria",
+   "l": "chemical energy supporting cellular respiration"
+  },
+  {
+   "s": "c:mitochondria",
+   "t": "c:atp-production",
+   "k": "mechanism",
+   "why": "The electron transport chain builds a proton gradient that ATP synthase uses to make ATP.",
+   "ref": "suhrawardi-essay.html#sx-mitochondria",
+   "l": "drives ATP synthesis"
+  },
+  {
+   "s": "c:light",
+   "t": "c:photobiomodulation",
+   "k": "mechanism",
+   "why": "Wavelength-dependent biological responses: particular wavelengths of visible and near-infrared light influence cellular processes. The mechanisms are still debated.",
+   "ref": "suhrawardi-essay.html#sx-photobiomodulation",
+   "l": "wavelength-dependent biological responses"
+  },
+  {
+   "s": "c:photobiomodulation",
+   "t": "c:mitochondria",
+   "k": "mechanism",
+   "why": "One proposed mechanism: light acting on cytochrome c oxidase (Complex IV). Proposed, not established; its weight against other proposals is still under research.",
+   "ref": "suhrawardi-essay.html#sx-photobiomodulation",
+   "l": "proposed action on cytochrome c oxidase"
+  },
+  {
+   "s": "c:light",
+   "t": "c:circadian-biology",
+   "k": "mechanism",
+   "why": "Environmental light, through melanopsin-containing retinal cells, is a major signal synchronizing biological rhythms with the day-night cycle.",
+   "ref": "suhrawardi-essay.html#sx-rhythms",
+   "l": "synchronizes biological rhythms"
+  },
+  {
+   "s": "c:biophotons",
+   "t": "c:light",
+   "k": "crossdisc",
+   "why": "Weak light emitted by living tissue, mainly through oxidative metabolism; its role in signalling is speculative.",
+   "ref": "suhrawardi-essay.html#sx-biophotons",
+   "l": "weak light emitted by living tissue; function debated"
+  },
+  {
+   "s": "c:photons",
+   "t": "c:quantum-physics",
+   "k": "field",
+   "why": "The photon is the quantum of light in quantum theory.",
+   "ref": "suhrawardi-essay.html#sx-physics"
+  },
+  {
+   "s": "c:photosynthesis",
+   "t": "c:quantum-biology",
+   "k": "field",
+   "why": "Quantum biology investigates photosynthetic energy transfer.",
+   "ref": "suhrawardi-essay.html#sx-biophotons"
+  },
+  {
+   "s": "c:mitochondria",
+   "t": "c:bioenergetics",
+   "k": "field",
+   "why": "Mitochondrial respiration is central to bioenergetics.",
+   "ref": "suhrawardi-essay.html#sx-mitochondria"
+  },
+  {
+   "s": "c:quantum-physics",
+   "t": "c:quantum-biology",
+   "k": "crossdisc",
+   "why": "Cross-disciplinary: quantum biology looks for quantum phenomena, such as electron tunnelling, in living processes.",
+   "ref": "suhrawardi-essay.html#sx-biophotons",
+   "l": "applied to living systems"
+  },
+  {
+   "s": "t:maxwell--james-clerk",
+   "t": "c:em-radiation",
+   "k": "researched",
+   "why": "Established the electromagnetic nature of light in the nineteenth century.",
+   "ref": "suhrawardi-essay.html#sx-physics"
+  },
+  {
+   "s": "t:planck--max",
+   "t": "c:quantum-physics",
+   "k": "researched",
+   "why": "Contributed to quantum theory; h in E = hν is Planck's constant.",
+   "ref": "suhrawardi-essay.html#sx-physics"
+  },
+  {
+   "s": "t:einstein--albert",
+   "t": "c:quantum-physics",
+   "k": "researched",
+   "why": "Contributed to quantum theory: electromagnetic radiation exchanges energy in discrete quantities.",
+   "ref": "suhrawardi-essay.html#sx-physics"
+  },
+  {
+   "s": "t:mitchell--peter",
+   "t": "c:atp-production",
+   "k": "researched",
+   "why": "His chemiosmotic theory explained how the proton gradient drives ATP synthesis (Nobel Prize in Chemistry, 1978).",
+   "ref": "suhrawardi-essay.html#sx-mitochondria"
+  },
+  {
+   "s": "t:lane--nick",
+   "t": "c:bioenergetics",
+   "k": "researched",
+   "why": "Emphasized bioenergetics and mitochondrial evolution in the emergence of complex life.",
+   "ref": "suhrawardi-essay.html#sx-mitochondria"
+  },
+  {
+   "s": "t:hamblin--michael-r",
+   "t": "c:photobiomodulation",
+   "k": "researched",
+   "why": "Named in the article among researchers investigating light, mitochondrial function and physiology.",
+   "ref": "suhrawardi-essay.html#sx-photobiomodulation"
+  },
+  {
+   "s": "t:jeffery--glen",
+   "t": "c:photobiomodulation",
+   "k": "researched",
+   "why": "Named in the article among researchers investigating light, mitochondrial function and physiology.",
+   "ref": "suhrawardi-essay.html#sx-photobiomodulation"
+  },
+  {
+   "s": "t:fosbury--robert",
+   "t": "c:photobiomodulation",
+   "k": "researched",
+   "why": "Named in the article among researchers investigating light, mitochondrial function and physiology.",
+   "ref": "suhrawardi-essay.html#sx-photobiomodulation"
+  },
+  {
+   "s": "t:moore-ede--martin",
+   "t": "c:circadian-biology",
+   "k": "researched",
+   "why": "Emphasized the timing and spectral composition of artificial lighting in modern environments.",
+   "ref": "suhrawardi-essay.html#sx-rhythms"
+  },
+  {
+   "s": "c:modern-science",
+   "t": "c:scientific-materialism",
+   "k": "distinguished",
+   "why": "Nasr accepts the empirical methods of science but rejects scientism, the assumption that measurable phenomena exhaust reality.",
+   "ref": "nasr-essay.html#ne-science"
+  },
+  {
+   "s": "c:critique-of-modernity",
+   "t": "c:ecological-crisis",
+   "k": "relates",
+   "why": "Nasr reads the ecological crisis as an outward sign of the spiritual crisis of modern civilization.",
+   "ref": "nasr-essay.html#ne-nature",
+   "l": "reads as its outward sign"
+  },
+  {
+   "s": "c:critique-of-modernity",
+   "t": "c:modern-science",
+   "k": "relates",
+   "why": "The critique concerns the separation of scientific knowledge from metaphysical understanding.",
+   "ref": "suhrawardi-essay.html#sx-corbin-nasr",
+   "l": "questions the separation of"
+  },
+  {
+   "s": "c:traditional-metaphysics",
+   "t": "c:perennial-philosophy",
+   "k": "relates",
+   "why": "Perennial philosophy holds that a universal metaphysical truth lies beneath the differences among religions.",
+   "ref": "nasr-essay.html#ne-perennial",
+   "l": "is the core of"
   }
  ]
 }
