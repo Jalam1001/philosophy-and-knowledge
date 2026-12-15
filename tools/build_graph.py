@@ -1,28 +1,34 @@
 #!/usr/bin/env python3
-"""Builds the knowledge graph of the book from the *built* HTML pages.
+"""Builds the knowledge graph of the book from the *built* HTML pages and the curated data file.
 
-Run from anywhere:  python3 tools/build_graph.py
+Run from anywhere:  python3 tools/build_graph.py      (add --no-site to skip the final site rebuild)
 
-It reads index.html, thinkers.html and the essay pages (so run build.py first), then writes
-  src/knowledge-graph-data.json   graph data (nodes, edges, precomputed layout) inlined into knowledge-graph.html
+Inputs
+  data/graph_curated.json         hand-curated: concepts, works, typed edges (each with a "why"), relations, display names
+  the built pages                 index.html, thinkers.html and every essay page (so run build.py first)
+  build.py                        the page lists ESSAYS, PROFILES (thinker essays / thinker pages) and ARTICLES
+Outputs
+  data/graph.json                 the whole graph (nodes, edges, precomputed layouts), inlined into knowledge-graph.html
   src/knowledge-graph-index.html  plain-text index of every node and its connections (no-JS fallback, Listen)
-  img/knowledge-graph.svg / .png  static picture of the whole graph (not used by the PDF yet)
+  img/knowledge-graph.svg / .png  static picture of the whole graph
 and finally re-runs build.py so the page picks the new files up.
 
 Where each part comes from
-  essays            nav of index.html (six essays + thinker essays), guiding question from the home-page cards
+  essays            build.ESSAYS (guiding question from the home-page cards), build.PROFILES and build.ARTICLES
   thinkers          every entry of thinkers.html ("see ..." entries become aliases of their target)
-  questions         the four guiding questions + the question about the self (home page, section "What this
-                    collection is") and every "Enter through a question" card
-  concepts          tools/graph_concepts.json (hand-curated; each is checked against the text at its anchor)
+  questions         the guiding questions (curated) and every "Enter through a question" card on the home page
+  concepts, works   data/graph_curated.json; each is checked against the text at its anchor and at each "also" anchor
   appears in        links in a thinker's Thinker-index entry (sections of an essay)
-  compared          every "New comparison" box: the thinkers named in it (found in its text, plus the index entries
-                    that link to it) are connected pairwise
-  thinker essay     Iqbal and Pirsig to their own essay pages
+  compared          every "New comparison" box (thinkers named in it, plus index entries that link to it), and
+                    curated comparisons drawn in the essays (typed edges)
+  thinker essay     profile_subjects: a thinker to the pages about them
   cross-linked      internal links between essay pages (counted from the body text)
-  develops/treated  the curated concept file (people, anchor), and concept-to-concept relations
+  develops/treated  the curated concept file (people, anchor, also), and concept-to-concept relations
+  typed edges       influenced (documented only), wrote, translated, commentary on, wrote about, discusses,
+                    part of, distinguished from, worked with, related: data/graph_curated.json "typed_edges"
   opens into/names  the home-page question cards: their link target, and thinkers named in their one-line text
-Every node's link is checked against the ids present in the built pages; the script stops if one is missing.
+Every edge gets a one-line "why" (curated, or generated from its source). Every node link and edge reference is
+checked against the ids present in the built pages; the script stops if one is missing.
 """
 import re, json, html, pathlib, math, sys, itertools, collections
 from bs4 import BeautifulSoup
@@ -31,7 +37,9 @@ import numpy as np
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 SRC = ROOT / "src"
-CONC = json.loads((TOOLS / "graph_concepts.json").read_text(encoding="utf-8"))
+DATA = ROOT / "data"
+CONC = json.loads((DATA / "graph_curated.json").read_text(encoding="utf-8"))
+sys.path.insert(0, str(ROOT)); import build as SITE
 SKIP_PAGES = {"index.html", "thinkers.html", "readings.html", "404.html", "knowledge-graph.html"}
 W, H = 1300, 1000          # landscape layout space
 PW, PH = 1000, 1450         # portrait layout space (phones held upright)
@@ -77,30 +85,29 @@ def add_node(id, type, label, desc, href, **kw):
     assert id not in nodes, id
     nodes[id] = dict(id=id, t=type, l=label, d=desc, h=href, **kw)
 
-nav = idx.find("nav", attrs={"aria-label": "Site"})
 card_q = {}
 for li in idx.select("ol.cards.essays li"):
     a = li.find("a", class_="t"); card_q[a["href"]] = text_of(li.find("p"))
 essay_order = []
-for a in nav.find_all("a"):
-    href = a["href"]
-    if href in SKIP_PAGES or "#" in href:
-        continue
-    key = next((c[2:] for c in a.get("class", []) if c.startswith("e-")), "selfhood")
-    title = text_of(a)
-    profile = title.startswith("Thinker essay:")
-    pid = "essay:" + href[:-5]
-    q = card_q.get(href, "")
-    if profile:
-        s = page_soup(href); sub = s.select_one("p.question")
-        q = text_of(sub) if sub else ""
-        title = title.replace("Thinker essay: ", "")
-        label = title.split(":")[0] if False else title
+for slug, key, title, desc in SITE.ESSAYS:
     m = re.match(r"(\d)\. (.*)", title)
-    label = f"Essay {m.group(1)}: {m.group(2)}" if m else f"Thinker essay: {title.split(':')[0]}"
-    add_node(pid, "essay", label, q, href, key=key, page=href, profile=profile, short=(m.group(2) if m else title.split(":")[0]),
-             num=int(m.group(1)) if m else None)
-    essay_order.append(pid)
+    add_node("essay:" + slug, "essay", f"Essay {m.group(1)}: {m.group(2)}", card_q.get(slug + ".html", ""), slug + ".html", key=key,
+             page=slug + ".html", profile=False, short=m.group(2), num=int(m.group(1)))
+    essay_order.append("essay:" + slug)
+for slug, key, title, desc in SITE.PROFILES:
+    sub = page_soup(slug + ".html").select_one("p.question")
+    kind, name = title.split(": ", 1)          # "Thinker essay" / "Thinker page"
+    add_node("essay:" + slug, "essay", title, text_of(sub) if sub else "", slug + ".html", key=key, page=slug + ".html", profile=True,
+             short=name, num=None, sub=kind, kind=kind.lower(), sl=name.split()[-1] + (" page" if kind == "Thinker page" else " essay"))
+    essay_order.append("essay:" + slug)
+for slug, key, title, desc, parent in SITE.ARTICLES:
+    h1 = page_soup(slug + ".html").select_one("header.essay-band h1")
+    pname = next(p[2] for p in SITE.PROFILES if p[0] == parent).split(": ", 1)[1].split()[-1]
+    name = title.split(": ", 1)[1]
+    add_node("essay:" + slug, "essay", f"Essay on {pname}: {name}", text_of(h1), slug + ".html", key=key, page=slug + ".html", profile=True,
+             short=name, num=None, sub=f"Essay on {pname}", kind=f"essay on {pname}", parent="essay:" + parent,
+             sl=pname + ": " + ("Tao Te Ching" if "Tao" in name else name.split(" and ")[0].split(",")[0]))
+    essay_order.append("essay:" + slug)
 page_to_essay = {nodes[i]["page"]: i for i in essay_order}
 
 # ---------------------------------------------------------------- thinkers
@@ -160,7 +167,25 @@ for c in CONC["concepts"]:
         problems.append(f"concept {c['id']}: anchor {c['anchor']} missing")
     elif c["term"].lower() not in txt.lower():
         problems.append(f"concept {c['id']}: term '{c['term']}' not found at {c['anchor']}")
-    add_node("c:" + c["id"], "concept", c["label"], c["text"], c["anchor"], sub="Concept", page=page)
+    for an_, term_ in c.get("also", []):
+        t2 = section_text(*an_.split("#"))
+        if t2 is None:
+            problems.append(f"concept {c['id']}: also-anchor {an_} missing")
+        elif term_.lower() not in t2.lower():
+            problems.append(f"concept {c['id']}: term '{term_}' not found at {an_}")
+    add_node("c:" + c["id"], "concept", c["label"], c["text"], c["anchor"], sub="Concept", page=page,
+             **({"a": c["aliases"]} if c.get("aliases") else {}), **({"also": [x[0] for x in c["also"]]} if c.get("also") else {}))
+# curated works (books named in the essays that have no Thinker-index entry of their own)
+for w in CONC.get("works", []):
+    page, anchor = w["anchor"].split("#")
+    for an_, term_ in [(w["anchor"], w["term"])] + [tuple(x) for x in w.get("also", [])]:
+        t2 = section_text(*an_.split("#"))
+        if t2 is None:
+            problems.append(f"work {w['id']}: anchor {an_} missing")
+        elif term_.lower() not in t2.lower():
+            problems.append(f"work {w['id']}: term '{term_}' not found at {an_}")
+    add_node("w:" + w["id"], "work", w["label"], w["text"], w["anchor"], sub="Work", page=page,
+             **({"a": w["aliases"]} if w.get("aliases") else {}), **({"also": [x[0] for x in w["also"]]} if w.get("also") else {}))
 # merged index entries (e.g. Dhawq) take over the curated concept's identity
 idx_to_node = {t: "t:" + t for t in thinker_ids}
 for al, target in aliases.items():
@@ -178,12 +203,31 @@ def nid(tid):
     return n
 
 # ---------------------------------------------------------------- edges
+KIND_LABEL = {"influenced": "influenced", "authored": "wrote", "translated": "translated", "commentary": "wrote a commentary on",
+              "studied": "wrote about", "discusses": "discusses", "part": "part of", "compared": "compared", "distinguished": "distinguished from",
+              "collaborated": "worked with"}
+def section_title(href):
+    pg, _, an = href.partition("#")
+    el = page_soup(pg).find(id=an) if an else None
+    if el is None:
+        return pg
+    if not re.fullmatch(r"h[1-6]", el.name):
+        h = el.find(re.compile(r"^h[1-6]$")) or el.find_previous(re.compile(r"^h[1-6]$"))
+        el = h or el
+    return text_of(el)
 E = {}   # key -> edge
-def add_edge(a, b, kind, label, ref=None, directed=False):
+DIRECTED = {"relates", "influenced", "authored", "translated", "commentary", "studied", "discusses", "part"}
+def add_edge(a, b, kind, label, ref=None, directed=False, why=None, cur=False):
     if a == b or a not in nodes or b not in nodes:
+        if cur:
+            problems.append(f"curated edge {a} -> {b} ({kind}): unknown node")
         return
     key = (a, b, kind) if directed else (*sorted((a, b)), kind)
     e = E.setdefault(key, dict(s=a, t=b, k=kind, l=label, refs=[]))
+    if why:
+        e["w"] = why
+    if cur:
+        e["cur"] = 1
     if ref and ref not in e["refs"]:
         e["refs"].append(ref)
     if label and label != e["l"] and label not in e["l"].split(" · "):
@@ -191,7 +235,7 @@ def add_edge(a, b, kind, label, ref=None, directed=False):
 
 def essay_short(pid):
     n = nodes[pid]
-    return f"Essay {n['num']}" if n["num"] else n["short"] + " (thinker essay)"
+    return f"Essay {n['num']}" if n["num"] else n["short"] + " (" + n.get("kind", "thinker essay") + ")"
 
 page_of_href = lambda h: h.split("#")[0]
 
@@ -212,7 +256,9 @@ for tid, e in entries.items():
 
 # thinker essays about their subject
 for page, subj in CONC["profile_subjects"].items():
-    add_edge(nid(subj), "essay:" + page, "subject", "has a thinker essay", None)
+    n_ = nodes["essay:" + page]
+    add_edge(nid(subj), "essay:" + page, "subject", "has a " + n_.get("kind", "thinker essay"), None,
+             why=f'{n_["l"]} is about {nodes[nid(subj)]["l"]}.')
 
 # comparison boxes
 box_nodes = {}
@@ -281,6 +327,22 @@ for c in CONC["concepts"]:
             add_edge(n, cn, "develops", "develops concept", (nodes[cn]["l"], c["anchor"]))
 for a, b, lab in CONC["relations"]:
     add_edge("c:" + a, "c:" + b, "relates", lab, directed=True)
+# concepts and works with further anchors are also "treated in" those pages
+for c in CONC["concepts"] + CONC.get("works", []):
+    cn = ("c:" if c in CONC["concepts"] else "w:") + c["id"]
+    anchors = ([] if cn.startswith("c:") else [c["anchor"]]) + [x[0] for x in c.get("also", [])]
+    for an_ in anchors:
+        pg = an_.split("#")[0]
+        if pg in page_to_essay:
+            add_edge(cn, page_to_essay[pg], "treated", f"treated in {essay_short(page_to_essay[pg])}", (nodes[cn]["l"], an_))
+# hand-curated typed edges, each with a one-line reason and a reference
+for te in CONC.get("typed_edges", []):
+    k = te["k"]
+    lab = te.get("l") or KIND_LABEL[k]
+    if k == "compared" and not te.get("l"):
+        lab = "compared in " + essay_short(page_to_essay[te["ref"].split("#")[0]])
+    tgt = nodes.get(te["t"], {}).get("l", te["t"])
+    add_edge(te["s"], te["t"], k, lab, (te.get("ref_text") or section_title(te["ref"]), te["ref"]), directed=k in DIRECTED, why=te["why"], cur=True)
 # index terms: link the term node to its essays through its index links (already via appears)
 
 # ---------------------------------------------------------------- questions
@@ -328,6 +390,36 @@ for i, li in enumerate(cards, 1):
         if c["anchor"] == a["href"]:
             add_edge(qid, "c:" + c["id"], "guides", "leads to")
 
+# ---------------------------------------------------------------- a one-line "why" for every edge
+def default_why(e):
+    a, b, k = nodes[e["s"]], nodes[e["t"]], e["k"]
+    refs = e["refs"]
+    where = "; ".join(r[0] for r in refs[:3]) + ("; …" if len(refs) > 3 else "")
+    if k == "appears":
+        return f'The Thinker index links {a["l"]} to {len(refs)} passage{"s" if len(refs) != 1 else ""} in {b["l"]}: {where}.'
+    if k == "compared":
+        return f'Both are named in a comparison the book draws: {where}.'
+    if k == "crosslink":
+        return f'{a["l"]} and {b["l"]} link to each other in their text ({e["l"].replace("cross-linked (", "").rstrip(")")}).'
+    if k == "treated":
+        return f'{a["l"]} is discussed at: {where}.'
+    if k == "develops":
+        return f'{a["l"]} is named where the book discusses {b["l"]}.'
+    if k == "relates":
+        return f'Curated relation: {a["l"]} {e["l"]} {b["l"]}.'
+    if k == "opens":
+        return f'The question is raised in {b["l"]}' + (f' ({where}).' if where else ".")
+    if k == "guides":
+        return f'The question leads to the concept {b["l"]}.'
+    if k == "names":
+        return f'The home-page question card names {b["l"] if b["t"] != "question" else a["l"]}.'
+    if k == "subject":
+        return f'{b["l"]} is about {a["l"]}.'
+    return e["l"]
+for e in E.values():
+    if not e.get("w"):
+        e["w"] = default_why(e)
+
 # ---------------------------------------------------------------- validation of node links
 for n in nodes.values():
     pg, _, an = n["h"].partition("#")
@@ -360,11 +452,16 @@ def layout(W=W, H=H):
     ess = list(essay_order)
     main_essays = [i for i in ess if not nodes[i]["profile"]]
     ang = {i: 2 * math.pi * k / len(main_essays) - math.pi / 2 for k, i in enumerate(main_essays)}
+    key_essay = {nodes[i]["key"]: i for i in main_essays}
+    offs = {"essay:muhammad-iqbal": (0.6, 0.40), "essay:robert-pirsig": (-0.6, 0.40),
+            "essay:seyyed-hossein-nasr": (0.42, 0.42), "essay:nasr-essay": (0.2, 0.47), "essay:nasr-tao-te-ching": (0.68, 0.46)}
+    rad = {}
     for i in ess:
         if nodes[i]["profile"]:
-            ang[i] = ang["essay:selfhood-myth-meaning"] + (0.6 if "iqbal" in i else -0.6)
+            o_, rad[i] = offs.get(i, (0.4, 0.42))
+            ang[i] = ang[key_essay[nodes[i]["key"]]] + o_
     for i in ess:
-        r = 0.30 if not nodes[i]["profile"] else 0.40
+        r = 0.30 if not nodes[i]["profile"] else rad[i]
         pos[ix[i]] = [W / 2 + math.cos(ang[i]) * W * r, H / 2 + math.sin(ang[i]) * H * r]
     adj = collections.defaultdict(list)
     for e in edges:
@@ -375,7 +472,8 @@ def layout(W=W, H=H):
         base = pos[nb].mean(axis=0) if nb else np.array([W / 2, H / 2])
         pos[ix[k]] = base + rng.normal(0, 60, 2)
     wk = {"appears": 0.8, "compared": 1.2, "develops": 1.1, "relates": 1.0, "treated": 1.3, "crosslink": 0.3,
-          "subject": 1.5, "opens": 1.0, "guides": 1.0, "names": 0.4}
+          "subject": 1.5, "opens": 1.0, "guides": 1.0, "names": 0.4, "influenced": 1.2, "authored": 1.4, "translated": 1.0,
+          "commentary": 1.0, "studied": 1.0, "discusses": 1.0, "part": 1.5, "distinguished": 1.0, "collaborated": 1.0}
     ei = np.array([[ix[e["s"]], ix[e["t"]]] for e in edges]); ew = np.array([wk[e["k"]] for e in edges])
     radius = np.array([{"essay": 22, "question": 9, "thinker": 6 + min(math.sqrt(nodes[k]["deg"]), 4), "concept": 9, "work": 8}[nodes[k]["t"]] for k in ids])
     fixed = np.array([nodes[k]["t"] == "essay" for k in ids])
@@ -420,9 +518,10 @@ for k, n in nodes.items():
     n["px"], n["py"] = PP[k]
     n["r"] = R[k]
     if n["t"] == "essay":
-        n["r"] = 20 if not n["profile"] else 14
+        n["r"] = 20 if not n["profile"] else (12 if n.get("parent") else 14)
 
-(ROOT / "src" / "knowledge-graph-data.json").write_text(json.dumps(dict(
+DATA.mkdir(exist_ok=True)
+(DATA / "graph.json").write_text(json.dumps(dict(
     w=W, h=H, pw=PW, ph=PH, nodes=list(nodes.values()), edges=edges, boxes=box_nodes), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 # ---------------------------------------------------------------- stats
@@ -436,7 +535,7 @@ print("comparison boxes:", {b: len(v["people"]) for b, v in box_nodes.items()})
 # ---------------------------------------------------------------- relation phrases (shared by text index and page script)
 KINDS = {
  "appears":   dict(name="appears in",          s="Appears in",              t="Thinkers who appear"),
- "subject":   dict(name="thinker essay",       s="Has a thinker essay",     t="Is the thinker essay on"),
+ "subject":   dict(name="thinker essay",       s="Has a thinker essay or page", t="About"),
  "compared":  dict(name="compared with",       s="Compared with",           t="Compared with"),
  "crosslink": dict(name="cross-linked",        s="Cross-linked with",       t="Cross-linked with"),
  "treated":   dict(name="treated in",          s="Treated in",              t="Concepts treated"),
@@ -445,6 +544,15 @@ KINDS = {
  "opens":     dict(name="question raised in",  s="Raised in",               t="Questions raised"),
  "guides":    dict(name="question leads to",   s="Leads to",                t="Raised by questions"),
  "names":     dict(name="question names",      s="Names",                   t="Named in questions"),
+ "influenced":   dict(name="influenced (documented)", s="Influenced",          t="Influenced by"),
+ "authored":     dict(name="wrote",               s="Wrote",                   t="Written by"),
+ "translated":   dict(name="translated",          s="Translated",              t="Translated by"),
+ "commentary":   dict(name="commentary on",       s="Commentary on",           t="Commentary by"),
+ "studied":      dict(name="wrote about",         s="Wrote about",             t="Written about by"),
+ "discusses":    dict(name="discusses",           s="Discusses",               t="Discussed in"),
+ "part":         dict(name="part of",             s="Part of",                 t="Includes"),
+ "distinguished": dict(name="distinguished from", s="Distinguished from",      t="Distinguished from"),
+ "collaborated": dict(name="worked with",         s="Worked with",             t="Worked with"),
 }
 TYPE_NAMES = {"essay": "Essay", "question": "Question", "thinker": "Thinker", "concept": "Concept", "work": "Work"}
 
@@ -465,7 +573,7 @@ def render_index():
            '<h2 id="gi-h">The graph as a text index</h2>',
            '<p>Every node in the graph is listed here with its connections, so the whole map can be read, searched, or listened to without the picture. '
            'Each name links to its place in the book; the connected names jump to their entries in this list. The Listen button reads the name and description of each entry, and leaves the connection lists to be read on the page.</p>']
-    order = [("essay", "Essays", "The six essays and the two thinker essays."),
+    order = [("essay", "Essays", "The six essays, the thinker essays on Iqbal and Pirsig, and the Nasr thinker page with its two essays."),
              ("question", "Questions", "The guiding questions from the introduction, then the questions on the home page that open into the essays."),
              ("thinker", "Thinkers", "Everyone in the Thinker index, with the schools and figures it lists."),
              ("work", "Works", "Books and classics that have their own entries in the Thinker index."),
@@ -487,13 +595,15 @@ def render_index():
             groups = collections.OrderedDict()
             for other, e, side in sorted(neighbours(n["id"]), key=lambda x: (x[1]["k"], nodes[x[0]]["l"].lower())):
                 k = e["k"]
-                if k == "relates":
+                if k == "relates" and not e.get("cur"):
                     sentence = (f'{nodes[n["id"]]["l"]} {e["l"]} {nodes[other]["l"]}' if side == "s" else f'{nodes[other]["l"]} {e["l"]} {nodes[n["id"]]["l"]}')
                     groups.setdefault("Related concepts", []).append((other, sentence, None))
                     continue
                 phrase = KINDS[k]["s" if side == "s" else "t"]
                 note = ""
-                if k == "compared":
+                if e.get("cur"):
+                    note = e["w"]
+                elif k == "compared":
                     note = e["l"].replace("compared in ", "")
                 groups.setdefault(phrase, []).append((other, nodes[other]["l"], note))
             for phrase, items in groups.items():
@@ -516,7 +626,9 @@ LIGHT = dict(bg="#fbf8f2", ink="#222", muted="#5a5854", edge="#a89d8a",
              key=dict(selfhood="#7C2D30", language="#1A4F72", reason="#7A3B12", math="#1A4F40", pattern="#1B5C52", mind="#4A2E6B"))
 EDGE_STYLE = {"appears": (0.8, 0.28, ""), "subject": (1.6, 0.8, ""), "compared": (1.6, 0.75, ""), "crosslink": (1.6, 0.45, "5 3"),
               "treated": (0.8, 0.3, ""), "develops": (0.9, 0.4, ""), "relates": (1.1, 0.55, "3 2"), "opens": (0.9, 0.35, ""),
-              "guides": (0.9, 0.4, ""), "names": (0.7, 0.2, "")}
+              "guides": (0.9, 0.4, ""), "names": (0.7, 0.2, ""), "influenced": (1.8, 0.85, ""), "authored": (1.2, 0.6, ""),
+              "translated": (1.0, 0.5, ""), "commentary": (1.2, 0.6, ""), "studied": (1.0, 0.5, ""), "discusses": (0.9, 0.45, ""),
+              "part": (1.6, 0.8, ""), "distinguished": (1.2, 0.6, "1 3"), "collaborated": (1.2, 0.6, "")}
 
 def shape(n, c, extra=""):
     x, y, r = n["x"], n["y"], n["r"]
@@ -554,7 +666,8 @@ def static_svg():
     for n in nodes.values():
         t = n["t"]
         if t == "essay":
-            txt = f'{n["num"]}. {n["short"]}' if n["num"] else n["short"] + " (thinker essay)"
+            txt = f'{n["num"]}. {n["short"]}' if n["num"] else (n["short"] + " (" + n.get("kind", "thinker essay") + ")" if not n.get("parent") else "")
+            if not txt: continue
             lab.append((n, txt, 12.5, "600", n["r"] + 14, True))
         elif t == "concept" and n["deg"] >= 5:
             lab.append((n, n["l"], 7.6, "500", n["r"] + 8, False))
@@ -578,10 +691,10 @@ def static_svg():
         n = dict(x=x + 12, y=12, r=8, t=t)
         o.append(shape(n, col)); o.append(f'<text x="{x+30}" y="17">{name} ({sum(1 for q in nodes.values() if q["t"]==t)})</text>'); x += 150
     x = 0
-    for k in ["appears", "compared", "crosslink", "relates"]:
+    for k in ["appears", "compared", "influenced", "crosslink", "relates"]:
         w, op, dash = EDGE_STYLE[k]
         o.append(f'<line x1="{x}" y1="52" x2="{x+34}" y2="52" stroke="{LIGHT["edge"]}" stroke-width="{max(w,1.4)}" stroke-opacity="{max(op,0.6)}"' + (f' stroke-dasharray="{dash}"' if dash else "") + "/>")
-        o.append(f'<text x="{x+42}" y="57">{KINDS[k]["name"]}</text>'); x += 190
+        o.append(f'<text x="{x+42}" y="57">{KINDS[k]["name"]}</text>'); x += 225
     o.append(f'<text x="0" y="84" fill="{LIGHT["muted"]}" font-size="12">Essay colours follow the six essays. Larger thinker and concept nodes have more connections. Generated by tools/build_graph.py.</text>')
     o.append("</g></svg>")
     return "\n".join(o)

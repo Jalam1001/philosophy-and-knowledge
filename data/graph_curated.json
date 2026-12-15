@@ -1,5 +1,5 @@
 {
- "_comment": "Hand-curated concept tags for the knowledge graph. Each concept points to a place in the book (anchor), names a word that must occur in that section (term, checked by build_graph.py), lists the Thinker-index entries that develop it, and carries a one-sentence description paraphrasing the book. Add a concept here and re-run tools/build_graph.py.",
+ "_comment": "Hand-curated part of the knowledge graph. tools/build_graph.py reads this file and the built pages and writes data/graph.json. Every concept and work is checked against the text at its anchor (and at each 'also' anchor); every typed edge carries a one-line 'why' and a reference. See README.md, section 'Knowledge graph data', for the schema.",
  "guiding_questions": [
   {
    "anchor": "index.html#equation",
@@ -532,7 +532,18 @@
     "laozi",
     "nasr--seyyed-hossein"
    ],
-   "text": "The Tao Te Ching opens with a sentence about its own language: what can be said about the Way at all."
+   "text": "The Tao Te Ching opens with a sentence about its own language: what can be said about the Way at all.",
+   "aliases": [
+    "Tao",
+    "The Tao as ultimate reality",
+    "qayd"
+   ],
+   "also": [
+    [
+     "nasr-tao-te-ching.html#nt-ultimate",
+     "qayd"
+    ]
+   ]
   },
   {
    "id": "wu-wei",
@@ -542,7 +553,17 @@
    "people": [
     "laozi"
    ],
-   "text": "Often rendered non-action, better understood as action that does not force."
+   "text": "Often rendered non-action, better understood as action that does not force.",
+   "aliases": [
+    "non-action",
+    "effortless action"
+   ],
+   "also": [
+    [
+     "nasr-tao-te-ching.html#nt-wu-wei",
+     "wu wei"
+    ]
+   ]
   },
   {
    "id": "samadhi",
@@ -688,7 +709,16 @@
     "chalmers--david",
     "block--ned"
    ],
-   "text": "A clinician's testable sense and a philosopher's sense of what it is like, tested with Korzybski's tool."
+   "text": "A clinician's testable sense and a philosopher's sense of what it is like, tested with Korzybski's tool.",
+   "aliases": [
+    "Consciousness"
+   ],
+   "also": [
+    [
+     "nasr-essay.html#ne-ai",
+     "consciousness"
+    ]
+   ]
   },
   {
    "id": "working-proposition",
@@ -995,6 +1025,359 @@
     "wolfram--stephen"
    ],
    "text": "Very simple cell-by-cell rules can produce behaviour that cannot be shortcut."
+  },
+  {
+   "id": "sacred-knowledge",
+   "label": "Sacred knowledge (scientia sacra)",
+   "term": "scientia sacra",
+   "anchor": "nasr-essay.html#ne-knowledge-sacred",
+   "text": "Knowledge of the ultimate principles of existence, whose highest purpose is the transformation of the knower (Nasr, Knowledge and the Sacred).",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Sacred Knowledge",
+    "scientia sacra"
+   ],
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-knowledge",
+     "scientia sacra"
+    ],
+    [
+     "reason-revelation-experience.html#nasr-intellect",
+     "sacred"
+    ]
+   ]
+  },
+  {
+   "id": "perennial-philosophy",
+   "label": "Perennial philosophy",
+   "term": "perennial philosophy",
+   "anchor": "nasr-essay.html#ne-perennial",
+   "text": "The view that beneath the differences between religious traditions lies one universal metaphysical truth; Nasr is among its best-known modern exponents. Critics say it can obscure real differences.",
+   "people": [
+    "nasr--seyyed-hossein",
+    "guénon--rené",
+    "schuon--frithjof",
+    "coomaraswamy--ananda"
+   ],
+   "aliases": [
+    "philosophia perennis",
+    "Perennialism",
+    "Traditionalist School"
+   ],
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-perennial",
+     "Perennial"
+    ],
+    [
+     "reason-revelation-experience.html#nasr",
+     "perennial philosophy"
+    ]
+   ]
+  },
+  {
+   "id": "intellectual-intuition",
+   "label": "Intellectual intuition (the Intellect)",
+   "term": "intellectual intuition",
+   "anchor": "seyyed-hossein-nasr.html#s-knowledge",
+   "text": "In Nasr's framework the Intellect (Greek nous, Arabic ʿaql) apprehends universal truths directly: not a stronger form of reasoning but a different mode of knowing.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Intellectual Intuition",
+    "Intellect",
+    "nous",
+    "ʿaql"
+   ],
+   "also": [
+    [
+     "nasr-essay.html#ne-knowledge-sacred",
+     "Intellect"
+    ],
+    [
+     "reason-revelation-experience.html#nasr-intellect",
+     "intellect"
+    ]
+   ]
+  },
+  {
+   "id": "rational-knowledge",
+   "label": "Reason (rational knowledge)",
+   "term": "Reason operates",
+   "anchor": "nasr-essay.html#ne-knowledge-sacred",
+   "text": "Analysis, comparison, inference and deduction: indispensable for mathematics, science and engineering, but on Nasr's account not the whole of knowledge.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Rational Knowledge",
+    "discursive reasoning",
+    "reason"
+   ],
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-knowledge",
+     "discursive reasoning"
+    ],
+    [
+     "reason-revelation-experience.html#nasr-intellect",
+     "reason"
+    ]
+   ]
+  },
+  {
+   "id": "direct-experience",
+   "label": "Direct spiritual experience (realization)",
+   "term": "spiritual realization",
+   "anchor": "nasr-essay.html#ne-sufism",
+   "text": "Knowing by being transformed rather than by gathering information: the essay's distinction between knowing about something and directly realizing it.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Direct Spiritual Experience",
+    "spiritual realization",
+    "realization"
+   ],
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-tao",
+     "direct spiritual realization"
+    ],
+    [
+     "nasr-essay.html#ne-knowledge-sacred",
+     "directly realizing"
+    ]
+   ]
+  },
+  {
+   "id": "sufism",
+   "label": "Sufism",
+   "term": "Sufism",
+   "anchor": "nasr-essay.html#ne-sufism",
+   "text": "In Nasr's account the inward dimension of Islam: remembrance (dhikr), contemplation, purification of the ego, and the realization of divine unity.",
+   "people": [
+    "nasr--seyyed-hossein",
+    "rumi--jalal-al-din"
+   ],
+   "aliases": [
+    "Sufi",
+    "tasawwuf"
+   ],
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-tao",
+     "Sufism"
+    ]
+   ]
+  },
+  {
+   "id": "taoism",
+   "label": "Taoism",
+   "term": "Taoism",
+   "anchor": "nasr-tao-te-ching.html#nt-book",
+   "text": "The Chinese tradition of the Tao Te Ching; Nasr's commentary reads it in dialogue with Sufism without treating the two as identical.",
+   "people": [
+    "laozi",
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Daoism",
+    "Taoist"
+   ],
+   "also": [
+    [
+     "reason-revelation-experience.html#laozi",
+     "Tao"
+    ]
+   ]
+  },
+  {
+   "id": "unity-of-being",
+   "label": "Unity of Being (waḥdat al-wujūd)",
+   "term": "Unity of Being",
+   "anchor": "nasr-essay.html#ne-ibn-arabi",
+   "text": "The teaching associated with Ibn ʿArabi that the multiplicity of the world is understood in relation to the unity of divine reality; the term itself was systematized by later interpreters.",
+   "people": [
+    "ibn-arabi",
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Wahdat al-Wujud",
+    "wahdat al-wujud"
+   ]
+  },
+  {
+   "id": "sacred-science",
+   "label": "Sacred science (traditional sciences)",
+   "term": "traditional sciences",
+   "anchor": "nasr-essay.html#ne-science",
+   "text": "Sciences of nature grounded in metaphysical principles, as traditional civilizations practised them; Nasr argues for recovering that grounding (The Need for a Sacred Science).",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Sacred Science",
+    "traditional science"
+   ],
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-science",
+     "Sacred Science"
+    ]
+   ]
+  },
+  {
+   "id": "traditional-cosmology",
+   "label": "Traditional cosmology",
+   "term": "traditional cosmologies",
+   "anchor": "nasr-essay.html#ne-nature",
+   "text": "Nature understood as part of a larger cosmic order with intrinsic significance; displaced, Nasr argues, by the mechanistic worldview.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Traditional Cosmology",
+    "sacred cosmology",
+    "cosmic order"
+   ],
+   "also": [
+    [
+     "nasr-tao-te-ching.html#nt-nature",
+     "cosmic order"
+    ],
+    [
+     "nasr-essay.html#ne-science",
+     "metaphysical order"
+    ]
+   ]
+  },
+  {
+   "id": "scientific-materialism",
+   "label": "Scientism (scientific materialism)",
+   "term": "scientism",
+   "anchor": "nasr-essay.html#ne-science",
+   "text": "The assumption that measurable phenomena exhaust reality. Nasr distinguishes it from empirical science, whose methods he accepts.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Scientific Materialism",
+    "reductionist materialism",
+    "reductionism",
+    "materialism"
+   ],
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-science",
+     "scientism"
+    ],
+    [
+     "nasr-essay.html#ne-critique",
+     "materialism"
+    ]
+   ]
+  },
+  {
+   "id": "wisdom",
+   "label": "Wisdom",
+   "term": "Wisdom",
+   "anchor": "nasr-essay.html#ne-ai",
+   "text": "Judgment, purpose, values and responsibility: in the essay's ladder from information to spiritual realization, what accumulated knowledge does not by itself supply.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "sapientia",
+    "ḥikmah"
+   ],
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-ai",
+     "wisdom"
+    ],
+    [
+     "nasr-essay.html#ne-conclusion",
+     "wisdom"
+    ]
+   ]
+  },
+  {
+   "id": "sacred-nature",
+   "label": "Sacred nature and its desacralization",
+   "term": "desacralization of nature",
+   "anchor": "nasr-essay.html#ne-nature",
+   "text": "Nature as a sign of the sacred with intrinsic significance; Nasr argues that once this view was lost, nothing restrained nature's exploitation.",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Sacred Nature",
+    "desacralization of nature"
+   ],
+   "also": [
+    [
+     "reason-revelation-experience.html#nasr-nature",
+     "sacred"
+    ],
+    [
+     "seyyed-hossein-nasr.html#s-science",
+     "desacralization of nature"
+    ]
+   ]
+  },
+  {
+   "id": "ecological-crisis",
+   "label": "The ecological crisis",
+   "term": "ecological crisis",
+   "anchor": "reason-revelation-experience.html#nasr-nature",
+   "text": "Nasr reads environmental destruction partly as the outward sign of a spiritual crisis, among the first statements of that idea (Man and Nature, 1968).",
+   "people": [
+    "nasr--seyyed-hossein"
+   ],
+   "aliases": [
+    "Ecological Crisis",
+    "environmental crisis"
+   ],
+   "also": [
+    [
+     "nasr-essay.html#ne-nature",
+     "ecological crisis"
+    ],
+    [
+     "seyyed-hossein-nasr.html#s-science",
+     "ecological crisis"
+    ]
+   ]
+  },
+  {
+   "id": "unity-multiplicity",
+   "label": "Unity and multiplicity",
+   "term": "multiplicity",
+   "anchor": "nasr-tao-te-ching.html#nt-unity",
+   "text": "How the many arise from the One: Chapter 42 of the Tao Te Ching, Ibn ʿArabi's divine manifestation, and the geometry of Islamic art, set side by side.",
+   "people": [
+    "laozi",
+    "ibn-arabi"
+   ],
+   "aliases": [
+    "Unity and Multiplicity",
+    "the One and the many"
+   ],
+   "also": [
+    [
+     "nasr-essay.html#ne-art",
+     "multiplicity"
+    ],
+    [
+     "reason-revelation-experience.html#laozi-42",
+     "One"
+    ]
+   ]
   }
  ],
  "relations": [
@@ -1341,7 +1724,10 @@
  },
  "profile_subjects": {
   "muhammad-iqbal": "iqbal--muhammad",
-  "robert-pirsig": "pirsig--robert-m"
+  "robert-pirsig": "pirsig--robert-m",
+  "seyyed-hossein-nasr": "nasr--seyyed-hossein",
+  "nasr-essay": "nasr--seyyed-hossein",
+  "nasr-tao-te-ching": "nasr--seyyed-hossein"
  },
  "box_overrides": {
   "cmp-hinting": {
@@ -1358,5 +1744,565 @@
     "jung--carl-gustav"
    ]
   }
- }
+ },
+ "works": [
+  {
+   "id": "knowledge-and-the-sacred",
+   "label": "Knowledge and the Sacred (1981)",
+   "term": "Knowledge and the Sacred",
+   "anchor": "nasr-essay.html#ne-knowledge-sacred",
+   "text": "Nasr's Gifford Lectures of 1981, the first given by a Muslim scholar; his main work on the theory of knowledge.",
+   "aliases": [
+    "Gifford Lectures"
+   ],
+   "also": [
+    [
+     "reason-revelation-experience.html#nasr-intellect",
+     "Knowledge and the Sacred"
+    ],
+    [
+     "seyyed-hossein-nasr.html#s-knowledge",
+     "Knowledge and the Sacred"
+    ]
+   ]
+  },
+  {
+   "id": "three-muslim-sages",
+   "label": "Three Muslim Sages (1964)",
+   "term": "Three Muslim Sages",
+   "anchor": "nasr-essay.html#ne-three-sages",
+   "text": "Nasr's introduction to Ibn Sina, Suhrawardi and Ibn ʿArabi as three currents of Islamic thought.",
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-perennial",
+     "Three Muslim Sages"
+    ]
+   ]
+  },
+  {
+   "id": "garden-of-truth",
+   "label": "The Garden of Truth (2007)",
+   "term": "The Garden of Truth",
+   "anchor": "nasr-essay.html#ne-sufism",
+   "text": "Nasr's introduction to the metaphysical foundations, practices and aims of Sufism."
+  },
+  {
+   "id": "man-and-nature",
+   "label": "Man and Nature (1968)",
+   "term": "Man and Nature",
+   "anchor": "reason-revelation-experience.html#nasr-nature",
+   "text": "Lectures given in 1966 and published in 1968: the ecological crisis has a spiritual root.",
+   "also": [
+    [
+     "nasr-essay.html#ne-nature",
+     "Man and Nature"
+    ],
+    [
+     "nasr-tao-te-ching.html#nt-nature",
+     "Man and Nature"
+    ]
+   ]
+  },
+  {
+   "id": "need-for-sacred-science",
+   "label": "The Need for a Sacred Science (1993)",
+   "term": "The Need for a Sacred Science",
+   "anchor": "nasr-essay.html#ne-books",
+   "text": "Nasr's argument for recovering the metaphysical foundations of scientific knowledge.",
+   "also": [
+    [
+     "seyyed-hossein-nasr.html#s-science",
+     "The Need for a Sacred Science"
+    ]
+   ]
+  },
+  {
+   "id": "religion-order-of-nature",
+   "label": "Religion and the Order of Nature (1996)",
+   "term": "Religion and the Order of Nature",
+   "anchor": "nasr-essay.html#ne-nature",
+   "text": "Nasr's 1994 Cadbury Lectures: how scientific cosmology came apart from religious metaphysics, and the ecological crisis.",
+   "also": [
+    [
+     "nasr-essay.html#ne-books",
+     "Religion and the Order of Nature"
+    ]
+   ]
+  },
+  {
+   "id": "sufi-commentary-tao",
+   "label": "A Sufi Commentary on the Tao Te Ching: The Way and Its Virtue (2025)",
+   "term": "A Sufi Commentary on the Tao Te Ching",
+   "anchor": "nasr-tao-te-ching.html#nt-book",
+   "text": "Nasr's Persian commentary on every chapter, with the Chinese translated into English by Toshihiko Izutsu and the commentary translated from the Persian by Mohammad H. Faghfoory (Fons Vitae, 2025). Title and credits checked against the publisher and Nasr's official site.",
+   "aliases": [
+    "Tao commentary",
+    "The Way and Its Virtue"
+   ],
+   "also": [
+    [
+     "reason-revelation-experience.html#laozi-naming",
+     "A Sufi Commentary on the Tao Te Ching"
+    ],
+    [
+     "reason-revelation-experience.html#nasr-tao",
+     "A Sufi Commentary on the Tao Te Ching"
+    ],
+    [
+     "seyyed-hossein-nasr.html#s-tao",
+     "A Sufi Commentary on the Tao Te Ching"
+    ]
+   ]
+  }
+ ],
+ "typed_edges": [
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "w:knowledge-and-the-sacred",
+   "k": "authored",
+   "why": "Nasr's Gifford Lectures of 1981, published the same year.",
+   "ref": "nasr-essay.html#ne-knowledge-sacred"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "w:three-muslim-sages",
+   "k": "authored",
+   "why": "Nasr's study of Ibn Sina, Suhrawardi and Ibn ʿArabi (1964).",
+   "ref": "nasr-essay.html#ne-three-sages"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "w:garden-of-truth",
+   "k": "authored",
+   "why": "Nasr's introduction to Sufism (2007).",
+   "ref": "nasr-essay.html#ne-sufism"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "w:man-and-nature",
+   "k": "authored",
+   "why": "Nasr's lectures of 1966 on the spiritual crisis of modern man, published 1968.",
+   "ref": "reason-revelation-experience.html#nasr-nature"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "w:need-for-sacred-science",
+   "k": "authored",
+   "why": "Nasr's book of 1993 on the metaphysical foundations of science.",
+   "ref": "nasr-essay.html#ne-books"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "w:religion-order-of-nature",
+   "k": "authored",
+   "why": "Nasr's Cadbury Lectures, published 1996.",
+   "ref": "nasr-essay.html#ne-nature"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "w:sufi-commentary-tao",
+   "k": "authored",
+   "why": "Nasr wrote the Persian commentary; the publisher credits him as author.",
+   "ref": "nasr-tao-te-ching.html#nt-book"
+  },
+  {
+   "s": "t:izutsu--toshihiko",
+   "t": "w:sufi-commentary-tao",
+   "k": "translated",
+   "why": "The publisher credits Izutsu as translator of the Chinese text into English, made with Nasr in Tehran in the 1970s.",
+   "ref": "nasr-tao-te-ching.html#nt-book"
+  },
+  {
+   "s": "t:faghfoory--mohammad-h",
+   "t": "w:sufi-commentary-tao",
+   "k": "translated",
+   "why": "The publisher credits Faghfoory as translator of Nasr's Persian commentary into English, with annotations.",
+   "ref": "nasr-tao-te-ching.html#nt-book"
+  },
+  {
+   "s": "w:sufi-commentary-tao",
+   "t": "t:tao-te-ching",
+   "k": "commentary",
+   "why": "A Sufi commentary on each chapter of the Tao Te Ching, printed with the translation.",
+   "ref": "nasr-tao-te-ching.html#nt-book"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:tao-te-ching",
+   "k": "commentary",
+   "why": "Nasr wrote a Sufi metaphysical commentary on the whole text (English edition 2025).",
+   "ref": "nasr-tao-te-ching.html#nt-book"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:izutsu--toshihiko",
+   "k": "collaborated",
+   "why": "They worked together in Tehran in the 1970s on translating the Tao Te Ching.",
+   "ref": "nasr-tao-te-ching.html#nt-book"
+  },
+  {
+   "s": "t:guénon--rené",
+   "t": "t:nasr--seyyed-hossein",
+   "k": "influenced",
+   "why": "Named in the essay among the thinkers who 'fundamentally shaped' Nasr's orientation; his official biography also credits his encounter with Guénon's works.",
+   "ref": "nasr-essay.html#ne-influences"
+  },
+  {
+   "s": "t:schuon--frithjof",
+   "t": "t:nasr--seyyed-hossein",
+   "k": "influenced",
+   "why": "Named in the essay among the thinkers who shaped Nasr; the summary says Nasr was influenced by Schuon, and his official biography records their intellectual ties.",
+   "ref": "nasr-essay.html#ne-influences"
+  },
+  {
+   "s": "t:coomaraswamy--ananda",
+   "t": "t:nasr--seyyed-hossein",
+   "k": "influenced",
+   "why": "Named in the essay among the thinkers who shaped Nasr; the summary says Nasr was influenced by Coomaraswamy.",
+   "ref": "nasr-essay.html#ne-influences"
+  },
+  {
+   "s": "t:burckhardt--titus",
+   "t": "t:nasr--seyyed-hossein",
+   "k": "influenced",
+   "why": "Named in the essay among the thinkers who shaped Nasr; his official biography records their intellectual ties.",
+   "ref": "nasr-essay.html#ne-influences"
+  },
+  {
+   "s": "t:ibn-arabi",
+   "t": "t:nasr--seyyed-hossein",
+   "k": "influenced",
+   "why": "Nasr presents Ibn ʿArabi in Three Muslim Sages as a central representative of Islamic metaphysical wisdom; the essay calls him the Islamic metaphysical foundation of Nasr's account of unity.",
+   "ref": "nasr-essay.html#ne-ibn-arabi"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:ibn-sina--avicenna",
+   "k": "studied",
+   "why": "Nasr presents Ibn Sina's rational metaphysics in Three Muslim Sages.",
+   "ref": "nasr-essay.html#ne-ibn-sina"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:suhrawardi",
+   "k": "studied",
+   "why": "Nasr presents Suhrawardi's philosophy of illumination in Three Muslim Sages.",
+   "ref": "nasr-essay.html#ne-suhrawardi"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:mulla-sadra",
+   "k": "studied",
+   "why": "Nasr's The Transcendent Theosophy of Sadr al-Din Shirazi (1978) helped introduce Mulla Sadra to English-speaking scholars.",
+   "ref": "nasr-essay.html#ne-mulla-sadra"
+  },
+  {
+   "s": "w:three-muslim-sages",
+   "t": "t:ibn-sina--avicenna",
+   "k": "discusses",
+   "why": "One of the three sages the book presents.",
+   "ref": "nasr-essay.html#ne-three-sages"
+  },
+  {
+   "s": "w:three-muslim-sages",
+   "t": "t:suhrawardi",
+   "k": "discusses",
+   "why": "One of the three sages the book presents.",
+   "ref": "nasr-essay.html#ne-three-sages"
+  },
+  {
+   "s": "w:three-muslim-sages",
+   "t": "t:ibn-arabi",
+   "k": "discusses",
+   "why": "One of the three sages the book presents.",
+   "ref": "nasr-essay.html#ne-three-sages"
+  },
+  {
+   "s": "w:knowledge-and-the-sacred",
+   "t": "c:sacred-knowledge",
+   "k": "discusses",
+   "why": "The book sets out scientia sacra, knowledge of ultimate principles.",
+   "ref": "nasr-essay.html#ne-knowledge-sacred"
+  },
+  {
+   "s": "w:knowledge-and-the-sacred",
+   "t": "c:intellectual-intuition",
+   "k": "discusses",
+   "why": "The book distinguishes the Intellect from the rational faculty.",
+   "ref": "nasr-essay.html#ne-knowledge-sacred"
+  },
+  {
+   "s": "w:man-and-nature",
+   "t": "c:ecological-crisis",
+   "k": "discusses",
+   "why": "The book argues that the ecological crisis has a spiritual root.",
+   "ref": "reason-revelation-experience.html#nasr-nature"
+  },
+  {
+   "s": "w:man-and-nature",
+   "t": "c:sacred-nature",
+   "k": "discusses",
+   "why": "The book traces the crisis to nature ceasing to be seen as sacred.",
+   "ref": "nasr-essay.html#ne-nature"
+  },
+  {
+   "s": "w:need-for-sacred-science",
+   "t": "c:sacred-science",
+   "k": "discusses",
+   "why": "The book argues for recovering the metaphysical foundations of science.",
+   "ref": "nasr-essay.html#ne-books"
+  },
+  {
+   "s": "w:religion-order-of-nature",
+   "t": "c:traditional-cosmology",
+   "k": "discusses",
+   "why": "The book examines how scientific cosmology separated from religious metaphysics.",
+   "ref": "nasr-essay.html#ne-nature"
+  },
+  {
+   "s": "w:religion-order-of-nature",
+   "t": "c:ecological-crisis",
+   "k": "discusses",
+   "why": "Described in the essay as a treatment of religion, cosmology, modern science and the ecological crisis.",
+   "ref": "nasr-essay.html#ne-books"
+  },
+  {
+   "s": "w:garden-of-truth",
+   "t": "c:sufism",
+   "k": "discusses",
+   "why": "An introduction to the practices and aims of Sufism.",
+   "ref": "nasr-essay.html#ne-sufism"
+  },
+  {
+   "s": "w:sufi-commentary-tao",
+   "t": "c:taoism",
+   "k": "discusses",
+   "why": "The commentary brings Chinese philosophy into dialogue with Islamic mysticism.",
+   "ref": "nasr-tao-te-ching.html#nt-book"
+  },
+  {
+   "s": "w:sufi-commentary-tao",
+   "t": "c:tao-naming",
+   "k": "discusses",
+   "why": "Nasr reads Chapter One through qayd: naming delimits the Tao.",
+   "ref": "nasr-tao-te-ching.html#nt-ultimate"
+  },
+  {
+   "s": "w:sufi-commentary-tao",
+   "t": "c:wu-wei",
+   "k": "discusses",
+   "why": "The Tao essay sets wu wei beside Sufi surrender; this is its comparison, not a quotation of Nasr.",
+   "ref": "nasr-tao-te-ching.html#nt-wu-wei"
+  },
+  {
+   "s": "w:sufi-commentary-tao",
+   "t": "c:unity-multiplicity",
+   "k": "discusses",
+   "why": "The Tao essay reads Chapter 42 on the One and the many as a comparison, not a summary of Nasr's commentary.",
+   "ref": "nasr-tao-te-ching.html#nt-unity"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:rumi--jalal-al-din",
+   "k": "compared",
+   "why": "Comparison: Rumi conveys in poetry many of the Sufi insights Nasr states philosophically.",
+   "ref": "nasr-essay.html#ne-thinkers"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:laozi",
+   "k": "compared",
+   "why": "Comparison: the Tao essay sets the Tao and wu wei beside Sufi ideas of divine reality and surrender, without treating them as identical.",
+   "ref": "nasr-tao-te-ching.html#nt-wu-wei"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:vivekananda--swami",
+   "k": "compared",
+   "why": "Comparison: both stress direct spiritual realization and universal principles beneath religious traditions (Vedanta).",
+   "ref": "nasr-essay.html#ne-thinkers"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:pirsig--robert-m",
+   "k": "compared",
+   "why": "Comparison: both challenge the reduction of reality to measurable objects; Pirsig through Quality, Nasr through transcendent principles.",
+   "ref": "nasr-essay.html#ne-thinkers"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:gurdjieff--g-i",
+   "k": "compared",
+   "why": "Comparison: both distinguish ordinary existence from conscious inner transformation; Nasr places it within revealed religion.",
+   "ref": "nasr-essay.html#ne-thinkers"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:ouspensky--p-d",
+   "k": "compared",
+   "why": "Comparison: both ask about knowledge beyond ordinary sensory perception.",
+   "ref": "nasr-essay.html#ne-thinkers"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:jung--carl-gustav",
+   "k": "compared",
+   "why": "Comparison: both take religious symbolism seriously; Nasr resists reducing spiritual realities to psychology.",
+   "ref": "nasr-essay.html#ne-thinkers"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:james--william",
+   "k": "compared",
+   "why": "Comparison: James studies religious experience psychologically; Nasr affirms a transcendent reality behind it.",
+   "ref": "nasr-essay.html#ne-thinkers"
+  },
+  {
+   "s": "c:sacred-knowledge",
+   "t": "c:rational-knowledge",
+   "k": "distinguished",
+   "why": "Nasr separates knowledge of ultimate principles from the analysis and inference of reason.",
+   "ref": "nasr-essay.html#ne-knowledge-sacred"
+  },
+  {
+   "s": "c:intellectual-intuition",
+   "t": "c:rational-knowledge",
+   "k": "distinguished",
+   "why": "The Intellect apprehends directly; reason analyses and infers. A different mode of knowing, not a stronger one.",
+   "ref": "nasr-essay.html#ne-knowledge-sacred"
+  },
+  {
+   "s": "c:sacred-science",
+   "t": "c:scientific-materialism",
+   "k": "distinguished",
+   "why": "The essay's distinction between science and scientism.",
+   "ref": "nasr-essay.html#ne-science"
+  },
+  {
+   "s": "c:intellectual-intuition",
+   "t": "c:sacred-knowledge",
+   "k": "relates",
+   "why": "In Nasr's framework the Intellect is the faculty by which sacred knowledge is known.",
+   "ref": "seyyed-hossein-nasr.html#s-knowledge",
+   "l": "gives access to"
+  },
+  {
+   "s": "c:sacred-knowledge",
+   "t": "c:direct-experience",
+   "k": "relates",
+   "why": "Its highest purpose is the transformation of the knower, not information.",
+   "ref": "nasr-essay.html#ne-knowledge-sacred",
+   "l": "is realized through"
+  },
+  {
+   "s": "c:sacred-nature",
+   "t": "c:ecological-crisis",
+   "k": "relates",
+   "why": "Nasr interprets the ecological crisis partly as a consequence of the desacralization of nature.",
+   "ref": "nasr-essay.html#ne-nature",
+   "l": "is lost in"
+  },
+  {
+   "s": "c:scientific-materialism",
+   "t": "c:sacred-nature",
+   "k": "relates",
+   "why": "Under the mechanistic worldview nature became material objects available for exploitation.",
+   "ref": "nasr-essay.html#ne-nature",
+   "l": "desacralizes"
+  },
+  {
+   "s": "c:traditional-cosmology",
+   "t": "c:sacred-science",
+   "k": "relates",
+   "why": "Traditional sciences understood nature as part of a larger metaphysical order.",
+   "ref": "nasr-essay.html#ne-science",
+   "l": "grounds"
+  },
+  {
+   "s": "c:sacred-nature",
+   "t": "c:traditional-cosmology",
+   "k": "relates",
+   "why": "In traditional cosmologies nature had intrinsic significance within a cosmic order.",
+   "ref": "nasr-essay.html#ne-nature",
+   "l": "belongs to"
+  },
+  {
+   "s": "c:perennial-philosophy",
+   "t": "c:sufism",
+   "k": "relates",
+   "why": "The essay lists Islamic Sufism among the expressions of universal wisdom.",
+   "ref": "nasr-essay.html#ne-perennial",
+   "l": "finds expression in"
+  },
+  {
+   "s": "c:perennial-philosophy",
+   "t": "c:taoism",
+   "k": "relates",
+   "why": "The essay lists Taoism among the expressions of universal wisdom.",
+   "ref": "nasr-essay.html#ne-perennial",
+   "l": "finds expression in"
+  },
+  {
+   "s": "c:taoism",
+   "t": "c:tao-naming",
+   "k": "relates",
+   "why": "Chapter One: the name that can be named is not the eternal Name.",
+   "ref": "nasr-tao-te-ching.html#nt-ultimate",
+   "l": "opens with"
+  },
+  {
+   "s": "c:taoism",
+   "t": "c:wu-wei",
+   "k": "relates",
+   "why": "Wu wei is one of the central principles of Taoism.",
+   "ref": "nasr-tao-te-ching.html#nt-wu-wei",
+   "l": "teaches"
+  },
+  {
+   "s": "c:wu-wei",
+   "t": "c:sufism",
+   "k": "relates",
+   "why": "The Tao essay compares wu wei with taslim, tawakkul and fana; a comparison, not an identity.",
+   "ref": "nasr-tao-te-ching.html#nt-wu-wei",
+   "l": "is compared with surrender in"
+  },
+  {
+   "s": "c:unity-of-being",
+   "t": "c:unity-multiplicity",
+   "k": "relates",
+   "why": "Ibn ʿArabi's answer to how the many relate to the One.",
+   "ref": "nasr-essay.html#ne-ibn-arabi",
+   "l": "answers"
+  },
+  {
+   "s": "c:wisdom",
+   "t": "c:direct-experience",
+   "k": "relates",
+   "why": "In the essay's ladder, wisdom is followed by spiritual realization.",
+   "ref": "nasr-essay.html#ne-ai",
+   "l": "is followed by"
+  },
+  {
+   "s": "c:direct-experience",
+   "t": "c:dhawq",
+   "k": "relates",
+   "why": "Al-Ghazali's 'tasting' (dhawq), in essay 3, is an older name for knowledge by direct experience.",
+   "ref": "reason-revelation-experience.html#ghazali-dhawq",
+   "l": "compare"
+  },
+  {
+   "s": "essay:nasr-essay",
+   "t": "essay:seyyed-hossein-nasr",
+   "k": "part",
+   "why": "One of the two essays on the Nasr thinker page; the summary there condenses it.",
+   "ref": "seyyed-hossein-nasr.html#essays"
+  },
+  {
+   "s": "essay:nasr-tao-te-ching",
+   "t": "essay:seyyed-hossein-nasr",
+   "k": "part",
+   "why": "One of the two essays on the Nasr thinker page; the summary there condenses it.",
+   "ref": "seyyed-hossein-nasr.html#essays"
+  }
+ ]
 }

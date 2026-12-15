@@ -335,6 +335,9 @@ body.graph-page main>section#graph-text-index{margin-top:2.4rem}
 .kg .e-relates{stroke-dasharray:3 3;stroke-opacity:.6;stroke-width:1.1px}
 .kg .e-develops,.kg .e-guides,.kg .e-opens{stroke-opacity:.38}
 .kg .e-names{stroke-opacity:.22}
+.kg .e-influenced{stroke-width:2px;stroke-opacity:.85}
+.kg .e-part,.kg .e-authored,.kg .e-commentary{stroke-width:1.3px;stroke-opacity:.6}
+.kg .e-distinguished{stroke-dasharray:1 3;stroke-width:1.4px;stroke-opacity:.7}
 .kg .e.off,.kg .n.off{display:none}
 .kg .n{cursor:pointer;outline:none}
 .kg .n>*:not(.halo):not(.lab):not(.num){stroke:var(--paper);stroke-width:1.2px;vector-effect:non-scaling-stroke}
@@ -366,13 +369,21 @@ body.graph-page main>section#graph-text-index{margin-top:2.4rem}
 .kg-pt{font-family:var(--sans);font-size:1.15rem;line-height:1.25;margin:.1rem 0 .35rem;color:var(--heading)}
 .kg-pd{margin:.2rem 0 .5rem;color:var(--text-2)}
 .kg-po{margin:.2rem 0 .6rem}
-.kg-open{font-weight:600}
+.kg-open{font-weight:600;display:inline-block;padding:.4rem .85rem;border-radius:6px;background:var(--accent);color:#fff;text-decoration:none;min-height:24px}
+.kg-open:hover{text-decoration:underline}
+@media (prefers-color-scheme: dark){.kg-open{color:#161410}}
 .kg-pc{color:var(--muted);font-size:.8rem;margin:.4rem 0 .2rem}
 .kg-g h3{font-family:var(--sans);font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:.7rem 0 .2rem}
 .kg-g ul{list-style:none;margin:0;padding:0}
 .kg-g li{margin:.1rem 0;color:var(--text-2)}
 .kg-nb{font:inherit;color:var(--accent);background:none;border:0;padding:.3rem 0;min-height:32px;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
 .kg-nb:focus-visible{outline:2px solid var(--accent)}
+.kg-read{border:1px solid color-mix(in srgb,var(--accent) 35%,var(--rule));background:color-mix(in srgb,var(--accent) 7%,var(--surface));border-radius:8px;padding:.45rem .7rem;margin:.3rem 0 .7rem}
+.kg-read-h{font-family:var(--sans);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--accent);margin:0 0 .2rem}
+.kg-read ul{list-style:none;padding:0;margin:0}
+.kg-read li{margin:.25rem 0}
+.kg-read a{font-weight:600;display:inline-block;min-height:28px;line-height:1.35}
+.kg-why{display:block;font-size:.84rem;color:var(--text-2);margin:.05rem 0 .15rem .1rem}
 .kg-refs{display:block;font-size:.82rem;color:var(--muted);margin:0 0 .2rem .1rem}
 .kg-hint,.kg-status{margin:.5rem 0 0;color:var(--muted)}
 .kg-status{min-height:1.3em}
@@ -409,3 +420,21 @@ li:target{background:var(--mark);outline:6px solid var(--mark)}
   .kg .num{fill:#161410}
 }
 @media (prefers-reduced-motion: reduce){.kg-panel{transition:none}}
+
+/* Thinker page with companion essays (Nasr) */
+details.menu nav a.sub{padding-left:2.6rem;font-size:.92em}
+.part-of{color:var(--text-2);margin:.2rem 0 1rem}
+.read-next{border:2px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:1.6rem 0;background:var(--surface)}
+.read-next ul{list-style:none;padding:0;margin:.3rem 0}
+.read-next li{margin:.7rem 0}
+.read-next a.t{font-family:var(--sans);font-weight:600;font-size:1.08rem;display:block;line-height:1.3}
+.read-next li span{display:block;color:var(--text-2);font-size:.95rem;margin-top:.2rem}
+#nasr-bio .portrait{float:right;width:9.5rem;margin:.2rem 0 .6rem 1rem}
+#nasr-bio .portrait img{width:100%;height:auto;border-radius:6px;display:block}
+#nasr-bio .portrait figcaption{font-size:.75rem;color:var(--muted);line-height:1.3;margin-top:.25rem}
+#nasr-bio::after{content:"";display:block;clear:both}
+@media (max-width:520px){#nasr-bio .portrait{width:7rem}}
+.read-next .tag,.summary > .tag{font-family:var(--sans);font-size:.76rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 .4rem;font-weight:600}
+.summary > .tag{margin-top:2rem}
+.ms-foot{border-top:1px solid var(--rule);margin-top:1.4rem;padding-top:.4rem;font-size:.95rem;color:var(--text-2)}
+.manuscript blockquote{margin:1rem 0 1rem 1.2rem;padding-left:1rem;border-left:3px solid var(--rule);font-style:italic}

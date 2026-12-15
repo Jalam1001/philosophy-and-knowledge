@@ -12,14 +12,16 @@ from weasyprint import HTML, CSS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-import build  # reuse ESSAYS and PROFILES so the PDF follows the site's order
+import build  # reuse ESSAYS, PROFILES and ARTICLES so the PDF follows the site's order
 
 SITE_URL = "https://jalam1001.github.io/philosophy-and-knowledge/"
 OUT = ROOT / "philosophy-and-knowledge.pdf"
 
 CHAPTERS = [("index", "Introduction")]
 CHAPTERS += [(s, t) for s, _, t, _ in build.ESSAYS]
-CHAPTERS += [(s, t.replace("Thinker essay: ", "Thinker essay: ")) for s, _, t, _ in build.PROFILES]
+for s, _, t, _ in build.PROFILES:
+    CHAPTERS.append((s, t))
+    CHAPTERS += [(a[0], a[2].replace("Essay: ", "Essay on Nasr: ")) for a in build.ARTICLES if a[4] == s]
 CHAPTERS += [("thinkers", "Thinker index")]
 SLUGS = {s for s, _ in CHAPTERS}
 
@@ -60,7 +62,7 @@ def rewrite(body, slug):
 def poster_jpegs(tmp):
     """Full-resolution JPEG copies of the posters for the PDF (smaller than the PNGs, same pixels)."""
     out = {}
-    for name in ("iqbal-poster", "pirsig-poster"):
+    for name in ("iqbal-poster", "pirsig-poster", "nasr-poster"):
         src = ROOT / f"{name}.png"
         if src.exists():
             dst = pathlib.Path(tmp) / f"{name}.jpg"

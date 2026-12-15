@@ -20,11 +20,17 @@
   var TYPE_PLURAL = { essay: "Essays", question: "Questions", thinker: "Thinkers", concept: "Concepts", work: "Works" };
   var MINPX = { essay: 11, question: 5, thinker: 4, concept: 5, work: 4.5 };
   var PHRASE = {
-    appears: ["Appears in", "Thinkers who appear"], subject: ["Has a thinker essay", "Is the thinker essay on"],
+    appears: ["Appears in", "Thinkers who appear"], subject: ["Has a thinker essay or page", "About"],
     compared: ["Compared with", "Compared with"], crosslink: ["Cross-linked with", "Cross-linked with"],
     treated: ["Treated in", "Concepts treated"], develops: ["Develops", "Developed by"], relates: ["Related", "Related"],
-    opens: ["Raised in", "Questions raised"], guides: ["Leads to", "Raised by questions"], names: ["Names", "Named in questions"]
+    opens: ["Raised in", "Questions raised"], guides: ["Leads to", "Raised by questions"], names: ["Names", "Named in questions"],
+    influenced: ["Influenced (documented)", "Influenced by (documented)"], authored: ["Wrote", "Written by"],
+    translated: ["Translated", "Translated by"], commentary: ["Commentary on", "Commentary by"], studied: ["Wrote about", "Written about by"],
+    discusses: ["Discusses", "Discussed in"], part: ["Part of", "Includes"], distinguished: ["Distinguished from", "Distinguished from"],
+    collaborated: ["Worked with", "Worked with"]
   };
+  var ORDER = ["subject", "part", "influenced", "authored", "commentary", "translated", "collaborated", "studied", "discusses", "distinguished",
+    "relates", "compared", "develops", "treated", "appears", "crosslink", "opens", "guides", "names"];
 
   var nodes = {}, list = D.nodes, edges = D.edges, adj = {};
   list.forEach(function (n) { nodes[n.id] = n; adj[n.id] = []; n.on = true; n.lx = n.x; n.ly = n.y; });
@@ -74,7 +80,7 @@
     el("circle", { "class": "halo", r: n.r * 1.9 + 3 }, g);
     shapeFor(n, g);
     n.lab = el("text", { "class": "lab", "aria-hidden": "true", y: n.r + 13, "text-anchor": "middle" }, g);
-    n.lab.textContent = n.t === "essay" ? (n.profile ? n.short.split(" ").slice(-1)[0] + " essay" : n.num + " " + n.short.split(",")[0].split(" and ")[0]) : n.l;
+    n.lab.textContent = n.t === "essay" ? (n.profile ? (n.sl || n.short.split(" ").slice(-1)[0] + " essay") : n.num + " " + n.short.split(",")[0].split(" and ")[0]) : n.l;
     if (n.t === "essay") g.setAttribute("aria-label", n.lab.textContent + ", " + n.l + ", " + n.deg + " connections");
   });
 
@@ -208,6 +214,11 @@
     h("p", null, "Select a node to see what it is, where it appears in the book, and what it connects to.", d);
     h("p", { "class": "small" }, "The links in this panel go straight to the passage in the book.", d);
   }
+  function passageName(href) {
+    var pg = href.split("#")[0], ess = null;
+    list.forEach(function (x) { if (x.t === "essay" && x.h === pg) ess = x; });
+    return ess ? ess.l : href;
+  }
   function link(text, href, cls) { var a = h("a", { href: href }, text); if (cls) a.className = cls; return a; }
   function renderPanel(n) {
     panel.innerHTML = "";
@@ -217,11 +228,27 @@
     close.addEventListener("click", function () { clearSel(); });
     h("h2", { "class": "kg-pt" }, n.l, panel);
     if (n.d) h("p", { "class": "kg-pd" }, n.d, panel);
-    var open = link("Open in the book →", n.h, "kg-open");
-    h("p", { "class": "kg-po" }, null, panel).appendChild(open);
+    var po = h("p", { "class": "kg-po" }, null, panel);
+    po.appendChild(link(n.t === "essay" ? "Read this page →" : "Read in the book →", n.h, "kg-open"));
+    // essays and pages about this node (a thinker's own page and essays, or the thinker page an essay belongs to)
+    var reads = adj[n.id].filter(function (a) { return (a.e.k === "subject" || a.e.k === "part") && nodes[a.o].t === "essay"; });
+    if (n.also) n.also.forEach(function (hh) { reads.push({ href: hh }); });
+    if (reads.length) {
+      var rd = h("div", { "class": "kg-read" }, null, panel);
+      h("p", { "class": "kg-read-h" }, n.t === "essay" ? "Also read" : "Read more", rd);
+      var ul0 = h("ul", null, null, rd), seen = {};
+      reads.forEach(function (a) {
+        var href = a.href || nodes[a.o].h, txt = a.href ? passageName(a.href) : nodes[a.o].l;
+        if (seen[href] || href === n.h) return; seen[href] = 1;
+        h("li", null, null, ul0).appendChild(link(txt + " →", href));
+      });
+      if (!ul0.children.length) rd.remove();
+    }
     var groups = {}, order = [];
-    adj[n.id].forEach(function (a) {
-      var k = a.e.k, key = k === "relates" ? "Related concepts" : PHRASE[k][a.side === "s" ? 0 : 1];
+    var sorted = adj[n.id].slice().sort(function (x, y) { return ORDER.indexOf(x.e.k) - ORDER.indexOf(y.e.k); });
+    sorted.forEach(function (a) {
+      var k = a.e.k, key = (k === "relates" && !a.e.cur) ? "Related concepts" : PHRASE[k][a.side === "s" ? 0 : 1];
+      if (k === "relates" && a.e.cur) key = "Related concepts";
       if (!groups[key]) { groups[key] = []; order.push(key); }
       groups[key].push(a);
     });
@@ -239,10 +266,12 @@
         if (a.e.k === "relates") note = a.side === "s" ? " (" + a.e.l + ")" : " (" + a.e.l + " this)";
         else if (a.e.k === "compared") note = " (" + a.e.l.replace("compared in ", "") + ")";
         if (note) li.appendChild(document.createTextNode(note));
-        if (a.e.refs && a.e.refs.length && (a.e.k === "appears" || a.e.k === "compared")) {
+        if (a.e.w && a.e.cur) h("span", { "class": "kg-why" }, a.e.w, li);
+        if (a.e.refs && a.e.refs.length && (a.e.k === "appears" || a.e.k === "compared" || a.e.cur || a.e.k === "treated")) {
           var refs = h("span", { "class": "kg-refs" }, null, li);
           a.e.refs.forEach(function (r, j) { if (j) refs.appendChild(document.createTextNode(" · ")); refs.appendChild(link(r[0], r[1])); });
         }
+        if (!a.e.cur) b.title = a.e.w || "";
       });
     });
   }
@@ -271,7 +300,7 @@
 
   /* ---------- search ---------- */
   function fold(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u02bf\u02be\u2019']/g, "").replace(/\s+/g, " ").trim(); }
-  list.forEach(function (n) { n.f = fold(n.l + " " + (n.sub || "")); n.fd = fold(n.d || ""); });
+  list.forEach(function (n) { n.f = fold(n.l + " " + (n.sub || "") + " " + (n.a ? n.a.join(" ") : "")); n.fd = fold(n.d || ""); });
   var results = [];
   function runSearch() {
     var q = fold(qEl.value);

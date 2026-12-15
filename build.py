@@ -16,6 +16,12 @@ ESSAYS = [
 PROFILES = [
  ("muhammad-iqbal", "selfhood", "Thinker essay: Muhammad Iqbal", "Muhammad Iqbal: From Indian Patriotism to Muslim Nationalism. Nietzsche, the Superman, and the Sufi ideal of human perfection, with Rumi, Ibn Arabi, and Teilhard de Chardin."),
  ("robert-pirsig", "selfhood", "Thinker essay: Robert M. Pirsig", "Robert M. Pirsig: A Life in Pursuit of Quality. From motorcycle maintenance to the Metaphysics of Quality: classical and romantic understanding, Dynamic and Static Quality, and the four levels of value."),
+ ("seyyed-hossein-nasr", "reason", "Thinker page: Seyyed Hossein Nasr", "Seyyed Hossein Nasr: Sacred Knowledge, Universal Wisdom, and the Crisis of Modern Civilization. A summary, a poster, and two essays on sacred knowledge, perennial philosophy, Sufism, science and nature, and his Sufi commentary on the Tao Te Ching."),
+]
+# Essays that belong to a thinker page (listed under it in the menu; pager goes back to the thinker page).
+ARTICLES = [
+ ("nasr-essay", "reason", "Essay: Sacred Knowledge and Modern Civilization", "Seyyed Hossein Nasr: Sacred Knowledge, Traditional Wisdom, and the Crisis of Modern Civilization. Perennial philosophy, Knowledge and the Sacred, the three Muslim sages, Mulla Sadra, Sufism, science and nature, sacred art, AI, and a critical evaluation.", "seyyed-hossein-nasr"),
+ ("nasr-tao-te-ching", "reason", "Essay: Nasr, Lao Tzu, and the Tao Te Ching", "Nasr, Lao Tzu, and the Tao Te Ching: A Sufi Commentary on the Tao Te Ching: The Way and Its Virtue (2025). The Tao as ultimate reality, wu wei and surrender, unity and multiplicity.", "seyyed-hossein-nasr"),
 ]
 OTHER = [("index","Home"),("thinkers","Thinker index"),("knowledge-graph","Knowledge graph"),("readings","Suggested readings")]
 ICONS = {
@@ -93,6 +99,28 @@ THINKERS = {
   ("Rumi", "iqbal-rumi"),
   ("Pierre Teilhard de Chardin", "iqbal-teilhard"),
  ],
+ "seyyed-hossein-nasr": [
+  ("Seyyed Hossein Nasr", "nasr-bio"),
+  ("Guénon, Schuon, Coomaraswamy", "s-perennial"),
+  ("Ibn Sina, Suhrawardi, Ibn ʿArabi", "s-perennial"),
+  ("Lao Tzu and Toshihiko Izutsu", "s-tao"),
+ ],
+ "nasr-essay": [
+  ("Seyyed Hossein Nasr", "ne-early-life"),
+  ("Guénon, Schuon, Coomaraswamy, Burckhardt", "ne-influences"),
+  ("Ibn Sina", "ne-ibn-sina"),
+  ("Suhrawardi", "ne-suhrawardi"),
+  ("Ibn ʿArabi", "ne-ibn-arabi"),
+  ("Mulla Sadra", "ne-mulla-sadra"),
+  ("Rumi, Vivekananda, Gurdjieff, Ouspensky, Jung, Pirsig, James", "ne-thinkers"),
+ ],
+ "nasr-tao-te-ching": [
+  ("Seyyed Hossein Nasr", "nt-book"),
+  ("Toshihiko Izutsu", "nt-book"),
+  ("Mohammad H. Faghfoory", "nt-book"),
+  ("Lao Tzu", "nt-ultimate"),
+  ("Ibn ʿArabi", "nt-ultimate"),
+ ],
  "mind-matter-life": [
   ("Richard Maurice Bucke", "bucke"),
   ("Merlin Donald", "bucke-donald"),
@@ -118,6 +146,10 @@ def nav(current):
     for slug, key, title, _ in PROFILES:
         cur = " aria-current=page" if current==slug else ""
         items.append(f'<a class="e-{key}" href="{slug}.html"{cur}>{icon(key)}{title}</a>')
+        for aslug, akey, atitle, _, parent in ARTICLES:
+            if parent == slug:
+                cur = " aria-current=page" if current==aslug else ""
+                items.append(f'<a class="e-{akey} sub" href="{aslug}.html"{cur}>{atitle}</a>')
     items.append("<hr>")
     items.append(f'<a href="index.html#by-question">Enter by a question</a>')
     items.append(f'<a href="thinkers.html"{" aria-current=page" if current=="thinkers" else ""}>Thinker index</a>')
@@ -127,14 +159,15 @@ def nav(current):
 
 
 def inject_sticky_toc(body):
-    m = re.search(r'<div class="toc">.*?<ol>(.*?)</ol>', body, re.S)
+    m = re.search(r'<div class="toc">(?:<p>(.*?)</p>)?.*?<ol>(.*?)</ol>', body, re.S)
     if not m:
         raise SystemExit("toc ol missing")
-    ol = m.group(1).strip()
+    label = m.group(1) or "In this essay"
+    ol = m.group(2).strip()
     nav = (
         '<nav class="essay-nav" aria-label="Essay sections">'
         '<div class="essay-nav-inner"><details>'
-        '<summary>In this essay</summary>'
+        f'<summary>{label}</summary>'
         f'<ol>{ol}</ol>'
         '</details></div></nav>\n'
     )
@@ -149,7 +182,7 @@ def inject_cast(body, slug):
     items = "".join(f'<li><a href="#{a}">{name}</a></li>' for name, a in people)
     panel = (
         '<aside class="cast" aria-labelledby="cast-h">'
-        '<p class="tag" id="cast-h">Thinkers in this essay</p>'
+        f'<p class="tag" id="cast-h">Thinkers {"on this page" if "<p>On this page</p>" in body else "in this essay"}</p>'
         f'<ul>{items}</ul></aside>\n'
     )
     m = re.search(r'<div class="toc">.*?</div>', body, re.S)
@@ -158,7 +191,7 @@ def inject_cast(body, slug):
     return body[: m.end()] + "\n" + panel + body[m.end() :]
 
 def wrap_essay_band(body, key):
-    m = re.search(r'(<p class="kicker">.*?</p>\s*<h1>.*?</h1>\s*<p class="question">.*?</p>)', body, re.S)
+    m = re.search(r'(<p class="kicker">.*?</p>\s*<h1>.*?</h1>(?:\s*<p class="question">.*?</p>)?)', body, re.S)
     if not m:
         raise SystemExit(f"essay band wrap failed for {key}")
     wrapped = f'<header class="essay-band">{icon(key, "watermark")}<div class="essay-head">{m.group(1)}</div></header>'
@@ -184,6 +217,14 @@ def page(slug, title, desc, body, bodyclass=""):
     if slug in profiles:
         pager = ('<nav class="pager" aria-label="Essay navigation">'
                  '<a href="thinkers.html">← Thinker index</a><a href="readings.html">Suggested readings →</a></nav>')
+    articles = [a[0] for a in ARTICLES]
+    if slug in articles:
+        a = ARTICLES[articles.index(slug)]
+        sib = [x for x in ARTICLES if x[4] == a[4] and x[0] != slug]
+        ptitle = next(p[2] for p in PROFILES if p[0] == a[4]).split(": ", 1)[-1]
+        nxt = f'<a href="{sib[0][0]}.html">{sib[0][2].split(": ", 1)[-1]} →</a>' if sib else '<a href="thinkers.html">Thinker index →</a>'
+        pager = f'<nav class="pager" aria-label="Essay navigation"><a href="{a[4]}.html">← {ptitle}</a>{nxt}</nav>'
+        profiles = profiles + articles
     cls = f' class="{bodyclass}"' if bodyclass else ""
     listen_btns = (
         '<div class="bar-actions">'
@@ -233,7 +274,7 @@ def page(slug, title, desc, body, bodyclass=""):
 '''
 
 def strip_ids(html):
-    html = re.sub(r'<h2[^>]*>Suggested readings</h2>', '', html)
+    html = re.sub(r'<h2[^>]*>(?:Suggested readings|References and readings)</h2>', '', html)
     return re.sub(r'\sid="[^"]*"', '', html)
 
 def main():
@@ -247,19 +288,22 @@ def main():
         m = re.search(r'<!--READINGS-->(.*?)<!--/READINGS-->', body, re.S)
         if m:
             readings_parts.append(f'<h2 id="r-{slug}"><a href="{slug}.html">{title}</a></h2>\n' + strip_ids(m.group(1)))
-    for slug, key, title, desc in PROFILES:
+    for slug, key, title, desc in PROFILES + [a[:4] for a in ARTICLES]:
         body = (ROOT/"src"/f"{slug}.html").read_text()
         body = wrap_essay_band(body, key)
         body = inject_sticky_toc(body)
         body = inject_cast(body, slug)
         (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body, f"essay e-{key} profile"))
+        m = re.search(r'<!--READINGS-->(.*?)<!--/READINGS-->', body, re.S)
+        if m:
+            readings_parts.append(f'<h2 id="r-{slug}"><a href="{slug}.html">{title}</a></h2>\n' + strip_ids(m.group(1)))
     for slug, title in OTHER:
         if slug == "readings":
             intro = (ROOT/"src"/"readings.html").read_text()
             body = intro + "\n".join(readings_parts)
         elif slug == "knowledge-graph":
             body = (ROOT/"src"/"knowledge-graph.html").read_text()
-            data = (ROOT/"src"/"knowledge-graph-data.json").read_text(encoding="utf-8").replace("</", "<\\/")
+            data = (ROOT/"data"/"graph.json").read_text(encoding="utf-8").replace("</", "<\\/")
             body = body.replace("<!--GRAPH-JSON-->", f'<script type="application/json" id="graph-data">{data}</script>')
             body = body.replace("<!--GRAPH-INDEX-->", (ROOT/"src"/"knowledge-graph-index.html").read_text(encoding="utf-8"))
         else:

@@ -89,3 +89,12 @@ dl.thinkers dt{font-weight:600;margin-top:.45em;page-break-after:avoid}
 dl.thinkers dt.letter{font-size:13pt !important;margin-top:1em}
 dl.thinkers dd{margin:0 0 0 1.2em;text-align:left}
 p.pdf-link,.pager,.to-top,.essay-nav,aside.cast,svg.watermark,svg.hero-bg{display:none}
+
+/* Nasr thinker page: small portrait beside the "At a glance" list, prominent links to the two essays */
+figure.portrait{float:right;width:28%;margin:0 0 .4em 1em}
+figure.portrait img{width:100%;height:auto}
+figure.portrait figcaption{font-size:7.5pt;color:#555}
+aside.read-next{border:1.5pt solid #7a3b12;border-radius:6pt;padding:.5em .8em;margin:1em 0;break-inside:avoid}
+aside.read-next ul{list-style:none;padding:0}
+aside.read-next a.t{font-weight:600;display:block}
+aside.read-next li span{display:block}

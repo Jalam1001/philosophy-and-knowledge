@@ -8,7 +8,7 @@
   <div class="kg-controls" role="group" aria-label="Graph controls">
     <div class="kg-search">
       <label for="kg-q">Search the graph</label>
-      <input type="search" id="kg-q" placeholder="Pirsig, khudi, map and territory…" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <input type="search" id="kg-q" placeholder="Pirsig, khudi, Nasr, sacred knowledge…" autocomplete="off" autocapitalize="off" spellcheck="false">
       <ul id="kg-results" class="kg-results" aria-label="Search results" hidden></ul>
     </div>
     <div class="kg-filters" role="group" aria-label="Show or hide kinds of node" id="kg-filters"></div>
@@ -34,8 +34,8 @@
 <aside class="note no-listen" id="graph-key">
 <p class="tag">Reading the map</p>
 <p><strong>Shapes.</strong> Rounded squares are essays (coloured as on the home page); diamonds are questions; circles are thinkers, schools, and figures from the Thinker index; hexagons are concepts; triangles are works that have their own entry in the index.</p>
-<p><strong>Lines.</strong> A thin grey line means a thinker appears in an essay, a concept is treated in it, or a question opens into it. A heavier line joins two thinkers who are compared in one of the "New comparison" boxes. A dashed line joins two concepts the essays relate, or two essays that link to each other.</p>
-<p><strong>Where it comes from.</strong> The connections are read from the book itself by <code>tools/build_graph.py</code>: the Thinker index, the "New comparison" boxes, the links between essays, and the home page. The concepts are listed by hand in <code>tools/graph_concepts.json</code>, and each one is checked against the passage it points to. A line shows that the book connects two things, not that they agree.</p>
+<p><strong>Lines.</strong> A thin grey line means a thinker appears in an essay, a concept is treated in it, or a question opens into it. A heavier line joins two thinkers who are compared in one of the "New comparison" boxes or in the essays. The heaviest line marks a documented influence, such as René Guénon on Nasr; a comparison is never shown as an influence. A dashed line joins two concepts the essays relate, or two essays that link to each other; a dotted line joins two ideas the book distinguishes, such as sacred and rational knowledge. Every connection carries a reason, shown in the details panel, and works both ways: select either end to see it.</p>
+<p><strong>Where it comes from.</strong> The connections are read from the book itself by <code>tools/build_graph.py</code>: the Thinker index, the "New comparison" boxes, the links between essays, and the home page. The concepts, the works, and the typed connections (wrote, influenced, distinguished from, and so on) are listed by hand in <code>data/graph_curated.json</code>, and each one is checked against the passage it points to. The finished graph is <a href="data/graph.json">data/graph.json</a>. A line shows that the book connects two things, not that they agree.</p>
 <p><a href="img/knowledge-graph.svg">The whole graph as one picture (SVG)</a> · <a href="img/knowledge-graph.png">PNG</a></p>
 </aside>
 
