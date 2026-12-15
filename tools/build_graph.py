@@ -182,6 +182,9 @@ for c in CONC["concepts"]:
     if c.get("hub"): extra["hub"] = 1
     if c.get("caution"): extra["cau"] = c["caution"]
     if c.get("ext"): extra["ext"] = c["ext"]
+    if c.get("noext"):
+        if c.get("ext"): problems.append(f"concept {c['id']}: noext together with ext")
+        extra["nox"] = c["noext"]
     for _, url in c.get("ext", []):
         if not url.startswith(COMPANION):
             problems.append(f"concept {c['id']}: external link {url} is not in the companion book")
@@ -628,6 +631,8 @@ def render_index():
             if n.get("ext"):
                 li.append(' <span class="gi-rel"><em>In the companion book, The Energy of Life:</em> ' + "; ".join(
                     f'<a class="ext" href="{html.escape(u)}">{html.escape(t)}</a>' for t, u in n["ext"]) + ".</span>")
+            if n.get("nox"):
+                li.append(' <span class="gi-rel"><em>In the companion book, The Energy of Life:</em> ' + html.escape(n["nox"]) + "</span>")
             groups = collections.OrderedDict()
             for other, e, side in sorted(neighbours(n["id"]), key=lambda x: (x[1]["k"], nodes[x[0]]["l"].lower())):
                 k = e["k"]

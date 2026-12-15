@@ -285,6 +285,11 @@
     po.appendChild(link(n.t === "essay" ? "Read this page →" : "Read in the book →", n.h, "kg-open"));
     var fbtn2 = h("button", { type: "button", "class": "kg-focus", "aria-pressed": focusOn ? "true" : "false" }, focusOn ? "Show the whole map" : "Focus on this neighbourhood", po);
     fbtn2.addEventListener("click", function () { setFocus(!focusOn); });
+    if (n.nox) {
+      var nx = h("div", { "class": "kg-read kg-ext kg-noext" }, null, panel);
+      h("p", { "class": "kg-read-h" }, "In the companion book, The Energy of Life", nx);
+      h("p", { "class": "kg-ext-note" }, n.nox, nx);
+    }
     if (n.ext && n.ext.length) {
       var ex = h("div", { "class": "kg-read kg-ext" }, null, panel);
       h("p", { "class": "kg-read-h" }, "In the companion book, The Energy of Life", ex);

@@ -1785,7 +1785,8 @@
      "suhrawardi.html#s-energy",
      "photosynthesis"
     ]
-   ]
+   ],
+   "noext": "The Energy of Life has no section on this topic."
   },
   {
    "id": "mitochondria",
@@ -2004,6 +2005,25 @@
      "https://jalam1001.github.io/the-energy-of-life/chapters/02-mitochondria-biochemistry-to-quantum-physics.html#section-2-5"
     ]
    ]
+  },
+  {
+   "id": "consciousness",
+   "label": "Consciousness",
+   "term": "consciousness",
+   "anchor": "suhrawardi-essay.html#sx-unifying",
+   "people": [],
+   "text": "Awareness and understanding. In the Suhrawardi article, illumination is a philosophical expression of awareness, and self-awareness is the basic case of knowledge by presence. The link with light is symbolic, not a scientific mechanism.",
+   "also": [
+    [
+     "suhrawardi-essay.html#sx-presence",
+     "consciousness"
+    ],
+    [
+     "suhrawardi.html#s-knowledge",
+     "consciousness"
+    ]
+   ],
+   "noext": "The Energy of Life has no section on this topic."
   }
  ],
  "relations": [
@@ -3471,6 +3491,30 @@
    "why": "Perennial philosophy holds that a universal metaphysical truth lies beneath the differences among religions.",
    "ref": "nasr-essay.html#ne-perennial",
    "l": "is the core of"
+  },
+  {
+   "s": "c:light",
+   "t": "c:consciousness",
+   "k": "crossdisc",
+   "why": "Philosophical symbolism of awareness, not a mechanism: in the article's words, \"In consciousness, illumination remains a powerful philosophical expression of the emergence of awareness and understanding.\"",
+   "ref": "suhrawardi-essay.html#sx-unifying",
+   "l": "philosophical symbolism of awareness"
+  },
+  {
+   "s": "c:consciousness",
+   "t": "c:two-senses-consciousness",
+   "k": "relates",
+   "why": "Consciousness in general is the subject of Essay 2's test case, which separates a clinician's testable sense from a philosopher's sense of what it is like.",
+   "ref": "knowledge-language-reality.html#consciousness-test",
+   "l": "is examined in"
+  },
+  {
+   "s": "c:consciousness",
+   "t": "c:knowledge-by-presence",
+   "k": "relates",
+   "why": "Self-awareness is the article's fundamental example: for Suhrawardi, consciousness does not need to represent itself to be aware of itself.",
+   "ref": "suhrawardi-essay.html#sx-presence",
+   "l": "is the basic case of"
   }
  ]
 }

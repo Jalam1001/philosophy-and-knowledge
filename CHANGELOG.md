@@ -2,6 +2,14 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.4.1 (December 14, 2026)
+
+- **Photosynthesis and consciousness as separate graph nodes.** Photosynthesis keeps its own node (a scientific mechanism, as before). Consciousness, which until now appeared only as another name for "Two senses of ‘consciousness’", is now its own concept node, anchored in section 18 of the Suhrawardi article and also indexed in section 6 and in the summary's "Knowledge and consciousness".
+- Consciousness is joined to Light by a cross-disciplinary connection labelled "philosophical symbolism of awareness", not a mechanism. It is also related to "Two senses of ‘consciousness’" and to knowledge by presence. Both nodes are treated in the Suhrawardi thinker page and the complete article, as before.
+- Neither node links to the companion book. Their details panel and text-index entry now say: "The Energy of Life has no section on this topic." New optional field `noext` in `data/graph_curated.json`.
+- Nothing else changed: the manuscripts, the "likeness" wording and the poster are as in v0.4.
+- Graph size: 264 nodes and 920 connections (was 263 and 915). The PDF has 198 pages (was 196): the contents now runs onto a fourth page, and the Suhrawardi article takes one page more.
+
 ## v0.4 (December 14, 2026)
 
 **Suhrawardi**
