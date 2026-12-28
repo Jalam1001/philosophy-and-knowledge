@@ -44,9 +44,9 @@ A node can be opened directly with `knowledge-graph.html#n=<node id>`, for examp
 
 First edition, December 2026.
 
-## Tao Te Ching chapter (unreleased, experimental branch only)
+## Tao Te Ching chapter (v0.5, December 28, 2026)
 
-`tao-te-ching.html` is an editorial addition on the `experimental` branch, awaiting approval. Sources and licences:
+`tao-te-ching.html` is an editorial addition, published in v0.5. Sources and licences:
 
 - **Chinese text**: the received text as printed with Wang Bi's commentary, Chinese Wikisource, [道德經 (王弼本)](https://zh.wikisource.org/wiki/道德經_(王弼本)), revision 14096719. Public domain (ancient text). Wang Bi's commentary is omitted; traditional characters and the edition's punctuation are kept.
 - **English translation**: James Legge, *The Tâo Teh King, or the Tao and its Characteristics*, Sacred Books of the East vol. 39 (Oxford, 1891), [Project Gutenberg #216](https://www.gutenberg.org/ebooks/216), checked against [English Wikisource](https://en.wikisource.org/wiki/Tâo_Teh_King). Public domain. Legge's paragraph numbers are omitted; his verse line breaks are kept.

@@ -2,9 +2,7 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
-## Unreleased — experimental branch only (December 28, 2026)
-
-Not merged to main, not tagged, not released. Awaiting Javed Alam's approval.
+## v0.5 (December 28, 2026)
 
 - **New chapter: The Tao Te Ching** (`tao-te-ching.html`), an editorial addition (no manuscript was supplied). It is linked from the home page, the Contents menu and the Thinker index (under Laozi and under the Tao Te Ching).
   - Introduction: the legend of Laozi and the gatekeeper, scholarly views of authorship and dating, the Mawangdui (1973) and Guodian (1993) manuscripts, the two-part structure and the book's influence, sourced mainly to the Stanford Encyclopedia of Philosophy entry "Laozi".
