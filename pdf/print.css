@@ -137,3 +137,21 @@ p.ink-credit{text-align:right;font-size:7.5pt;color:#5a5854}
 .ink-end{text-align:center;margin:1.4em 0 .8em}
 .ink-end .ink-divider-art{max-width:90mm;margin:0 auto .4em}
 .ink-end .seal{width:10mm;height:10mm}
+
+/* Chinese classics map: static figure */
+.cc-stage{break-inside:avoid;margin:.4em 0}
+.cc-svg{display:block;width:118mm;height:auto;margin:0 auto}
+.cc-svg .cc-e{stroke:#a89d8a;stroke-width:1.1px}
+.cc-svg .cc-e-compared{stroke-dasharray:3 3}
+.cc-svg .cc-person circle{fill:#b0651a}
+.cc-svg .cc-concept polygon{fill:#3f6f62}
+.cc-svg .cc-work path,.cc-svg .cc-external path{fill:#6b6760}
+.cc-svg .cc-external path{stroke:#7a3b12;stroke-width:1.6px;stroke-dasharray:4 3}
+.cc-svg .cc-n>*:not(.cc-lab){stroke:#fff8ee;stroke-width:1.2px}
+.cc-svg .cc-lab{font-family:"Inter",sans-serif;font-size:11px;fill:#222}
+.cc-svg .cc-zone{font-family:"Inter",sans-serif;font-size:10px;fill:#5a5854}
+.cc-svg .cc-lab[lang],.cc-svg text{font-family:"Inter","PK CJK",sans-serif}
+.cc-card,.cc-card-empty,noscript{display:none}
+.cc-legend{list-style:none;padding:0;font-size:9pt}
+.cc-item{border-top:.5pt solid #d8cfbf;margin-top:.5em}
+.cc-item h4{margin:.2em 0}

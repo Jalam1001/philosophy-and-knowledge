@@ -2,6 +2,22 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## Unreleased (experimental branch): The Art of War and the Chinese classics map
+
+Not merged, tagged or released. Built on the `experimental` branch for review.
+
+- **New chapter: The Art of War** (`art-of-war.html`), an editorial addition in the format of the Tao Te Ching chapter. It treats Sunzi's classic of strategy as a philosophical classic.
+  - Introduction: the traditional attribution to Sun Wu, doubts about the date and the Warring States dating, the Yinqueshan bamboo slips of 1972, the thirteen chapters and the commentaries, and the book's influence. Historical claims are sourced to Ulrich Theobald, "Sunzi bingfa", ChinaKnowledge.de (2019).
+  - Seven ideas, each citing chapter numbers: the five factors and the general's character (ch. 1), deception (ch. 1), winning without fighting (ch. 3), knowing the enemy and knowing yourself (ch. 3), shi or strategic configuration (ch. 5), emptiness and fullness (ch. 6), and water having no constant form (ch. 6).
+  - Four labelled comparison boxes with the Tao Te Ching: water, yielding, wu wei and winning without fighting (marked as a new comparison), and emptiness. They are comparisons, not claims of influence.
+  - The whole book: all 13 chapters, each with its own anchor (`#ch-1` to `#ch-13`). The Chinese is the received text from Chinese Wikisource, 孫子兵法 (revision 12193261). The English is Lionel Giles's 1910 translation from Project Gutenberg #132, without his commentary notes. Both are public domain.
+  - Original ink-wash SVG artwork: a hero landscape with a mountain pass and a banner beside 孫子兵法, a red 兵 seal, and small vignettes (a seated figure, a mountain pass, a drawn bow, terrain, flowing water), plus brushstroke dividers.
+- **New map: Chinese classics** (`chinese-classics.html`), a node map rather than a sequence. 22 nodes: the four parts (the Tao Te Ching, Nasr's Sufi commentary, The Art of War, and the I Ching, marked as an external app linking to Javed Alam's separate app), nine authors and interpreters (Laozi, Sunzi, Nasr, Izutsu, King Wen, the Duke of Zhou, Wang Bi, Legge, Giles), and nine linking ideas (Dao, de, wu wei, water, yielding, emptiness, shi, change, yin–yang). 32 connections, each with a short reason and a source. Tapping a node opens a card with links. A plain list gives the same content without scripts. The page includes a short sourced note on the I Ching's philosophy (the Ten Wings, change, correlative thinking; SEP, Tze-Ki Hon). Plain JavaScript and SVG, no libraries.
+  - Linked from the home page, the Contents menu, the Tao Te Ching chapter, the Art of War chapter, the essay on Nasr's commentary, the Thinker index, and a "Chinese classics" note on the knowledge graph page.
+- **Knowledge graph**: 282 nodes and 1,019 connections (was 272 and 971). New: the Art of War and Chinese classics map pages, work nodes for The Art of War, Sunzi and Lionel Giles (Thinker index entries), and the concepts de, yielding, shi, change (易) and yin–yang. The existing I Ching work node is reused and marked as an external app. Existing nodes for wu wei, water and softness, emptiness and the Tao are reused.
+- **Readings**: the Art of War chapter and the Chinese classics map added.
+- **PDF**: 299 pages (was 245). The map appears as a static SVG figure followed by the text list. The CJK font subset is extended for the new characters.
+
 ## v0.5 (December 28, 2026)
 
 - **New chapter: The Tao Te Ching** (`tao-te-ching.html`), an editorial addition (no manuscript was supplied). It is linked from the home page, the Contents menu and the Thinker index (under Laozi and under the Tao Te Ching).

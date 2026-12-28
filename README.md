@@ -54,3 +54,13 @@ First edition, December 2026.
 - **History**: ["Laozi", Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/) (revised 2025).
 - **Chinese font**: Noto Serif CJK TC, subset to the characters used (`fonts/noto-serif-tc-subset.woff2`, `pdf/fonts/NotoSerifTC-subset.otf`). SIL Open Font License 1.1; licence text beside each file.
 - **Artwork**: the ink-wash landscape, red seal, vignettes and brushstroke dividers are original SVG drawings made for this edition. No third-party images or calligraphy are used. The painting of Laozi on an ox by Zhang Lu (Ming dynasty) is public domain, from Wikimedia Commons.
+
+## The Art of War and the Chinese classics map (unreleased, experimental branch)
+
+`art-of-war.html` and `chinese-classics.html` are editorial additions, on the `experimental` branch only until approved. Sources and licences:
+
+- **Chinese text of The Art of War**: the received text, Chinese Wikisource, [孫子兵法](https://zh.wikisource.org/wiki/孫子兵法), revision 12193261. Public domain (ancient text). The appended dialogue is omitted.
+- **English translation**: Lionel Giles, *Sun Tzŭ on the Art of War* (1910), [Project Gutenberg #132](https://www.gutenberg.org/ebooks/132), checked against [English Wikisource](https://en.wikisource.org/wiki/The_Art_of_War_(Giles)). Public domain. Giles's commentary notes are omitted; his section numbers are kept.
+- **History of The Art of War**: Ulrich Theobald, "Sunzi bingfa 孫子兵法", ChinaKnowledge.de (2019).
+- **I Ching note**: Tze-Ki Hon, "Chinese Philosophy of Change (Yijing)", Stanford Encyclopedia of Philosophy (revised 2023), and essay 2's section on the I Ching.
+- **Artwork**: original SVG drawings made for this edition.

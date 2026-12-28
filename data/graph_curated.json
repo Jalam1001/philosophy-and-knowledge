@@ -62,7 +62,8 @@
    "i-ching",
    "tao-te-ching",
    "vijnana-bhairava-tantra",
-   "zen-and-the-brain"
+   "zen-and-the-brain",
+   "art-of-war"
   ],
   "term": [
    "dhawq",
@@ -2147,6 +2148,96 @@
     "知止",
     "contentment"
    ]
+  },
+  {
+   "id": "de",
+   "label": "De (virtue)",
+   "anchor": "tao-te-ching.html#ch-38",
+   "term": "Dejing",
+   "people": [
+    "laozi"
+   ],
+   "text": "Virtue, or potency. Chapters 38–81 of the Tao Te Ching are the Dejing, the Classic of Virtue.",
+   "aliases": [
+    "De",
+    "virtue",
+    "德",
+    "Te"
+   ]
+  },
+  {
+   "id": "yielding",
+   "label": "Yielding",
+   "anchor": "art-of-war.html#cmp-deception-yielding",
+   "term": "yielding",
+   "people": [
+    "laozi",
+    "sunzi"
+   ],
+   "text": "Giving way. The Tao Te Ching prizes the soft that overcomes the hard; The Art of War advises evading a stronger enemy. A comparison, not a claim of influence.",
+   "aliases": [
+    "yielding",
+    "the soft overcoming the hard"
+   ]
+  },
+  {
+   "id": "shi",
+   "label": "Shi (strategic configuration)",
+   "anchor": "art-of-war.html#shi",
+   "term": "shi",
+   "people": [
+    "sunzi"
+   ],
+   "text": "The advantage stored in a position or arrangement, the theme of The Art of War, chapter 5, which Giles translates \"Energy\".",
+   "aliases": [
+    "shi",
+    "勢",
+    "strategic advantage",
+    "Energy"
+   ]
+  },
+  {
+   "id": "change-yi",
+   "label": "Change (易)",
+   "anchor": "chinese-classics.html#i-ching-note",
+   "term": "Change",
+   "text": "Yi, change: the name of the I Ching, whose hexagrams picture constant transformation.",
+   "aliases": [
+    "change",
+    "易",
+    "Book of Changes"
+   ],
+   "also": [
+    [
+     "knowledge-language-reality.html#i-ching-layers",
+     "Ten Wings"
+    ]
+   ],
+   "people": []
+  },
+  {
+   "id": "yin-yang",
+   "label": "Yin and yang",
+   "anchor": "chinese-classics.html#i-ching-note",
+   "term": "yin",
+   "text": "The broken (yin) and solid (yang) lines of the I Ching; also named in the Tao Te Ching, chapter 42, and in The Art of War, chapter 1.",
+   "aliases": [
+    "yin–yang",
+    "yin-yang",
+    "陰陽",
+    "yang"
+   ],
+   "also": [
+    [
+     "tao-te-ching.html#ch-42",
+     "陰"
+    ],
+    [
+     "art-of-war.html#ch-1",
+     "陰陽"
+    ]
+   ],
+   "people": []
   }
  ],
  "relations": [
@@ -3774,6 +3865,149 @@
    "k": "parallel",
    "why": "Pirsig read the Tao Te Ching with 'Quality' in place of 'Tao'. The monograph treats this as a comparison, not an identity.",
    "ref": "reason-revelation-experience.html#cmp-pirsig-laozi"
+  },
+  {
+   "s": "t:sunzi",
+   "t": "t:art-of-war",
+   "k": "authored",
+   "l": "traditionally ascribed author of",
+   "why": "The Art of War is traditionally ascribed to Sunzi, Master Sun; the attribution has been questioned since the Song period.",
+   "ref": "art-of-war.html#attribution"
+  },
+  {
+   "s": "t:giles--lionel",
+   "t": "t:art-of-war",
+   "k": "translated",
+   "why": "Lionel Giles translated The Art of War into English in 1910.",
+   "ref": "art-of-war.html#src-giles"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "c:shi",
+   "k": "discusses",
+   "why": "Chapter 5, Bing shi, is about strategic configuration.",
+   "ref": "art-of-war.html#shi"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "c:usefulness-of-emptiness",
+   "k": "compared",
+   "l": "compared on emptiness with",
+   "why": "Emptiness in The Art of War, chapter 6, is the weak point; in the Tao Te Ching, chapter 11, it is what makes things useful. A comparison.",
+   "ref": "art-of-war.html#cmp-emptiness-sunzi-laozi"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "c:water-softness",
+   "k": "compared",
+   "l": "compared on water with",
+   "why": "The Art of War, chapter 6, likens the army to water; the Tao Te Ching likens the highest good to water. A comparison.",
+   "ref": "art-of-war.html#cmp-water-sunzi-laozi"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "c:yielding",
+   "k": "discusses",
+   "why": "Chapter 1 advises evading a stronger enemy and pretending weakness.",
+   "ref": "art-of-war.html#cmp-deception-yielding"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:yielding",
+   "k": "discusses",
+   "why": "The Tao Te Ching says the softest thing overcomes the hardest.",
+   "ref": "art-of-war.html#cmp-deception-yielding"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "c:wu-wei",
+   "k": "compared",
+   "l": "compared on wu wei with",
+   "why": "Winning without fighting is set beside wu wei as a new comparison, not a claim of influence.",
+   "ref": "art-of-war.html#cmp-wu-wei-without-fighting"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "c:tao-naming",
+   "k": "discusses",
+   "l": "uses the word dao",
+   "why": "Chapter 1 names dao, the accord of ruler and people, as the first of the five factors.",
+   "ref": "art-of-war.html#five-factors"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "c:yin-yang",
+   "k": "discusses",
+   "why": "Chapter 1 counts yin and yang among the factors of Heaven.",
+   "ref": "art-of-war.html#ch-1"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:de",
+   "k": "discusses",
+   "why": "De, virtue, is the second word of the title; the Dejing begins at chapter 38.",
+   "ref": "tao-te-ching.html#ch-38"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:yin-yang",
+   "k": "discusses",
+   "why": "Chapter 42: the ten thousand things carry yin and embrace yang.",
+   "ref": "tao-te-ching.html#ch-42"
+  },
+  {
+   "s": "t:i-ching",
+   "t": "c:change-yi",
+   "k": "discusses",
+   "l": "is the book of",
+   "why": "Yi means change; the hexagrams picture constant transformation.",
+   "ref": "chinese-classics.html#i-ching-note"
+  },
+  {
+   "s": "t:i-ching",
+   "t": "c:yin-yang",
+   "k": "discusses",
+   "why": "Each hexagram is built of broken (yin) and solid (yang) lines.",
+   "ref": "chinese-classics.html#i-ching-note"
+  },
+  {
+   "s": "t:i-ching",
+   "t": "t:tao-te-ching",
+   "k": "relates",
+   "l": "grouped with",
+   "why": "Both belong to the Chinese classics group on the Chinese classics map.",
+   "ref": "chinese-classics.html#map"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "t:tao-te-ching",
+   "k": "compared",
+   "why": "The Art of War chapter sets passages of the two books side by side on water, yielding, wu wei and emptiness, as comparisons.",
+   "ref": "art-of-war.html#connections"
+  },
+  {
+   "s": "t:art-of-war",
+   "t": "t:i-ching",
+   "k": "relates",
+   "l": "grouped with",
+   "why": "Both belong to the Chinese classics group on the Chinese classics map.",
+   "ref": "chinese-classics.html#map"
+  },
+  {
+   "s": "c:water-softness",
+   "t": "c:yielding",
+   "k": "relates",
+   "why": "Water is the Tao Te Ching's image of the soft and yielding.",
+   "ref": "tao-te-ching.html#water",
+   "l": "related to"
+  },
+  {
+   "s": "c:change-yi",
+   "t": "c:yin-yang",
+   "k": "relates",
+   "why": "Change in the I Ching is shown as the interplay of yin and yang lines.",
+   "ref": "chinese-classics.html#i-ching-note",
+   "l": "related to"
   }
  ]
 }

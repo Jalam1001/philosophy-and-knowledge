@@ -19,6 +19,8 @@ PROFILES = [
  ("suhrawardi", "reason", "Thinker page: Suhrawardi", "Suhrawardi (1154–1191): The Philosophy of Illumination. Light, consciousness, knowledge and the energy of life: the poster, a summary, and the complete article on the Light Verse, the Light of Lights, knowledge by presence, the imaginal world, and light in physics and biology."),
  ("seyyed-hossein-nasr", "reason", "Thinker page: Seyyed Hossein Nasr", "Seyyed Hossein Nasr: Sacred Knowledge, Universal Wisdom, and the Crisis of Modern Civilization. A summary, a poster, and two essays on sacred knowledge, perennial philosophy, Sufism, science and nature, and his Sufi commentary on the Tao Te Ching."),
  ("tao-te-ching", "reason", "Chapter: The Tao Te Ching", "The Tao Te Ching (Daodejing), the Classic of the Way and Virtue, ascribed to Laozi: the legend and the manuscripts, nine main ideas, and all eighty-one chapters in Chinese with James Legge's English translation. An editorial addition."),
+ ("art-of-war", "reason", "Chapter: The Art of War", "The Art of War (Sunzi bingfa), the classic of strategy ascribed to Sunzi, read as philosophy: its author and the Yinqueshan slips, seven main ideas, comparisons with the Tao Te Ching, and all thirteen chapters in Chinese with Lionel Giles's English translation. An editorial addition."),
+ ("chinese-classics", "reason", "Map: Chinese classics", "A node map of the Chinese classics group: the Tao Te Ching, Nasr's Sufi commentary on it, The Art of War and the I Ching, with their authors and interpreters and the ideas that link them. An editorial addition."),
 ]
 # Essays that belong to a thinker page (listed under it in the menu; pager goes back to the thinker page).
 ARTICLES = [
@@ -145,6 +147,21 @@ THINKERS = {
   ("Alfred Korzybski", "cmp-korzybski-laozi"),
   ("Ludwig Wittgenstein", "cmp-wittgenstein-laozi"),
   ("Robert M. Pirsig", "connections"),
+ ],
+ "chinese-classics": [
+  ("Laozi", "cc-list-laozi"),
+  ("Sunzi", "cc-list-sunzi"),
+  ("Seyyed Hossein Nasr", "cc-list-nasr"),
+  ("Toshihiko Izutsu", "cc-list-izutsu"),
+  ("Wang Bi", "cc-list-wangbi"),
+  ("James Legge", "cc-list-legge"),
+  ("Lionel Giles", "cc-list-giles"),
+ ],
+ "art-of-war": [
+  ("Sunzi", "attribution"),
+  ("Cao Cao", "structure"),
+  ("Lionel Giles", "whole-book"),
+  ("Laozi", "connections"),
  ],
  "nasr-tao-te-ching": [
   ("Seyyed Hossein Nasr", "nt-book"),

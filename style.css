@@ -560,3 +560,35 @@ section.idea::after,.ink-vig + h3{clear:none}
   body.essay main > .ink-vig:not(.essay-band):not(.pager):not(.essay-nav),body.essay main > .ink-vig-wide:not(.essay-band):not(.pager):not(.essay-nav),body.essay main > .ink-divider:not(.essay-band):not(.pager):not(.essay-nav),body.essay main > .ink-end:not(.essay-band):not(.pager):not(.essay-nav){padding-inline:0}
   body.essay main > .ink-vig-wide{margin-right:1.1rem}
 }
+
+/* Chinese classics map */
+.cc-stage{border:1px solid var(--rule);border-radius:8px;background:var(--paper);padding:.3rem;margin:.6rem 0}
+.cc-svg{display:block;width:100%;height:auto;max-width:34rem;margin:0 auto}
+.cc-svg .cc-e{stroke:var(--k-edge);stroke-width:1.1px;stroke-opacity:.55}
+.cc-svg .cc-e-compared{stroke-dasharray:3 3}
+.cc-svg .cc-e.on{stroke:var(--accent);stroke-width:2.2px;stroke-opacity:1}
+.cc-svg .cc-e.dim{stroke-opacity:.12}
+.cc-svg .cc-n{cursor:pointer;outline:none}
+.cc-svg .cc-n>*:not(.cc-lab){stroke:var(--paper);stroke-width:1.2px}
+.cc-svg .cc-person circle{fill:var(--k-thinker)}
+.cc-svg .cc-concept polygon{fill:var(--k-concept)}
+.cc-svg .cc-work path,.cc-svg .cc-external path{fill:var(--k-work)}
+.cc-svg .cc-external path{stroke:var(--accent);stroke-width:1.6px;stroke-dasharray:4 3}
+.cc-svg .cc-n.sel>*:not(.cc-lab){stroke:var(--accent);stroke-width:3px}
+.cc-svg .cc-n:focus-visible>*:not(.cc-lab){stroke:var(--accent);stroke-width:3px}
+.cc-svg .cc-n.dim{opacity:.28}
+.cc-svg .cc-lab{font-family:var(--sans);font-size:11px;fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round}
+.cc-svg .cc-zone{font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase;fill:var(--muted)}
+.cc-card{border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:6px;background:var(--box);padding:.6rem .9rem;margin:.6rem 0 1rem}
+.cc-card h3{margin:.1rem 0 .3rem}
+.cc-card p{margin:.3rem 0}
+.cc-kind-label,.cc-conn-h{font-family:var(--sans);font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.cc-jump{font:inherit;background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer}
+.cc-legend{list-style:none;padding:0;margin:.4rem 0;display:flex;flex-wrap:wrap;gap:.2rem 1rem}
+.cc-key{display:inline-block;width:.85rem;height:.85rem;margin-right:.3rem;vertical-align:-.1rem}
+.cc-key-work{background:var(--k-work);border-radius:2px}
+.cc-key-person{background:var(--k-thinker);border-radius:50%}
+.cc-key-concept{background:var(--k-concept);clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%)}
+.cc-item{border-top:1px solid var(--rule);padding-top:.3rem;margin-top:.8rem}
+.cc-item h4{margin:.2rem 0}
+.cc-ext{font-weight:normal;color:var(--muted);font-size:.85em}
