@@ -1,0 +1,15 @@
+{
+  "name": "Philosophy and Knowledge by Javed Alam",
+  "short_name": "Philosophy & Knowledge",
+  "description": "A personal philosophy repository by Javed Alam, with an experimental offline AI prototype that answers from the book's own passages.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f2",
+  "theme_color": "#fff8ee",
+  "lang": "en",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,69 @@
+<p class="kicker">Ask the book · Editorial prototype</p>
+<h1>Ask the book (AI prototype)</h1>
+<p class="question">Ask a question in your own words. The book finds the passages that bear on it, and a small language model running on your own device can write an answer from those passages.</p>
+
+<aside class="note editorial-banner no-listen" id="editorial-banner" aria-label="Editorial prototype">
+<p class="tag">Editorial prototype</p>
+<p>This page is an experimental prototype, not part of the published edition. It tests one idea: retrieval first, then a small language model. Your question is matched against a passage index of the book (<a href="data/rag_chunks.json">data/rag_chunks.json</a>) in your browser, and the best passages are shown with links into the book. Nothing you type is sent to a server. Only if you choose to download a model does your browser fetch it, once, from Hugging Face; after that the model runs locally and can be reused offline. A small model can misread a passage, so the cited passages are always shown for you to check.</p>
+</aside>
+
+<section class="qd-ask chat-ask" aria-labelledby="chat-ask-h">
+<h2 id="chat-ask-h">Your question</h2>
+<form id="chat-form" role="search" action="chat.html" method="get">
+<label for="chat-q">Ask in your own words</label>
+<div class="qd-ask-row">
+<input type="search" id="chat-q" name="ask" placeholder="How does water relate to strategy and wu wei?" autocomplete="off" enterkeyhint="search">
+<button type="submit" class="qd-go">Find passages</button>
+</div>
+</form>
+<p class="small" id="rag-status" role="status">Loading the passage index…</p>
+<div class="chat-samples" role="group" aria-label="Sample questions">
+<p class="chat-samples-label" id="chat-samples-label">Or try one of these:</p>
+<ul aria-labelledby="chat-samples-label">
+<li><button type="button" class="chat-sample" data-q="How does water relate to strategy and wu wei?">How does water relate to strategy and wu wei?</button></li>
+<li><button type="button" class="chat-sample" data-q="What does Pirsig mean by Quality?">What does Pirsig mean by Quality?</button></li>
+<li><button type="button" class="chat-sample" data-q="How does Suhrawardi use light?">How does Suhrawardi use light?</button></li>
+<li><button type="button" class="chat-sample" data-q="What is the I Ching's philosophy of change?">What is the I Ching's philosophy of change?</button></li>
+<li><button type="button" class="chat-sample" data-q="What did Gödel prove about Hilbert's program?">What did Gödel prove about Hilbert's program?</button></li>
+</ul>
+</div>
+</section>
+
+<div id="chat-results" class="chat-results" hidden>
+<section id="chat-answer" class="chat-answer" aria-labelledby="chat-answer-h" hidden>
+<h2 id="chat-answer-h">Answer</h2>
+<p class="small" id="answer-note" role="status"></p>
+<div id="answer-text" class="chat-answer-text" aria-live="polite"></div>
+<button type="button" id="answer-stop" class="chat-secondary" hidden>Stop</button>
+</section>
+
+<section class="chat-passages-wrap" aria-labelledby="chat-passages-h">
+<h2 id="chat-passages-h">Passages from the book</h2>
+<p class="small">The five best-matching passages, found by word matching (BM25) in your browser. Each heading links to that place in the book.</p>
+<div id="chat-passages" aria-live="polite"></div>
+</section>
+</div>
+
+<section class="chat-models" aria-labelledby="chat-models-h">
+<h2 id="chat-models-h">Optional: a small language model on your device</h2>
+<p>Without a model, this page already finds and shows the passages. With a model loaded, it writes a short answer from those passages and cites them by number. The model is downloaded once and kept in your browser; you can then switch between downloaded models, or remove them to free space.</p>
+<p><span class="chat-badge" id="engine-badge">Checking for WebGPU…</span></p>
+<fieldset class="chat-model-fieldset">
+<legend>Choose a model</legend>
+<ul id="model-list" class="chat-models-list"></ul>
+</fieldset>
+<div class="chat-model-actions">
+<button type="button" id="model-load" class="qd-go">Download &amp; load model</button>
+<button type="button" id="model-clear" class="chat-secondary">Clear cached models</button>
+</div>
+<div id="model-progress" class="chat-progress" hidden>
+<label for="model-progress-bar" id="model-progress-text" role="status">Starting…</label>
+<progress id="model-progress-bar" max="100" value="0"></progress>
+</div>
+<p class="small" id="model-state" role="status"></p>
+<p class="small">Sizes are the download of the weights and tokenizer, from the Hugging Face file listing (December 28, 2026): 4-bit (q4) files, except the larger model on WebGPU, which uses its 4-bit q4f16 files. The models are Qwen2.5 0.5B Instruct and Llama 3.2 1B and 3B Instruct, in the ONNX versions published by onnx-community for Transformers.js. The Liquid AI LFM2 models were also tried, but their 4-bit browser files do not start in this version of Transformers.js, so they are not offered here yet. In the planned Android app the same page will use native llama.cpp instead of the browser engine.</p>
+</section>
+
+<p class="see-also">See also: <a href="questions.html">Start with a question</a> · <a href="knowledge-graph.html">the knowledge graph</a> · <a href="chinese-classics.html">the Chinese classics map</a> · <a href="index.html">home</a></p>
+
+<noscript><p class="note">This prototype needs JavaScript to search the passages. You can still use <a href="questions.html">Start with a question</a> and the <a href="thinkers.html">thinker index</a>.</p></noscript>

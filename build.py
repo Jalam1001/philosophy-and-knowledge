@@ -284,9 +284,12 @@ def page(slug, title, desc, body, bodyclass=""):
     listen_script = '<script src="listen.js" defer></script>\n'
     chrome = ""
     tail = ""
+    sw_script = SW_REGISTER
     extra_script = '<script src="knowledge-graph.js" defer></script>\n' if slug == "knowledge-graph" else ""
     if slug == "questions":
         extra_script = '<script src="questions.js" defer></script>\n'
+    if slug == "chat":
+        extra_script = '<script src="rag.js" defer></script>\n<script src="chat.js" defer></script>\n'
     if slug in slugs or slug in profiles or slug in ("thinkers", "readings", "knowledge-graph", "questions"):
         chrome += '<a class="to-top" href="#top">Top</a>\n'
     if slug in slugs or slug in profiles:
@@ -306,6 +309,8 @@ def page(slug, title, desc, body, bodyclass=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 </head>
 <body{cls}>
 {chrome}<header class="site"><div class="bar">
@@ -321,9 +326,16 @@ def page(slug, title, desc, body, bodyclass=""):
 <footer class="site"><div>
 <p>{SITE} {BY} · First edition, December 2026 · <a href="https://jalam1001.github.io/bio/">About the author</a> · <a href="philosophy-and-knowledge.pdf">PDF edition</a> · <a href="thinkers.html">Thinker index</a> · <a href="knowledge-graph.html">Knowledge graph</a> · <a href="readings.html">Readings</a> · <a href="#top">Back to top</a></p>
 </div></footer>
-{listen_script}{extra_script}{tail}</body>
+{listen_script}{extra_script}{tail}{sw_script}</body>
 </html>
 '''
+
+# Progressive Web App shell (experimental prototype): registered softly, only on https or localhost,
+# and never allowed to break a page if registration fails (for example on file:// or a preview host).
+SW_REGISTER = ('<script>if("serviceWorker" in navigator&&(location.protocol==="https:"||'
+               'location.hostname==="localhost"||location.hostname==="127.0.0.1")){'
+               'addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}'
+               '</script>\n')
 
 def strip_ids(html):
     html = re.sub(r'<h2[^>]*>(?:Suggested readings|References and readings)</h2>', '', html)
@@ -404,6 +416,11 @@ def main():
              "knowledge-graph":"An interactive knowledge graph of the whole book: essays, questions, thinkers, works, and concepts, joined by the connections the book itself draws."}[slug]
         bclass = {"index":"home","thinkers":"thinkers-page","readings":"readings-page","knowledge-graph":"graph-page","questions":"questions-page"}[slug]
         (ROOT/f"{slug}.html").write_text(page(slug, title, d, body, bclass))
+    # chat.html: the offline AI prototype (web only; not part of the PDF edition)
+    chat_body = (ROOT/"src"/"chat.html").read_text(encoding="utf-8")
+    (ROOT/"chat.html").write_text(page("chat", "Ask the book (AI prototype)",
+        "Experimental prototype: ask a question, see the passages of the book that bear on it, and optionally let a small language model running in your browser write an answer from those passages.",
+        chat_body, "chat-page"))
     p404 = page("404","Page not found","Page not found",'<h1>Page not found</h1><p>That page does not exist. Try the <a href="index.html">home page</a> or the <a href="thinkers.html">thinker index</a>.</p>')
     (ROOT/"404.html").write_text(p404.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<base href="/philosophy-and-knowledge/">'))
     print("built")

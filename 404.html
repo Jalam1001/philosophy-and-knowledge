@@ -12,6 +12,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 </head>
 <body>
 <header class="site"><div class="bar">
@@ -79,5 +81,6 @@
 <p>Philosophy and Knowledge by Javed Alam · First edition, December 2026 · <a href="https://jalam1001.github.io/bio/">About the author</a> · <a href="philosophy-and-knowledge.pdf">PDF edition</a> · <a href="thinkers.html">Thinker index</a> · <a href="knowledge-graph.html">Knowledge graph</a> · <a href="readings.html">Readings</a> · <a href="#top">Back to top</a></p>
 </div></footer>
 <script src="listen.js" defer></script>
+<script>if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1")){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
 </body>
 </html>

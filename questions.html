@@ -11,6 +11,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 </head>
 <body class="questions-page">
 <a class="to-top" href="#top">Top</a>
@@ -92,6 +94,8 @@
 </form>
 <p class="small">The search runs locally in your browser over the site's notes: the knowledge graph (node names, descriptions, aliases and connections) and the headings and opening lines of the book's sections. Nothing you type is sent to a server. It matches words, so it finds passages that use your words or close relatives of them; it does not understand a question the way a person does.</p>
 </section>
+
+<p class="note chat-invite" id="ai-prototype">Want an AI guide to synthesize an answer from these notes? <a href="chat.html">Try the offline AI prototype →</a></p>
 
 <div id="qd-results" class="qd-results" aria-live="polite"></div>
 
@@ -575,5 +579,6 @@
 </div></footer>
 <script src="listen.js" defer></script>
 <script src="questions.js" defer></script>
+<script>if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1")){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
 </body>
 </html>

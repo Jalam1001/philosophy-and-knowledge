@@ -653,3 +653,47 @@ p.questions-link .small{display:block;margin-top:.15rem}
 .qd-qbtn[aria-current="true"]{text-decoration:underline;text-decoration-thickness:2px}
 
 .qd-qbtn:hover, .qd-qbtn:focus{color:var(--accent)}
+
+/* Ask the book: offline AI prototype (chat.html), experimental */
+p.chat-invite{background:var(--box);border-left:4px solid var(--cmpb);padding:.7rem 1rem;border-radius:0 6px 6px 0;margin:1.2rem 0}
+.chat-samples{margin-top:.9rem}
+.chat-samples-label{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .35rem}
+.chat-samples ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.45rem}
+button.chat-sample{font-family:var(--sans);font-size:.92rem;line-height:1.3;text-align:left;color:var(--accent);background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:.45rem .85rem;min-height:44px;cursor:pointer}
+button.chat-sample:hover{background:var(--box)}
+button.chat-sample:focus-visible,.chat-secondary:focus-visible,.chat-model input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chat-results{scroll-margin-top:1rem;margin-top:1.4rem}
+.chat-answer{border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:8px;background:var(--box);padding:.6rem 1rem 1rem;margin:1rem 0 1.4rem}
+.chat-answer h2,.chat-passages-wrap h2{margin-top:.3rem}
+.chat-answer-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.chat-answer-text:empty{display:none}
+a.chat-cite{font-family:var(--sans);font-size:.9em;text-decoration:none;font-weight:600}
+ol.chat-plist{list-style:none;padding:0;margin:.4rem 0}
+ol.chat-plist li{border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:.6rem .9rem .3rem;margin:0 0 .7rem;scroll-margin-top:1rem}
+ol.chat-plist li:target{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.chat-pmeta{font-family:var(--sans);font-size:.95rem;margin:.1rem 0 .35rem}
+.chat-pmeta a{font-weight:600}
+.chat-pnum{font-weight:700;color:var(--accent);margin-right:.2rem}
+.chat-pwhere{display:block;font-size:.8rem;color:var(--muted)}
+.chat-ptext{margin-top:.2rem}
+.chat-models{border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:.4rem 1rem 1rem;margin:2rem 0 1.4rem}
+.chat-badge{display:inline-block;font-family:var(--sans);font-size:.82rem;border:1px solid var(--cmpb);color:var(--ink);background:var(--cmp);border-radius:999px;padding:.15rem .7rem}
+.chat-model-fieldset{border:0;padding:0;margin:.6rem 0}
+.chat-model-fieldset legend{font-family:var(--sans);font-weight:600;font-size:.95rem;padding:0;margin-bottom:.3rem}
+ul.chat-models-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+label.chat-model{display:flex;gap:.7rem;align-items:flex-start;border:1px solid var(--rule);border-radius:8px;padding:.6rem .8rem;cursor:pointer;background:var(--bg)}
+label.chat-model:has(input:checked){border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+label.chat-model input{margin-top:.35rem;width:1.15rem;height:1.15rem;flex:none;accent-color:var(--accent)}
+.chat-model-body{display:block;min-width:0}
+.chat-model-body strong{overflow-wrap:anywhere}
+.chat-tier{font-family:var(--sans);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-right:.3rem}
+.chat-params{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.chat-model-id,.chat-model-note{display:block;font-family:var(--sans);font-size:.84rem;color:var(--text-2);overflow-wrap:anywhere}
+.chat-model-note{color:var(--muted)}
+.chat-model-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0 .4rem}
+button.chat-secondary{font-family:var(--sans);font-weight:600;font-size:.95rem;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:.55rem 1rem;min-height:44px;cursor:pointer}
+button.chat-secondary:hover{background:var(--box)}
+button.qd-go:disabled{opacity:.6;cursor:progress}
+.chat-progress{margin:.6rem 0}
+.chat-progress label{display:block;font-family:var(--sans);font-size:.9rem;margin-bottom:.25rem}
+.chat-progress progress{width:100%;height:14px;accent-color:var(--accent)}
