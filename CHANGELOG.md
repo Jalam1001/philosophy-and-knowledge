@@ -2,9 +2,9 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
-## Unreleased (experimental branch): Start with a question
+## v0.6 (December 28, 2026)
 
-Not merged, tagged or released. Built on the `experimental` branch for review.
+### Start with a question
 
 - **New page: Start with a question** (`questions.html`), an editorial addition and a question-driven front door for readers who follow their own curiosity.
   - 30 curated questions in seven themes (the self and freedom; quality, pattern and wholeness; language, stories and memory; reason, revelation and experience beyond words; mathematics and nature; mind, matter and life; the Chinese classics: the Tao, strategy and change). They include all 19 question nodes already in the knowledge graph (5 guiding questions and 14 entry questions), reused rather than duplicated, plus 11 new editorial questions on the Tao Te Ching, wu wei, water, yielding, emptiness, The Art of War, shi, the I Ching and Nasr's commentary.
@@ -16,9 +16,7 @@ Not merged, tagged or released. Built on the `experimental` branch for review.
 - **PDF**: the Chinese classics map now starts on its own page, with its heading, note and legend beside the figure, so the heading is no longer left above a blank half page. Still 299 pages.
 - **Sources note**: Lionel Giles's death year (1958) in the Art of War sources note was checked against Wikipedia and the Journal of Asian Studies obituary (1875–1958) and is correct; no change.
 
-## Unreleased (experimental branch): The Art of War and the Chinese classics map
-
-Not merged, tagged or released. Built on the `experimental` branch for review.
+### The Art of War and the Chinese classics map
 
 - **New chapter: The Art of War** (`art-of-war.html`), an editorial addition in the format of the Tao Te Ching chapter. It treats Sunzi's classic of strategy as a philosophical classic.
   - Introduction: the traditional attribution to Sun Wu, doubts about the date and the Warring States dating, the Yinqueshan bamboo slips of 1972, the thirteen chapters and the commentaries, and the book's influence. Historical claims are sourced to Ulrich Theobald, "Sunzi bingfa", ChinaKnowledge.de (2019).
