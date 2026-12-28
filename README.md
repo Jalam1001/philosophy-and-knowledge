@@ -64,3 +64,7 @@ First edition, December 2026.
 - **History of The Art of War**: Ulrich Theobald, "Sunzi bingfa 孫子兵法", ChinaKnowledge.de (2019).
 - **I Ching note**: Tze-Ki Hon, "Chinese Philosophy of Change (Yijing)", Stanford Encyclopedia of Philosophy (revised 2023), and essay 2's section on the I Ching.
 - **Artwork**: original SVG drawings made for this edition.
+
+## Start with a question (unreleased, experimental branch)
+
+`questions.html` is an editorial addition on the `experimental` branch only until approved. It offers 30 curated questions grouped by theme, including the 19 question nodes of the knowledge graph, and an "Ask a question" box that runs entirely in the browser over the knowledge graph and a section index of the book (`data/questions_index.json`, built by `tools/build_questions.py`). No server or external service is used. To rebuild: `python3 build.py`, `python3 tools/build_questions.py`, `python3 build.py`.

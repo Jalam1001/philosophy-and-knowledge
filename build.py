@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the static site from src/*.html fragments. Run: python3 build.py"""
-import re, pathlib
+import re, pathlib, json
 ROOT = pathlib.Path(__file__).parent
 SITE = "Philosophy and Knowledge"
 BY = "by Javed Alam"
@@ -28,7 +28,7 @@ ARTICLES = [
  ("nasr-essay", "reason", "Essay: Sacred Knowledge and Modern Civilization", "Seyyed Hossein Nasr: Sacred Knowledge, Traditional Wisdom, and the Crisis of Modern Civilization. Perennial philosophy, Knowledge and the Sacred, the three Muslim sages, Mulla Sadra, Sufism, science and nature, sacred art, AI, and a critical evaluation.", "seyyed-hossein-nasr"),
  ("nasr-tao-te-ching", "reason", "Essay: Nasr, Lao Tzu, and the Tao Te Ching", "Nasr, Lao Tzu, and the Tao Te Ching: A Sufi Commentary on the Tao Te Ching: The Way and Its Virtue (2025). The Tao as ultimate reality, wu wei and surrender, unity and multiplicity.", "seyyed-hossein-nasr"),
 ]
-OTHER = [("index","Home"),("thinkers","Thinker index"),("knowledge-graph","Knowledge graph"),("readings","Suggested readings")]
+OTHER = [("index","Home"),("questions","Start with a question"),("thinkers","Thinker index"),("knowledge-graph","Knowledge graph"),("readings","Suggested readings")]
 ICONS = {
     "selfhood": "<path d=\"M12 3.4c-3.9 0-7 3.1-7 7.5 0 3.5 1.7 6.6 3.7 8.3.9.8 2.3 1.4 3.3 1.4s2.4-.6 3.3-1.4c2-1.7 3.7-4.8 3.7-8.3 0-4.4-3.1-7.5-7-7.5z\"/>\n<ellipse cx=\"9.1\" cy=\"10.6\" rx=\"1.55\" ry=\"1.15\"/>\n<ellipse cx=\"14.9\" cy=\"10.6\" rx=\"1.55\" ry=\"1.15\"/>\n<path d=\"M12 11.1v2.6\"/>\n<path d=\"M10.2 16.15h3.6\"/>",
     "language": "<path d=\"M4 6.4 9.2 4.2l5.6 2.2L20 4.2v13.4l-5.2 2.2-5.6-2.2L4 19.8z\"/>\n<path d=\"M9.2 4.3v13.3M14.8 6.4v13.4\"/>\n<circle cx=\"12\" cy=\"12.2\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>",
@@ -200,6 +200,7 @@ def nav(current):
                 cur = " aria-current=page" if current==aslug else ""
                 items.append(f'<a class="e-{akey} sub" href="{aslug}.html"{cur}>{atitle}</a>')
     items.append("<hr>")
+    items.append(f'<a href="questions.html"{" aria-current=page" if current=="questions" else ""}>Start with a question</a>')
     items.append(f'<a href="index.html#by-question">Enter by a question</a>')
     items.append(f'<a href="thinkers.html"{" aria-current=page" if current=="thinkers" else ""}>Thinker index</a>')
     items.append(f'<a href="knowledge-graph.html"{" aria-current=page" if current=="knowledge-graph" else ""}>Knowledge graph</a>')
@@ -284,7 +285,9 @@ def page(slug, title, desc, body, bodyclass=""):
     chrome = ""
     tail = ""
     extra_script = '<script src="knowledge-graph.js" defer></script>\n' if slug == "knowledge-graph" else ""
-    if slug in slugs or slug in profiles or slug in ("thinkers", "readings", "knowledge-graph"):
+    if slug == "questions":
+        extra_script = '<script src="questions.js" defer></script>\n'
+    if slug in slugs or slug in profiles or slug in ("thinkers", "readings", "knowledge-graph", "questions"):
         chrome += '<a class="to-top" href="#top">Top</a>\n'
     if slug in slugs or slug in profiles:
         chrome = '<div class="progress" aria-hidden="true"></div>\n' + chrome
@@ -326,6 +329,39 @@ def strip_ids(html):
     html = re.sub(r'<h2[^>]*>(?:Suggested readings|References and readings)</h2>', '', html)
     return re.sub(r'\sid="[^"]*"', '', html)
 
+def questions_body():
+    """questions.html: the curated question list (works without JavaScript) and the inlined data."""
+    import html as _h
+    body = (ROOT/"src"/"questions.html").read_text(encoding="utf-8")
+    graph = json.loads((ROOT/"data"/"graph.json").read_text(encoding="utf-8"))
+    nodes = {n["id"]: n for n in graph["nodes"]}
+    cur = json.loads((ROOT/"data"/"questions_curated.json").read_text(encoding="utf-8"))
+    out = []
+    for th in cur["themes"]:
+        out.append(f'<section class="qd-theme" aria-labelledby="theme-{th["id"]}">')
+        out.append(f'<h3 id="theme-{th["id"]}">{_h.escape(th["title"])}</h3>')
+        out.append('<ul class="qd-qlist">')
+        for q in th["questions"]:
+            if "node" in q:
+                n = nodes[q["node"]]
+                label, desc, href = n["l"], n["d"], n["h"]
+                tag = n.get("sub", "Question")
+            else:
+                label, desc, href, tag = q["q"], q["d"], (q["sections"][0][1] if q.get("sections") else "questions.html"), "Editorial question"
+            links = "".join(f' <a href="{_h.escape(s[1])}">{_h.escape(s[0])}</a>;' for s in q.get("sections", [])[:3]).rstrip(";")
+            fallback = f'<noscript><p class="small">Start at <a href="{_h.escape(href)}">{_h.escape(label if "node" in q else q["sections"][0][0])}</a>{("." if not links else "; also:" + links + ".")}</p></noscript>'
+            out.append(f'<li><a class="qd-qbtn" href="#q={_h.escape(q["id"])}" data-q="{_h.escape(q["id"])}">{_h.escape(label)}</a>'
+                       f'<span class="qd-qdesc">{_h.escape(desc)}</span><span class="qd-qtag">{_h.escape(tag)}</span>{fallback}</li>')
+        out.append('</ul>')
+        out.append('</section>')
+    body = body.replace("<!--QUESTIONS-LIST-->", "\n".join(out))
+    def block(id_, path):
+        data = (ROOT/path).read_text(encoding="utf-8").replace("</", "<\\/")
+        return f'<script type="application/json" id="{id_}">{data}</script>'
+    data = "\n".join([block("qd-graph", "data/graph.json"), block("qd-curated", "data/questions_curated.json"), block("qd-sections", "data/questions_index.json")])
+    body = body.replace("<!--QUESTIONS-DATA-->", data)
+    return body
+
 def main():
     readings_parts = []
     for slug, key, title, desc in ESSAYS:
@@ -355,6 +391,8 @@ def main():
             data = (ROOT/"data"/"graph.json").read_text(encoding="utf-8").replace("</", "<\\/")
             body = body.replace("<!--GRAPH-JSON-->", f'<script type="application/json" id="graph-data">{data}</script>')
             body = body.replace("<!--GRAPH-INDEX-->", (ROOT/"src"/"knowledge-graph-index.html").read_text(encoding="utf-8"))
+        elif slug == "questions":
+            body = questions_body()
         else:
             body = (ROOT/"src"/f"{slug}.html").read_text()
         if slug == "index":
@@ -362,8 +400,9 @@ def main():
         d = {"index":"A personal philosophy repository: six connected essays on selfhood, language, revelation, mathematics, pattern, and consciousness, with a thinker index.",
              "thinkers":"Index of thinkers, linked to the passages where each appears.",
              "readings":"Suggested readings for each essay, with the question each helps answer.",
+             "questions":"Start with a question: curated questions grouped by theme, and a browser-only question box that finds the thinkers, works, concepts and passages of the book that bear on a question.",
              "knowledge-graph":"An interactive knowledge graph of the whole book: essays, questions, thinkers, works, and concepts, joined by the connections the book itself draws."}[slug]
-        bclass = {"index":"home","thinkers":"thinkers-page","readings":"readings-page","knowledge-graph":"graph-page"}[slug]
+        bclass = {"index":"home","thinkers":"thinkers-page","readings":"readings-page","knowledge-graph":"graph-page","questions":"questions-page"}[slug]
         (ROOT/f"{slug}.html").write_text(page(slug, title, d, body, bclass))
     p404 = page("404","Page not found","Page not found",'<h1>Page not found</h1><p>That page does not exist. Try the <a href="index.html">home page</a> or the <a href="thinkers.html">thinker index</a>.</p>')
     (ROOT/"404.html").write_text(p404.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<base href="/philosophy-and-knowledge/">'))

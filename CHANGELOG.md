@@ -2,6 +2,20 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## Unreleased (experimental branch): Start with a question
+
+Not merged, tagged or released. Built on the `experimental` branch for review.
+
+- **New page: Start with a question** (`questions.html`), an editorial addition and a question-driven front door for readers who follow their own curiosity.
+  - 30 curated questions in seven themes (the self and freedom; quality, pattern and wholeness; language, stories and memory; reason, revelation and experience beyond words; mathematics and nature; mind, matter and life; the Chinese classics: the Tao, strategy and change). They include all 19 question nodes already in the knowledge graph (5 guiding questions and 14 entry questions), reused rather than duplicated, plus 11 new editorial questions on the Tao Te Ching, wu wei, water, yielding, emptiness, The Art of War, shi, the I Ching and Nasr's commentary.
+  - Tapping a question opens a reading path on the page: a small map of the nodes it leads to and the connections between them, sections to read (with exact anchors), the essays, concepts, thinkers and works grouped by kind, each with a link into the book and to its node in the knowledge graph (`knowledge-graph.html#n=<id>`), and the connections with their one-line reasons and sources. Questions can be linked directly (`questions.html#q=<id>`).
+  - **Ask a question**: a box where a reader types a question in their own words. Plain JavaScript in the browser, with no server, no external service and no running cost. It drops common words, reduces word endings, adds a few related words (for example dao/tao, strategy/war/Sunzi, I Ching/change), and scores every graph node (label, aliases, description, neighbours, and the headings and opening lines of its sections) and every one of the 477 indexed sections of the book. It then shows a "Here's where to start" panel: a mini-map, ranked sections with excerpts, matching nodes with graph links, connections between the results, and nearby curated questions. A note says the search runs locally.
+  - Without JavaScript, each curated question shows its starting link.
+  - Linked from the home page (under the knowledge graph link), the Contents menu of every page, the knowledge graph page and the Chinese classics map.
+  - Built by `build.py` from `data/questions_curated.json`, `data/graph.json` and `data/questions_index.json`; the section index is made by `tools/build_questions.py`, which also checks that every node and link named by a curated question exists.
+- **PDF**: the Chinese classics map now starts on its own page, with its heading, note and legend beside the figure, so the heading is no longer left above a blank half page. Still 299 pages.
+- **Sources note**: Lionel Giles's death year (1958) in the Art of War sources note was checked against Wikipedia and the Journal of Asian Studies obituary (1875–1958) and is correct; no change.
+
 ## Unreleased (experimental branch): The Art of War and the Chinese classics map
 
 Not merged, tagged or released. Built on the `experimental` branch for review.

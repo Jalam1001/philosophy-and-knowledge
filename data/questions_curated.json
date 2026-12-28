@@ -1,0 +1,399 @@
+{
+ "_comment": "Curated questions for questions.html (Start with a question). Questions with a 'node' reuse an existing question node of data/graph.json (its label, description and connections). New questions are editorial additions and list the graph nodes they lead to ('seeds') and the sections to read ('sections'). Themes group questions by curiosity, not by chapter order.",
+ "themes": [
+  {
+   "id": "self",
+   "title": "The self, and freedom",
+   "questions": [
+    {
+     "id": "knowing-self",
+     "node": "q:what-this-is"
+    },
+    {
+     "id": "shadow",
+     "node": "q:entry-1"
+    },
+    {
+     "id": "freedom",
+     "node": "q:entry-3"
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "title": "Quality, pattern, and wholeness",
+   "questions": [
+    {
+     "id": "quality-guide",
+     "node": "q:mechanic"
+    },
+    {
+     "id": "quality-entry",
+     "node": "q:entry-2"
+    },
+    {
+     "id": "pattern",
+     "node": "q:entry-12"
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "title": "Language, stories, and memory",
+   "questions": [
+    {
+     "id": "language-guide",
+     "node": "q:same-word"
+    },
+    {
+     "id": "language-notice",
+     "node": "q:entry-5"
+    },
+    {
+     "id": "story",
+     "node": "q:entry-4"
+    },
+    {
+     "id": "memory-outside",
+     "node": "q:entry-6"
+    },
+    {
+     "id": "translation",
+     "node": "q:entry-7"
+    }
+   ]
+  },
+  {
+   "id": "experience",
+   "title": "Reason, revelation, and experience beyond words",
+   "questions": [
+    {
+     "id": "beyond-words-guide",
+     "node": "q:beyond-words"
+    },
+    {
+     "id": "hinting",
+     "node": "q:entry-9"
+    },
+    {
+     "id": "authority",
+     "node": "q:entry-8"
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "title": "Mathematics and nature",
+   "questions": [
+    {
+     "id": "math-nature",
+     "node": "q:equation"
+    },
+    {
+     "id": "axioms",
+     "node": "q:entry-10"
+    },
+    {
+     "id": "permitted",
+     "node": "q:entry-11"
+    }
+   ]
+  },
+  {
+   "id": "mind",
+   "title": "Mind, matter, and life",
+   "questions": [
+    {
+     "id": "first-person",
+     "node": "q:entry-13"
+    },
+    {
+     "id": "continuum",
+     "node": "q:entry-14"
+    }
+   ]
+  },
+  {
+   "id": "chinese",
+   "title": "The Chinese classics: the Tao, strategy, and change",
+   "questions": [
+    {
+     "id": "tao-unnamed",
+     "q": "What is the Tao, and why does the Tao Te Ching say it cannot be named?",
+     "d": "The opening chapter of the Tao Te Ching, Nasr's reading of the Tao as ultimate reality, and the older discussion of Laozi and naming.",
+     "seeds": [
+      "c:tao-naming",
+      "essay:tao-te-ching",
+      "t:laozi",
+      "essay:nasr-tao-te-ching",
+      "c:taoism"
+     ],
+     "sections": [
+      [
+       "The Dao that cannot be named (Tao Te Ching chapter)",
+       "tao-te-ching.html#unnamed"
+      ],
+      [
+       "Tao Te Ching, chapter 1, in Chinese and English",
+       "tao-te-ching.html#ch-1"
+      ],
+      [
+       "Nasr: the Tao as ultimate reality",
+       "nasr-tao-te-ching.html#nt-ultimate"
+      ],
+      [
+       "Laozi and naming (essay 3)",
+       "reason-revelation-experience.html#laozi-naming"
+      ]
+     ]
+    },
+    {
+     "id": "wu-wei",
+     "q": "What does wu wei mean, and is it the same as doing nothing?",
+     "d": "Wu wei, acting without forcing, in the Tao Te Ching, and Nasr on wu wei and surrender of the ego.",
+     "seeds": [
+      "c:wu-wei",
+      "essay:tao-te-ching",
+      "essay:nasr-tao-te-ching",
+      "w:sufi-commentary-tao"
+     ],
+     "sections": [
+      [
+       "Wu wei: acting without forcing (Tao Te Ching chapter)",
+       "tao-te-ching.html#wu-wei"
+      ],
+      [
+       "Nasr: Wu Wei and surrender of the ego",
+       "nasr-tao-te-ching.html#nt-wu-wei"
+      ]
+     ]
+    },
+    {
+     "id": "water-strategy",
+     "q": "How does water relate to strategy and wu wei?",
+     "d": "Water as a model of goodness in the Tao Te Ching and of adaptation in The Art of War, set beside wu wei and winning without fighting.",
+     "seeds": [
+      "c:water-softness",
+      "c:wu-wei",
+      "c:yielding",
+      "essay:art-of-war",
+      "essay:tao-te-ching",
+      "t:art-of-war",
+      "c:shi"
+     ],
+     "sections": [
+      [
+       "Water and softness (Tao Te Ching chapter)",
+       "tao-te-ching.html#water"
+      ],
+      [
+       "Water has no constant form (Art of War chapter)",
+       "art-of-war.html#water-form"
+      ],
+      [
+       "Comparison: water in The Art of War and the Tao Te Ching",
+       "art-of-war.html#cmp-water-sunzi-laozi"
+      ],
+      [
+       "New comparison: wu wei and winning without fighting",
+       "art-of-war.html#cmp-wu-wei-without-fighting"
+      ]
+     ]
+    },
+    {
+     "id": "yielding",
+     "q": "How can yielding be a strength?",
+     "d": "Softness and yielding in the Tao Te Ching, and the comparison with yielding in The Art of War.",
+     "seeds": [
+      "c:yielding",
+      "c:water-softness",
+      "essay:tao-te-ching",
+      "essay:art-of-war"
+     ],
+     "sections": [
+      [
+       "Water and softness (Tao Te Ching chapter)",
+       "tao-te-ching.html#water"
+      ],
+      [
+       "Comparison: yielding and the soft overcoming the hard",
+       "art-of-war.html#cmp-deception-yielding"
+      ]
+     ]
+    },
+    {
+     "id": "emptiness",
+     "q": "What does emptiness make possible, and how is it used in strategy?",
+     "d": "Emptiness as usefulness in the Tao Te Ching, and emptiness and fullness in The Art of War.",
+     "seeds": [
+      "c:usefulness-of-emptiness",
+      "essay:tao-te-ching",
+      "essay:art-of-war"
+     ],
+     "sections": [
+      [
+       "The usefulness of emptiness (Tao Te Ching chapter)",
+       "tao-te-ching.html#emptiness"
+      ],
+      [
+       "Emptiness and fullness (Art of War chapter)",
+       "art-of-war.html#emptiness-fullness"
+      ],
+      [
+       "Comparison: emptiness in the two books",
+       "art-of-war.html#cmp-emptiness-sunzi-laozi"
+      ]
+     ]
+    },
+    {
+     "id": "without-fighting",
+     "q": "Can a conflict be won without fighting?",
+     "d": "Winning without fighting in The Art of War, chapter 3, compared with wu wei.",
+     "seeds": [
+      "essay:art-of-war",
+      "t:art-of-war",
+      "t:sunzi",
+      "c:wu-wei",
+      "c:shi"
+     ],
+     "sections": [
+      [
+       "Winning without fighting (Art of War chapter)",
+       "art-of-war.html#without-fighting"
+      ],
+      [
+       "The Art of War, chapter 3, in Chinese and English",
+       "art-of-war.html#ch-3"
+      ],
+      [
+       "New comparison: wu wei and winning without fighting",
+       "art-of-war.html#cmp-wu-wei-without-fighting"
+      ]
+     ]
+    },
+    {
+     "id": "know-yourself",
+     "q": "What does it mean to know the enemy and know yourself?",
+     "d": "The Art of War, chapter 3, on knowing the enemy and knowing yourself, and chapter 1 on calculation before battle.",
+     "seeds": [
+      "essay:art-of-war",
+      "t:sunzi",
+      "t:art-of-war"
+     ],
+     "sections": [
+      [
+       "Knowing the enemy and knowing yourself (Art of War chapter)",
+       "art-of-war.html#knowing"
+      ],
+      [
+       "The five factors and the general's character (Art of War chapter)",
+       "art-of-war.html#five-factors"
+      ]
+     ]
+    },
+    {
+     "id": "shi",
+     "q": "What is shi, the strategic advantage of a position?",
+     "d": "Shi, the advantage stored in an arrangement, in The Art of War, chapter 5.",
+     "seeds": [
+      "c:shi",
+      "essay:art-of-war",
+      "t:sunzi"
+     ],
+     "sections": [
+      [
+       "Shi: strategic advantage (Art of War chapter)",
+       "art-of-war.html#shi"
+      ],
+      [
+       "The Art of War, chapter 5, in Chinese and English",
+       "art-of-war.html#ch-5"
+      ]
+     ]
+    },
+    {
+     "id": "change",
+     "q": "How does the I Ching think about change?",
+     "d": "Change and yin and yang in the I Ching, Javed Alam's discussion of consulting it, and the Chinese classics map.",
+     "seeds": [
+      "c:change-yi",
+      "c:yin-yang",
+      "t:i-ching",
+      "essay:chinese-classics",
+      "essay:knowledge-language-reality"
+     ],
+     "sections": [
+      [
+       "The I Ching: a note on its philosophy (Chinese classics map)",
+       "chinese-classics.html#i-ching-note"
+      ],
+      [
+       "The I Ching: what can chance contribute to judgment? (essay 2)",
+       "knowledge-language-reality.html#i-ching"
+      ],
+      [
+       "The Zhouyi, the Ten Wings, and Jung's foreword",
+       "knowledge-language-reality.html#i-ching-layers"
+      ]
+     ]
+    },
+    {
+     "id": "nasr-tao",
+     "q": "How does Nasr read the Tao Te Ching as a Sufi?",
+     "d": "Nasr's Sufi commentary: the Tao as ultimate reality, wu wei and surrender, unity and multiplicity.",
+     "seeds": [
+      "w:sufi-commentary-tao",
+      "essay:nasr-tao-te-ching",
+      "t:nasr--seyyed-hossein",
+      "c:unity-multiplicity",
+      "c:sufism",
+      "essay:tao-te-ching"
+     ],
+     "sections": [
+      [
+       "Nasr, Lao Tzu, and the Tao Te Ching",
+       "nasr-tao-te-ching.html#nt-book"
+      ],
+      [
+       "The Tao as ultimate reality",
+       "nasr-tao-te-ching.html#nt-ultimate"
+      ],
+      [
+       "Unity and multiplicity",
+       "nasr-tao-te-ching.html#nt-unity"
+      ]
+     ]
+    },
+    {
+     "id": "meet",
+     "q": "Where do the Tao Te Ching and The Art of War meet, and where do they differ?",
+     "d": "The four comparison boxes of the Art of War chapter, and the Chinese classics map that joins the four works.",
+     "seeds": [
+      "essay:art-of-war",
+      "essay:tao-te-ching",
+      "essay:chinese-classics",
+      "c:water-softness",
+      "c:yielding",
+      "c:usefulness-of-emptiness",
+      "c:wu-wei",
+      "c:de"
+     ],
+     "sections": [
+      [
+       "Comparisons with the Tao Te Ching (Art of War chapter)",
+       "art-of-war.html#connections"
+      ],
+      [
+       "Connections in this monograph (Tao Te Ching chapter)",
+       "tao-te-ching.html#connections"
+      ],
+      [
+       "The Chinese classics map",
+       "chinese-classics.html#map"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
