@@ -18,6 +18,7 @@ PROFILES = [
  ("robert-pirsig", "selfhood", "Thinker essay: Robert M. Pirsig", "Robert M. Pirsig: A Life in Pursuit of Quality. From motorcycle maintenance to the Metaphysics of Quality: classical and romantic understanding, Dynamic and Static Quality, and the four levels of value."),
  ("suhrawardi", "reason", "Thinker page: Suhrawardi", "Suhrawardi (1154–1191): The Philosophy of Illumination. Light, consciousness, knowledge and the energy of life: the poster, a summary, and the complete article on the Light Verse, the Light of Lights, knowledge by presence, the imaginal world, and light in physics and biology."),
  ("seyyed-hossein-nasr", "reason", "Thinker page: Seyyed Hossein Nasr", "Seyyed Hossein Nasr: Sacred Knowledge, Universal Wisdom, and the Crisis of Modern Civilization. A summary, a poster, and two essays on sacred knowledge, perennial philosophy, Sufism, science and nature, and his Sufi commentary on the Tao Te Ching."),
+ ("tao-te-ching", "reason", "Chapter: The Tao Te Ching", "The Tao Te Ching (Daodejing), the Classic of the Way and Virtue, ascribed to Laozi: the legend and the manuscripts, nine main ideas, and all eighty-one chapters in Chinese with James Legge's English translation. An editorial addition."),
 ]
 # Essays that belong to a thinker page (listed under it in the menu; pager goes back to the thinker page).
 ARTICLES = [
@@ -133,6 +134,17 @@ THINKERS = {
   ("Ibn ʿArabi", "ne-ibn-arabi"),
   ("Mulla Sadra", "ne-mulla-sadra"),
   ("Rumi, Vivekananda, Gurdjieff, Ouspensky, Jung, Pirsig, James", "ne-thinkers"),
+ ],
+ "tao-te-ching": [
+  ("Laozi", "legend"),
+  ("Sima Qian", "legend"),
+  ("Wang Bi", "manuscripts"),
+  ("James Legge", "whole-book"),
+  ("Gia-fu Feng and Jane English", "sources"),
+  ("Seyyed Hossein Nasr", "connections"),
+  ("Alfred Korzybski", "cmp-korzybski-laozi"),
+  ("Ludwig Wittgenstein", "cmp-wittgenstein-laozi"),
+  ("Robert M. Pirsig", "connections"),
  ],
  "nasr-tao-te-ching": [
   ("Seyyed Hossein Nasr", "nt-book"),

@@ -486,3 +486,77 @@ details.menu nav a.sub{padding-left:2.6rem;font-size:.92em}
 .manuscript hr{border:0;border-top:1px solid var(--rule);margin:2rem 0}
 .companion ul{padding-left:1.1rem}
 .companion li{margin:.45rem 0}
+
+/* ---- Tao Te Ching chapter (editorial addition) ---- */
+@font-face{font-family:"PK CJK";src:url("fonts/noto-serif-tc-subset.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+[lang|="zh"]{font-family:"PK CJK","Noto Serif CJK TC","Noto Serif TC","Songti TC","PMingLiU",serif}
+.zh-title{font-size:clamp(3.4rem,14vw,6rem);line-height:1.15;text-align:center;color:var(--accent);margin:1.2rem 0 .4rem;letter-spacing:.12em}
+.zh-orn{float:right;font-size:3.1rem;line-height:1;color:var(--accent);opacity:.85;margin:.1rem 0 .4rem 1rem;letter-spacing:.04em}
+section.idea{clear:both;padding-top:.2rem}
+section.idea h3{margin-top:1.4rem}
+body.essay main > h2#whole-book, body.essay main > nav.ch-grid, body.essay main > section.ttc-ch{max-width:62rem}
+nav.ch-grid{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:.8rem .9rem;margin:1.2rem auto 1.6rem}
+nav.ch-grid .tag{font-family:var(--sans);font-size:.76rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 .5rem;font-weight:600}
+nav.ch-grid ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr));gap:.35rem}
+nav.ch-grid a{display:flex;align-items:center;justify-content:center;min-height:2.6rem;border:1px solid var(--rule);border-radius:6px;text-decoration:none;font-family:var(--sans);font-size:.92rem;background:var(--bg)}
+nav.ch-grid a:hover,nav.ch-grid a:focus-visible{border-color:var(--accent)}
+section.ttc-ch{border-top:1px solid var(--rule);padding-top:.6rem;margin-top:1.4rem;scroll-margin-top:4rem}
+section.ttc-ch h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .7rem}
+section.ttc-ch .zh-num{color:var(--accent);font-size:1.25em}
+section.ttc-ch .part-label{font-weight:400;color:var(--muted)}
+.ttc-pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.4rem;align-items:start}
+.ttc-zh{border-right:1px solid var(--rule);padding-right:1.2rem}
+.ttc-zh p{font-size:1.2rem;line-height:1.9;margin:0 0 .35rem}
+.ttc-en p{margin:0 0 .6rem}
+.ttc-en p.verse{padding-left:1.2rem;font-style:italic}
+.col-label{font-family:var(--sans);font-size:.74rem!important;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 .45rem!important;line-height:1.4!important}
+p.ch-nav{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;font-family:var(--sans);font-size:.88rem;margin:.8rem 0 0}
+p.ch-nav a{text-decoration:none;padding:.3rem 0}
+aside.editorial-banner{margin-top:1rem}
+@media (max-width:700px){
+  .ttc-pair{grid-template-columns:1fr;gap:.8rem}
+  .ttc-zh{border-right:0;border-bottom:1px dashed var(--rule);padding:0 0 .6rem}
+  .zh-orn{font-size:2.6rem}
+  nav.ch-grid ol{grid-template-columns:repeat(auto-fill,minmax(2.45rem,1fr))}
+}
+
+/* ---- Ink-wash artwork for the Tao Te Ching chapter (original SVG, decorative) ---- */
+.ink-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1rem 1.6rem;background:#f7f1e6;border:1px solid #e2d6c2;border-radius:10px;padding:.6rem 1.2rem .6rem .6rem;margin:1.2rem 0 .3rem;color:#2b2723}
+.ink-hero-pic svg{display:block;width:100%;height:auto}
+.ink-hero-title{display:flex;flex-direction:column;align-items:center;gap:.6rem;padding-right:.4rem}
+.ink-hero .zh-title{margin:0;color:#2b2723;writing-mode:vertical-rl;font-size:clamp(2.6rem,6vw,4rem);letter-spacing:.18em}
+.seal{display:block;width:3.2rem;height:3.2rem}
+p.ink-credit{text-align:right;color:var(--muted);margin:.1rem 0 1.2rem;font-size:.8rem}
+.ink-vig{float:right;width:7.2rem;margin:.2rem 0 .5rem 1rem}
+.ink-vig svg{display:block;width:100%;height:auto}
+.ink-vig-wide{float:right;width:9.5rem;margin:.2rem 0 .4rem 1rem}
+.ink-vig-wide svg{display:block;width:100%;height:auto}
+.ink-vig-inline{float:right;width:5.6rem;margin:.2rem 0 .4rem 1rem;clear:right}
+.ink-vig svg [stroke="#2b2723"],.ink-vig-wide svg [stroke="#2b2723"],.ink-divider svg,.ink-end svg.ink-divider-art{color:#2b2723}
+.ink-divider{clear:both;margin:1.8rem auto .4rem;max-width:34rem}
+.ink-divider svg,.ink-end svg.ink-divider-art{display:block;width:100%;height:auto}
+.ink-end{display:flex;flex-direction:column;align-items:center;gap:.6rem;margin:2.2rem 0 1rem}
+.ink-end .ink-divider-art{max-width:26rem}
+.ink-end .seal{width:2.8rem;height:2.8rem}
+section.idea::after,.ink-vig + h3{clear:none}
+@media (max-width:700px){
+  .ink-hero{grid-template-columns:1fr;padding:.4rem .6rem .8rem}
+  .ink-hero-title{flex-direction:row;justify-content:center;gap:1.2rem}
+  .ink-hero .zh-title{writing-mode:horizontal-tb;letter-spacing:.14em}
+  .ink-vig{width:5.6rem}
+  .ink-vig-wide{width:7.4rem}
+}
+@media (prefers-color-scheme: dark){
+  .ink-hero{background:#efe6d6;border-color:#5a5145}
+  .ink-vig svg,.ink-vig-wide svg,.ink-divider svg,.ink-end svg{filter:none}
+  .ink-divider,.ink-end{background:#efe6d6;border-radius:8px;padding:.25rem .8rem}
+  .ink-end{padding:.5rem .8rem .7rem}
+  .ink-vig,.ink-vig-wide,.ink-vig-inline{background:#f3ebdd;border-radius:8px;padding:.25rem}
+}
+.ink-vig-inline{float:right;clear:right}
+
+/* Artwork placed directly in <main> must not inherit the phone gutter reserved for the Top button. */
+@media (max-width:47.99rem){
+  body.essay main > .ink-vig:not(.essay-band):not(.pager):not(.essay-nav),body.essay main > .ink-vig-wide:not(.essay-band):not(.pager):not(.essay-nav),body.essay main > .ink-divider:not(.essay-band):not(.pager):not(.essay-nav),body.essay main > .ink-end:not(.essay-band):not(.pager):not(.essay-nav){padding-inline:0}
+  body.essay main > .ink-vig-wide{margin-right:1.1rem}
+}

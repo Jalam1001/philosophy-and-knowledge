@@ -2,6 +2,21 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## Unreleased — experimental branch only (December 28, 2026)
+
+Not merged to main, not tagged, not released. Awaiting Javed Alam's approval.
+
+- **New chapter: The Tao Te Ching** (`tao-te-ching.html`), an editorial addition (no manuscript was supplied). It is linked from the home page, the Contents menu and the Thinker index (under Laozi and under the Tao Te Ching).
+  - Introduction: the legend of Laozi and the gatekeeper, scholarly views of authorship and dating, the Mawangdui (1973) and Guodian (1993) manuscripts, the two-part structure and the book's influence, sourced mainly to the Stanford Encyclopedia of Philosophy entry "Laozi".
+  - Nine sections on main ideas, each citing chapter numbers and keeping apart what the text says, later readings, and comparisons: the unnameable Tao (ch. 1), complementary opposites (ch. 2), wu wei (ch. 3, 37, 48), water and softness (ch. 8, 78), the usefulness of emptiness (ch. 11), return and the root (ch. 16), the sage-ruler (ch. 17, 57), the uncarved block (ch. 28, 32), and knowing when to stop (ch. 9, 44). Short, credited quotations from the Feng and English translation (1972) appear only in these sections.
+  - Connections: Nasr's commentary, the existing Pirsig–Laozi comparison, Korzybski's map and territory, and Wittgenstein on what cannot be said. Comparisons are labelled as comparisons, not influence.
+  - The whole book: all 81 chapters, each with its own anchor (`#ch-1` to `#ch-81`) and a chapter jump grid. The Chinese text is the received Wang Bi text from Chinese Wikisource, 道德經 (王弼本), public domain, commentary omitted. The English is James Legge's 1891 translation, Sacred Books of the East vol. 39, from Project Gutenberg #216, public domain. Side by side on desktop, stacked on phones. The Chinese is marked `lang="zh-Hant"` and excluded from Listen.
+  - Chinese characters are set in a subset of Noto Serif CJK TC (SIL Open Font License 1.1).
+  - Ink-wash artwork, all original SVG drawn for this edition (about 15 KB in total): a hero landscape with mountains, mist and water beside 道德經; a red seal with 道 near the title and as the end mark; small brush-style vignettes (ox and rider, mist, bamboo, flowing water, wheel and clay vessel, an open circle, an uncarved block); and faint brushstroke dividers before chapters 10, 19, 28, 37, 46, 55, 64, 73 and 82 (the end). The artwork is decorative and sits on paper-tone panels in dark mode.
+- **Knowledge graph**: the existing work node for the Tao Te Ching is reused. New: the chapter node and seven concept nodes (complementary opposites, water and softness, the usefulness of emptiness, return and the root, the sage-ruler, the uncarved block, knowing when to stop), with 19 curated typed connections. Graph: 272 nodes and 971 connections (was 264 and 920).
+- **Readings**: Legge, Feng and English, and the SEP entry on Laozi added.
+- **PDF**: 245 pages (was 198). The subsetted CJK font is bundled in `pdf/fonts/`; the PDF embeds Noto Serif CJK TC.
+
 ## v0.4.1 (December 14, 2026)
 
 - **Photosynthesis and consciousness as separate graph nodes.** Photosynthesis keeps its own node (a scientific mechanism, as before). Consciousness, which until now appeared only as another name for "Two senses of ‘consciousness’", is now its own concept node, anchored in section 18 of the Suhrawardi article and also indexed in section 6 and in the summary's "Knowledge and consciousness".

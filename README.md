@@ -43,3 +43,14 @@ In the browser, the map dims everything outside the selected node's neighbourhoo
 A node can be opened directly with `knowledge-graph.html#n=<node id>`, for example `#n=t%3Anasr--seyyed-hossein`, `#n=t%3Asuhrawardi` or `#n=c%3Alight`.
 
 First edition, December 2026.
+
+## Tao Te Ching chapter (unreleased, experimental branch only)
+
+`tao-te-ching.html` is an editorial addition on the `experimental` branch, awaiting approval. Sources and licences:
+
+- **Chinese text**: the received text as printed with Wang Bi's commentary, Chinese Wikisource, [道德經 (王弼本)](https://zh.wikisource.org/wiki/道德經_(王弼本)), revision 14096719. Public domain (ancient text). Wang Bi's commentary is omitted; traditional characters and the edition's punctuation are kept.
+- **English translation**: James Legge, *The Tâo Teh King, or the Tao and its Characteristics*, Sacred Books of the East vol. 39 (Oxford, 1891), [Project Gutenberg #216](https://www.gutenberg.org/ebooks/216), checked against [English Wikisource](https://en.wikisource.org/wiki/Tâo_Teh_King). Public domain. Legge's paragraph numbers are omitted; his verse line breaks are kept.
+- **Short quotations**: Gia-fu Feng and Jane English (trans.), *Tao Te Ching* (1972). Copyrighted; quoted only in short, credited passages in the sections on the main ideas.
+- **History**: ["Laozi", Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/) (revised 2025).
+- **Chinese font**: Noto Serif CJK TC, subset to the characters used (`fonts/noto-serif-tc-subset.woff2`, `pdf/fonts/NotoSerifTC-subset.otf`). SIL Open Font License 1.1; licence text beside each file.
+- **Artwork**: the ink-wash landscape, red seal, vignettes and brushstroke dividers are original SVG drawings made for this edition. No third-party images or calligraphy are used. The painting of Laozi on an ox by Zhang Lu (Ming dynasty) is public domain, from Wikimedia Commons.

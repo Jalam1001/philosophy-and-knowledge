@@ -602,12 +602,18 @@
    "aliases": [
     "Tao",
     "The Tao as ultimate reality",
-    "qayd"
+    "qayd",
+    "The unnameable Dao",
+    "Dao"
    ],
    "also": [
     [
      "nasr-tao-te-ching.html#nt-ultimate",
      "qayd"
+    ],
+    [
+     "tao-te-ching.html#unnamed",
+     "named"
     ]
    ]
   },
@@ -622,11 +628,17 @@
    "text": "Often rendered non-action, better understood as action that does not force.",
    "aliases": [
     "non-action",
-    "effortless action"
+    "effortless action",
+    "無為",
+    "wuwei"
    ],
    "also": [
     [
      "nasr-tao-te-ching.html#nt-wu-wei",
+     "wu wei"
+    ],
+    [
+     "tao-te-ching.html#wu-wei",
      "wu wei"
     ]
    ]
@@ -1269,6 +1281,10 @@
     [
      "reason-revelation-experience.html#laozi",
      "Tao"
+    ],
+    [
+     "tao-te-ching.html#introduction",
+     "Daoism"
     ]
    ]
   },
@@ -2024,6 +2040,113 @@
     ]
    ],
    "noext": "The Energy of Life has no section on this topic."
+  },
+  {
+   "id": "complementary-opposites",
+   "label": "Complementary opposites",
+   "term": "Complementary opposites",
+   "anchor": "tao-te-ching.html#opposites",
+   "text": "Chapter 2: beauty and ugliness, having and not having, difficult and easy arise together, and the sage acts accordingly.",
+   "people": [
+    "laozi"
+   ],
+   "aliases": [
+    "opposites",
+    "相生",
+    "xiangsheng"
+   ]
+  },
+  {
+   "id": "water-softness",
+   "label": "Water and softness",
+   "term": "Water and softness",
+   "anchor": "tao-te-ching.html#water",
+   "text": "Chapters 8 and 78: the highest good is like water, which benefits all things without striving, and the soft and weak overcome the hard and strong.",
+   "people": [
+    "laozi"
+   ],
+   "aliases": [
+    "water",
+    "softness",
+    "水"
+   ]
+  },
+  {
+   "id": "usefulness-of-emptiness",
+   "label": "The usefulness of emptiness",
+   "term": "usefulness of emptiness",
+   "anchor": "tao-te-ching.html#emptiness",
+   "text": "Chapter 11: the wheel, the vessel and the room are useful because of their empty space. Profit comes from what is there; usefulness from what is not there.",
+   "people": [
+    "laozi"
+   ],
+   "aliases": [
+    "emptiness",
+    "虛",
+    "xu"
+   ]
+  },
+  {
+   "id": "return-and-root",
+   "label": "Return and the root",
+   "term": "Return and the root",
+   "anchor": "tao-te-ching.html#return",
+   "text": "Chapter 16: all things return to their root, and returning to the root is stillness. Chapter 40: the movement of the Tao proceeds by return.",
+   "people": [
+    "laozi"
+   ],
+   "aliases": [
+    "returning to the root",
+    "return",
+    "復",
+    "反"
+   ]
+  },
+  {
+   "id": "sage-ruler",
+   "label": "The sage-ruler",
+   "term": "sage-ruler",
+   "anchor": "tao-te-ching.html#sage-ruler",
+   "text": "Chapters 17 and 57: the best ruler is barely known, and the sage governs by not interfering, so that the people say they did it themselves.",
+   "people": [
+    "laozi"
+   ],
+   "aliases": [
+    "sage",
+    "聖人",
+    "rulership"
+   ]
+  },
+  {
+   "id": "uncarved-block",
+   "label": "The uncarved block (pu)",
+   "term": "uncarved block",
+   "anchor": "tao-te-ching.html#pu",
+   "text": "Chapters 28 and 32: pu, unworked wood, stands for unspoiled simplicity, to which one returns.",
+   "people": [
+    "laozi"
+   ],
+   "aliases": [
+    "pu",
+    "樸",
+    "unwrought simplicity",
+    "primordial simplicity"
+   ]
+  },
+  {
+   "id": "knowing-when-to-stop",
+   "label": "Knowing when to stop",
+   "term": "Knowing when to stop",
+   "anchor": "tao-te-ching.html#knowing-stop",
+   "text": "Chapters 9 and 44: better to stop short than fill to the brim; who knows when to stop incurs no blame.",
+   "people": [
+    "laozi"
+   ],
+   "aliases": [
+    "knowing when to stop",
+    "知止",
+    "contentment"
+   ]
   }
  ],
  "relations": [
@@ -2375,7 +2498,8 @@
   "nasr-essay": "nasr--seyyed-hossein",
   "nasr-tao-te-ching": "nasr--seyyed-hossein",
   "suhrawardi": "suhrawardi",
-  "suhrawardi-essay": "suhrawardi"
+  "suhrawardi-essay": "suhrawardi",
+  "tao-te-ching": "laozi"
  },
  "box_overrides": {
   "cmp-hinting": {
@@ -3515,6 +3639,141 @@
    "why": "Self-awareness is the article's fundamental example: for Suhrawardi, consciousness does not need to represent itself to be aware of itself.",
    "ref": "suhrawardi-essay.html#sx-presence",
    "l": "is the basic case of"
+  },
+  {
+   "s": "t:laozi",
+   "t": "t:tao-te-ching",
+   "k": "authored",
+   "why": "Traditional attribution: Sima Qian's Shiji says Laozi wrote a book of some five thousand characters in two parts at the request of the gatekeeper Yin Xi. Modern scholars largely regard the text as a composite consolidated during the fourth century BCE.",
+   "ref": "tao-te-ching.html#legend"
+  },
+  {
+   "s": "t:nasr--seyyed-hossein",
+   "t": "t:tao-te-ching",
+   "k": "interpreted",
+   "why": "Nasr wrote a Sufi metaphysical commentary on the whole text, reading the Tao in its supreme meaning as the Divine Reality.",
+   "ref": "nasr-tao-te-ching.html#nt-ultimate"
+  },
+  {
+   "s": "t:izutsu--toshihiko",
+   "t": "t:tao-te-ching",
+   "k": "interpreted",
+   "why": "Interpreter through translation: Izutsu translated the Chinese text into English for Nasr's commentary, and the publisher credits him as its translator.",
+   "ref": "nasr-tao-te-ching.html#nt-book",
+   "l": "translated (interpreter)"
+  },
+  {
+   "s": "essay:tao-te-ching",
+   "t": "t:tao-te-ching",
+   "k": "discusses",
+   "why": "The chapter presents the book's history, nine of its ideas, and all eighty-one chapters in Chinese with Legge's English.",
+   "ref": "tao-te-ching.html#introduction"
+  },
+  {
+   "s": "essay:tao-te-ching",
+   "t": "essay:nasr-tao-te-ching",
+   "k": "crosslink",
+   "why": "The chapter links to the essay on Nasr's Sufi commentary on the Tao Te Ching.",
+   "ref": "tao-te-ching.html#connections",
+   "l": "links to"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:tao-naming",
+   "k": "discusses",
+   "why": "Chapter 1: the Tao that can be told is not the eternal Tao, and the name that can be named is not the eternal name.",
+   "ref": "tao-te-ching.html#unnamed"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:wu-wei",
+   "k": "discusses",
+   "why": "Chapters 3, 37 and 48: acting without forcing, so that nothing is left undone.",
+   "ref": "tao-te-ching.html#wu-wei"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:complementary-opposites",
+   "k": "discusses",
+   "why": "Chapter 2: opposites arise together and depend on each other.",
+   "ref": "tao-te-ching.html#opposites"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:water-softness",
+   "k": "discusses",
+   "why": "Chapters 8 and 78: water benefits all things without striving, and the soft overcomes the hard.",
+   "ref": "tao-te-ching.html#water"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:usefulness-of-emptiness",
+   "k": "discusses",
+   "why": "Chapter 11: the empty space makes the wheel, the vessel and the room useful.",
+   "ref": "tao-te-ching.html#emptiness"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:return-and-root",
+   "k": "discusses",
+   "why": "Chapter 16: things return to their root, and that return is stillness.",
+   "ref": "tao-te-ching.html#return"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:sage-ruler",
+   "k": "discusses",
+   "why": "Chapters 17 and 57: the sage rules by not interfering.",
+   "ref": "tao-te-ching.html#sage-ruler"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:uncarved-block",
+   "k": "discusses",
+   "why": "Chapters 28 and 32: pu, the uncarved block, as unspoiled simplicity.",
+   "ref": "tao-te-ching.html#pu"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:knowing-when-to-stop",
+   "k": "discusses",
+   "why": "Chapters 9 and 44: knowing when to stop keeps one from danger.",
+   "ref": "tao-te-ching.html#knowing-stop"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:unity-multiplicity",
+   "k": "discusses",
+   "why": "Chapter 42: the Tao produced One, One produced Two, Two produced Three, Three produced all things.",
+   "ref": "tao-te-ching.html#whole-book"
+  },
+  {
+   "s": "c:tao-naming",
+   "t": "c:map-territory",
+   "k": "parallel",
+   "why": "Comparison only: Chapter 1 says a name that can be named is not the enduring name; Korzybski holds that the word is not the thing and the map is not the territory. No historical link.",
+   "ref": "tao-te-ching.html#cmp-korzybski-laozi"
+  },
+  {
+   "s": "t:korzybski--alfred",
+   "t": "t:tao-te-ching",
+   "k": "parallel",
+   "why": "Comparison only: the map is not the territory, set beside Chapter 1 on naming. A comparison, not an influence.",
+   "ref": "tao-te-ching.html#cmp-korzybski-laozi"
+  },
+  {
+   "s": "t:wittgenstein--ludwig",
+   "t": "t:tao-te-ching",
+   "k": "parallel",
+   "why": "Comparison only: Wittgenstein's early limit of what can be said, beside Chapters 1 and 56 on the distrust of speech. No historical link.",
+   "ref": "tao-te-ching.html#cmp-wittgenstein-laozi"
+  },
+  {
+   "s": "t:pirsig--robert-m",
+   "t": "t:tao-te-ching",
+   "k": "parallel",
+   "why": "Pirsig read the Tao Te Ching with 'Quality' in place of 'Tao'. The monograph treats this as a comparison, not an identity.",
+   "ref": "reason-revelation-experience.html#cmp-pirsig-laozi"
   }
  ]
 }

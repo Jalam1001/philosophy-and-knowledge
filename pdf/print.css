@@ -101,3 +101,39 @@ aside.read-next{border:1.5pt solid #7a3b12;border-radius:6pt;padding:.5em .8em;m
 aside.read-next ul{list-style:none;padding:0}
 aside.read-next a.t{font-weight:600;display:block}
 aside.read-next li span{display:block}
+
+/* Tao Te Ching chapter: Chinese text in a subset of Noto Serif CJK TC (SIL OFL 1.1) */
+@font-face{font-family:"PK CJK";src:url(fonts/NotoSerifTC-subset.otf);font-weight:400;font-style:normal}
+[lang|="zh"]{font-family:"PK CJK",serif}
+.zh-title{font-size:44pt;text-align:center;color:#7a3b12;margin:.2em 0 .3em;letter-spacing:.12em;line-height:1.2}
+.zh-orn{float:right;font-size:26pt;line-height:1;color:#7a3b12;margin:0 0 .2em .6em}
+section.idea{clear:both}
+nav.ch-grid{border:.6pt solid #d8cfbf;padding:.4em .6em;margin:.8em 0}
+nav.ch-grid ol{list-style:none;padding:0;margin:0}
+nav.ch-grid li{display:inline-block;width:1.9em;text-align:center;margin:.1em 0}
+nav.ch-grid .tag{font-family:"PK Sans";font-size:8pt;text-transform:uppercase;color:#7a3b12}
+section.ttc-ch{border-top:.5pt solid #d8cfbf;padding-top:.3em;margin-top:.8em}
+section.ttc-ch .zh-num{color:#7a3b12}
+.ttc-pair{display:grid;grid-template-columns:5fr 7fr;gap:1.2em;align-items:start}
+.ttc-zh{border-right:.5pt solid #d8cfbf;padding-right:1em}
+.ttc-zh p{font-size:10.5pt;line-height:1.75;margin:0 0 .2em;text-align:left}
+.ttc-en p{margin:0 0 .4em}
+.ttc-en p.verse{padding-left:1em;font-style:italic}
+.col-label{font-family:"PK Sans";font-size:7.5pt;text-transform:uppercase;color:#5a5854;text-align:left}
+p.ch-nav{display:none}
+
+/* Ink-wash artwork for the Tao Te Ching chapter */
+.ink-hero{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1em;background:#f7f1e6;border:.5pt solid #e2d6c2;border-radius:6pt;padding:.4em .8em;margin:.8em 0 .2em;page-break-inside:avoid}
+.ink-hero-pic svg{display:block;width:100%;height:auto;max-height:62mm}
+.ink-hero-title{text-align:center}
+.ink-hero .zh-title{margin:0;color:#2b2723;font-size:34pt}
+.seal{display:inline-block;width:12mm;height:12mm}
+p.ink-credit{text-align:right;font-size:7.5pt;color:#5a5854}
+.ink-vig,.ink-vig-inline{float:right;width:24mm;margin:.2em 0 .3em .8em}
+.ink-vig-wide{float:right;width:32mm;margin:.2em 0 .3em .8em}
+.ink-vig svg,.ink-vig-inline svg,.ink-vig-wide svg{display:block;width:100%;height:auto}
+.ink-divider{margin:1.2em auto .3em;max-width:110mm;page-break-after:avoid}
+.ink-divider svg,.ink-end svg.ink-divider-art{display:block;width:100%;height:auto}
+.ink-end{text-align:center;margin:1.4em 0 .8em}
+.ink-end .ink-divider-art{max-width:90mm;margin:0 auto .4em}
+.ink-end .seal{width:10mm;height:10mm}
