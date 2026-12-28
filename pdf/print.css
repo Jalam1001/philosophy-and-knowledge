@@ -155,3 +155,13 @@ p.ink-credit{text-align:right;font-size:7.5pt;color:#5a5854}
 .cc-legend{list-style:none;padding:0;font-size:9pt}
 .cc-item{border-top:.5pt solid #d8cfbf;margin-top:.5em}
 .cc-item h4{margin:.2em 0}
+
+/* Chinese classics map in print: the figure alone fills a page, so start the map
+   section on its own page (heading, note and legend together with the figure) and
+   set the legend beside the figure instead of above it. */
+h2[id$="--map"]{break-before:page;page-break-before:always}
+.cc::after{content:"";display:block;clear:both}
+.cc-legend{display:block;float:left;width:44mm;margin:.2em 0}
+.cc-legend li{margin:0 0 .5em}
+.cc-stage{margin:0 0 0 50mm}
+.cc-svg{width:88mm;margin:0}
