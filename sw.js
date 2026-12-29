@@ -1,9 +1,9 @@
 /* Service worker for the offline web app shell (experimental prototype).
    Same-origin GET requests use stale-while-revalidate: the cached copy is served at once and a fresh
    copy is fetched in the background, so updates to the site always reach readers on their next visit.
-   Requests to other sites (fonts, the Transformers.js library, model files from Hugging Face) are not
-   handled here; Transformers.js keeps downloaded models in its own browser cache. */
-var VERSION = "pk-shell-2026-12-28-1";
+   Requests to other sites (fonts, the wllama library, model files from Hugging Face) are not
+   handled here; wllama keeps downloaded GGUF models in its own OPFS storage. */
+var VERSION = "pk-shell-2026-12-28-2";
 var CORE = [
   "./", "index.html", "questions.html", "chat.html", "style.css", "listen.js", "questions.js",
   "rag.js", "chat.js", "data/rag_chunks.json", "manifest.webmanifest", "img/icon-192.png", "img/icon-512.png",

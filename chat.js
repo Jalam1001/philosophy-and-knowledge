@@ -1,30 +1,54 @@
-/* Engine adapter and page logic for chat.html ("Ask the book", offline AI prototype).
+/* Engine adapter and chatbot logic for chat.html ("Ask the book", offline AI prototype).
    One UI, one retriever (rag.js), one engine boundary (window.PK_ENGINE):
    - if an Android WebView bridge (window.AndroidLlama) is present, generation goes to native llama.cpp;
-   - otherwise Transformers.js v3 (@huggingface/transformers) is loaded from the jsDelivr CDN,
-     and only after the reader presses "Download & load model".
+   - otherwise wllama 4.1.0 (llama.cpp compiled to WebAssembly) is loaded from the jsDelivr CDN,
+     and only after the reader presses "Download & load model". It runs the same GGUF (Q4_K_M) files
+     that the planned Android app will use with native llama.cpp, and keeps them in the browser's
+     OPFS storage, so downloaded models can be loaded again offline.
    Retrieval always runs locally, even before any model is loaded. */
 (function () {
   "use strict";
 
-  var TRANSFORMERS_URL = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1";
+  var WLLAMA_VERSION = "4.1.0";
+  var WLLAMA_URL = "https://cdn.jsdelivr.net/npm/@wllama/wllama@" + WLLAMA_VERSION + "/esm/index.js";
+  var WLLAMA_WASM = "https://cdn.jsdelivr.net/npm/@wllama/wllama@" + WLLAMA_VERSION + "/esm/wasm/wllama.wasm";
+  var HF = "https://huggingface.co/";
 
-  /* Three tiers. Repository ids, files and sizes were checked against the Hugging Face API
-     on December 28, 2026. "bytes" is the download of the q4 weights plus tokenizer and configs. */
-  var MODELS = [
-    { key: "small", tier: "Small", id: "onnx-community/Qwen2.5-0.5B-Instruct", name: "Qwen2.5 0.5B Instruct", params: "0.5B parameters",
-      dtype: { webgpu: "q4", wasm: "q4" }, bytes: 793197262,
-      note: "Fast and light. The best first try, including on phones." },
-    { key: "balanced", tier: "Balanced", id: "onnx-community/Llama-3.2-1B-Instruct-ONNX", name: "Llama 3.2 1B Instruct", params: "1B parameters",
-      dtype: { webgpu: "q4", wasm: "q4" }, bytes: 1704452405,
-      note: "Stronger answers; needs more memory and time." },
-    { key: "large", tier: "Larger", id: "onnx-community/Llama-3.2-3B-Instruct-ONNX", name: "Llama 3.2 3B Instruct", params: "3B parameters",
-      dtype: { webgpu: "q4f16", wasm: "q4" }, bytes: { webgpu: 2419248639, wasm: 3417317892 },
-      note: "For a desktop or a high-memory device with WebGPU. On phones this size belongs to the native Android app." }
+  /* Models grouped by family, smallest first. Repository ids, files and sizes were checked against the
+     Hugging Face API on December 28, 2026. "bytes" is the size of the Q4_K_M GGUF file.
+     Models between 2 GB and 4 GB are marked large; models over 4 GB are not offered. */
+  var FAMILIES = [
+    { id: "lfm3", name: "Liquid AI LFM3", models: [
+      { key: "lfm3-1.7b", id: "LiquidAI/LFM3-1.7B-GGUF", file: "LFM3-1.7B-Q4_K_M.gguf", name: "LFM3 1.7B", params: "1.7B parameters",
+        bytes: 1099627808, isDefault: true, note: "The default. Liquid AI's LFM3 text model, made for phones and laptops." }
+    ] },
+    { id: "qwen", name: "Qwen", models: [
+      { key: "qwen3.5-0.8b", id: "unsloth/Qwen3.5-0.8B-GGUF", file: "Qwen3.5-0.8B-Q4_K_M.gguf", name: "Qwen3.5 0.8B", params: "0.8B parameters",
+        bytes: 532517120, note: "The smallest download. Fast and light, including on phones." },
+      { key: "qwen3.5-2b", id: "unsloth/Qwen3.5-2B-GGUF", file: "Qwen3.5-2B-Q4_K_M.gguf", name: "Qwen3.5 2B", params: "2B parameters",
+        bytes: 1280835840, note: "Stronger answers; needs more memory and time." },
+      { key: "qwen3.5-4b", id: "unsloth/Qwen3.5-4B-GGUF", file: "Qwen3.5-4B-Q4_K_M.gguf", name: "Qwen3.5 4B", params: "4B parameters",
+        bytes: 2740937888, large: true, note: "For a desktop or a high-memory device. On phones this size belongs to the native Android app." }
+    ] },
+    { id: "minicpm", name: "OpenBMB MiniCPM", models: [
+      { key: "minicpm5-1b", id: "openbmb/MiniCPM5-1B-GGUF", file: "MiniCPM5-1B-Q4_K_M.gguf", name: "MiniCPM5 1B", params: "1B parameters",
+        bytes: 688065920, note: "Small and quick." },
+      { key: "minicpm5-2b", id: "openbmb/MiniCPM5-2B-GGUF", file: "MiniCPM5-2B-Q4_K_M.gguf", name: "MiniCPM5 2B", params: "2B parameters",
+        bytes: 1561318368, note: "OpenBMB's latest small model; stronger answers, more memory and time." }
+    ] }
   ];
-  /* Liquid AI's LFM2 models (onnx-community/LFM2-700M-ONNX, LFM2-1.2B-ONNX) were checked too, but their
-     4-bit ONNX files fail to start in Transformers.js 3.8.1 (they load in Transformers.js 4.3.2 in Node),
-     so they are left out of the browser picker for now. */
+  var MODELS = [];
+  FAMILIES.forEach(function (f) {
+    f.models.forEach(function (m) {
+      m.family = f.id; m.familyName = f.name; m.quant = "Q4_K_M";
+      m.url = HF + m.id + "/resolve/main/" + m.file;
+      MODELS.push(m);
+    });
+  });
+  function defaultModel() {
+    for (var i = 0; i < MODELS.length; i++) if (MODELS[i].isDefault) return MODELS[i];
+    return MODELS[0];
+  }
 
   function fmtBytes(n) {
     if (n >= 1e9) return (n / 1e9).toFixed(2) + " GB";
@@ -40,53 +64,97 @@
   }
 
   function browserEngine() {
-    var lib = null, generator = null, loadedKey = null, device = null;
+    var lib = null, wllama = null, loadedKey = null, device = null, controller = null;
+    function ensure() {
+      if (wllama) return Promise.resolve(wllama);
+      return import(WLLAMA_URL).then(function (m) {
+        lib = m;
+        wllama = new m.Wllama({ default: WLLAMA_WASM }, { allowOffline: true, suppressNativeLog: true });
+        return wllama;
+      });
+    }
+    function unload() {
+      if (wllama && wllama.isModelLoaded && wllama.isModelLoaded()) return wllama.exit().catch(function () {});
+      return Promise.resolve();
+    }
     return {
       kind: "browser",
-      label: "Browser (Transformers.js)",
+      label: "Browser (wllama, llama.cpp in WebAssembly)",
       device: function () { return device; },
       detect: function () { return detectDevice().then(function (d) { device = d; return d; }); },
       load: function (model, onProgress) {
-        var start = lib ? Promise.resolve(lib) : import(TRANSFORMERS_URL).then(function (m) { lib = m; return m; });
-        return start.then(function (m) {
-          if (generator) { try { generator.dispose && generator.dispose(); } catch (e) {} generator = null; loadedKey = null; }
-          var dtype = model.dtype[device] || "q4";
-          return m.pipeline("text-generation", model.id, {
-            dtype: dtype,
-            device: device,
-            progress_callback: function (p) { if (onProgress) onProgress(p); }
+        return ensure().then(function (w) {
+          return unload();
+        }).then(function () {
+          loadedKey = null;
+          var useGpu = device === "webgpu";
+          return wllama.loadModelFromUrl(model.url, {
+            n_ctx: 4096,
+            n_gpu_layers: useGpu ? 999 : 0,
+            progressCallback: function (p) {
+              if (onProgress) onProgress({ loaded: p.loaded, total: p.total, file: model.file });
+            }
+          }).then(function () {
+            if (onProgress) onProgress({ status: "ready" });
+            loadedKey = model.key;
+            var gpu = false;
+            try { gpu = useGpu; } catch (e) {}
+            return { device: gpu ? "WebGPU" : "CPU (WebAssembly)" };
+          }, function (e) {
+            // If WebGPU fails on this device, try again on the CPU.
+            if (!useGpu) throw e;
+            device = "wasm";
+            return wllama.loadModelFromUrl(model.url, {
+              n_ctx: 4096,
+              n_gpu_layers: 0,
+              progressCallback: function (p) { if (onProgress) onProgress({ loaded: p.loaded, total: p.total, file: model.file }); }
+            }).then(function () {
+              if (onProgress) onProgress({ status: "ready" });
+              loadedKey = model.key;
+              return { device: "CPU (WebAssembly)" };
+            });
           });
-        }).then(function (g) { generator = g; loadedKey = model.key; return { device: device }; });
+        });
       },
       loaded: function () { return loadedKey; },
+      /* Resolves with the full text. opts.maxNewTokens, opts.signal (AbortSignal). */
       generate: function (messages, onToken, opts) {
-        if (!generator) return Promise.reject(new Error("No model loaded"));
-        var m = lib;
-        var streamer = new m.TextStreamer(generator.tokenizer, {
-          skip_prompt: true,
-          skip_special_tokens: true,
-          callback_function: function (t) { if (onToken) onToken(t); }
-        });
-        return generator(messages, {
-          max_new_tokens: (opts && opts.maxNewTokens) || 320,
-          do_sample: false,
-          repetition_penalty: 1.05,
-          streamer: streamer
-        }).then(function (out) {
-          var g = out && out[0] && out[0].generated_text;
-          if (Array.isArray(g)) { var last = g[g.length - 1]; return last && last.content ? last.content : ""; }
-          return typeof g === "string" ? g : "";
+        if (!loadedKey) return Promise.reject(new Error("No model loaded"));
+        controller = new AbortController();
+        if (opts && opts.signal) {
+          if (opts.signal.aborted) controller.abort();
+          else opts.signal.addEventListener("abort", function () { controller.abort(); });
+        }
+        var acc = "";
+        return wllama.createChatCompletion({
+          messages: messages,
+          stream: true,
+          max_tokens: (opts && opts.maxNewTokens) || 320,
+          temperature: 0.1,
+          top_k: 50,
+          chat_template_kwargs: { enable_thinking: false },
+          abortSignal: controller.signal,
+          onData: function (chunk) {
+            var d = chunk && chunk.choices && chunk.choices[0] && chunk.choices[0].delta;
+            var t = d && d.content;
+            if (t) { acc += t; if (onToken) onToken(t); }
+          }
+        }).then(function () { return acc; }, function (e) {
+          if (controller && controller.signal.aborted) return acc;
+          throw e;
         });
       },
+      stop: function () { if (controller) controller.abort(); },
+      /* Which of our models are already stored in this browser (OPFS). */
+      cached: function () {
+        if (!wllama || !wllama.modelManager) return Promise.resolve([]);
+        return wllama.modelManager.getModels().then(function (list) {
+          var urls = list.map(function (m) { return m.url; });
+          return MODELS.filter(function (m) { return urls.indexOf(m.url) >= 0; }).map(function (m) { return m.key; });
+        }, function () { return []; });
+      },
       clearCache: function () {
-        var jobs = [];
-        if (generator) { try { generator.dispose && generator.dispose(); } catch (e) {} generator = null; loadedKey = null; }
-        if (window.caches && caches.keys) {
-          jobs.push(caches.keys().then(function (keys) {
-            return Promise.all(keys.filter(function (k) { return /transformers/i.test(k); }).map(function (k) { return caches.delete(k); }));
-          }));
-        }
-        return Promise.all(jobs);
+        return ensure().then(function (w) { return unload().then(function () { loadedKey = null; return w.modelManager.clear(); }); });
       }
     };
   }
@@ -121,6 +189,8 @@
           try { bridge.generate(JSON.stringify(messages), name); } catch (e) { delete window[name]; reject(e); }
         });
       },
+      stop: function () { if (typeof bridge.stop === "function") bridge.stop(); },
+      cached: function () { return Promise.resolve([]); },
       clearCache: function () { return Promise.resolve(); }
     };
   }
@@ -136,11 +206,11 @@
   if (!form || !window.PK_RAG) return;
   var input = $("chat-q");
   var statusEl = $("rag-status");
-  var results = $("chat-results");
-  var answerBox = $("chat-answer");
-  var answerText = $("answer-text");
-  var answerNote = $("answer-note");
-  var passagesEl = $("chat-passages");
+  var log = $("chat-log");
+  var emptyEl = $("chat-empty");
+  var firstRun = $("chat-firstrun");
+  var firstRunBtn = $("firstrun-download");
+  var newBtn = $("chat-new");
   var modelList = $("model-list");
   var loadBtn = $("model-load");
   var progressWrap = $("model-progress");
@@ -157,81 +227,163 @@
     statusEl.textContent = "The passage index could not be loaded: " + e.message;
   });
 
-  var current = { question: "", passages: [], run: 0 };
+  /* conversation: turns of {question, answer, passages, prevQuestion} */
+  var turns = [];
+  var turnSeq = 0;
+  var busy = false;
+  var pending = null; /* a question asked before the index or a model finished loading */
+  var aborter = null;
   var device = null;
+  var HISTORY_TURNS = 3;
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 
-  function renderPassages(passages) {
-    if (!passages.length) {
-      passagesEl.innerHTML = "<p>No passages matched this question. Try different words, or start from <a href=\"questions.html\">Start with a question</a>.</p>";
-      return;
-    }
-    var html = "<ol class=\"chat-plist\">";
+  function cleanAnswer(s) {
+    s = String(s || "");
+    s = s.replace(/<think>[\s\S]*?<\/think>/g, "");
+    s = s.replace(/<think>[\s\S]*$/g, "");
+    return s.replace(/^\s+/, "").replace(/\s+$/, "");
+  }
+
+  function linkCitations(text, tid, n) {
+    return esc(text).replace(/\[(\d)\]/g, function (m, k) {
+      var i = parseInt(k, 10);
+      if (i < 1 || i > n) return m;
+      return "<a class=\"chat-cite\" href=\"#passage-" + tid + "-" + i + "\" aria-label=\"Source " + i + "\">[" + i + "]</a>";
+    });
+  }
+
+  function sourcesHtml(passages, tid, open) {
+    if (!passages.length) return "";
+    var html = "<details class=\"chat-sources\"" + (open ? " open" : "") + "><summary>Sources: " + passages.length +
+      (passages.length === 1 ? " passage" : " passages") + " from the book</summary>" +
+      "<p class=\"small\">The best-matching passages, found by word matching (BM25) in your browser. Each heading links to that place in the book.</p><ol class=\"chat-plist\">";
     passages.forEach(function (p, i) {
-      html += "<li id=\"passage-" + (i + 1) + "\"><p class=\"chat-pmeta\"><span class=\"chat-pnum\">[" + (i + 1) + "]</span> " +
+      html += "<li id=\"passage-" + tid + "-" + (i + 1) + "\"><p class=\"chat-pmeta\"><span class=\"chat-pnum\">[" + (i + 1) + "]</span> " +
         "<a href=\"" + esc(p.href) + "\">" + esc(p.h) + "</a> <span class=\"chat-pwhere\">" + esc(p.pt) + "</span></p>" +
         "<p class=\"chat-ptext\">" + esc(p.t) + "</p></li>";
     });
-    html += "</ol>";
-    passagesEl.innerHTML = html;
+    return html + "</ol></details>";
   }
 
-  function linkCitations(text) {
-    return esc(text).replace(/\[(\d)\]/g, function (m, n) {
-      var i = parseInt(n, 10);
-      if (i < 1 || i > current.passages.length) return m;
-      return "<a class=\"chat-cite\" href=\"#passage-" + i + "\" aria-label=\"Passage " + i + "\">[" + i + "]</a>";
+  function scrollToEnd(el) {
+    if (!el) return;
+    var r = el.getBoundingClientRect();
+    if (r.bottom > window.innerHeight - 90 || r.top < 0) el.scrollIntoView({ behavior: "smooth", block: "end" });
+  }
+
+  function addUserBubble(q) {
+    var d = document.createElement("div");
+    d.className = "chat-msg chat-msg-user";
+    d.innerHTML = "<p class=\"chat-who\">You</p><div class=\"chat-bubble\">" + esc(q) + "</div>";
+    log.appendChild(d);
+    emptyEl.hidden = true;
+    return d;
+  }
+
+  function addAssistantBubble() {
+    var d = document.createElement("div");
+    d.className = "chat-msg chat-msg-assistant";
+    d.innerHTML = "<p class=\"chat-who\">The book</p><div class=\"chat-bubble\"><p class=\"small chat-note\" role=\"status\"></p>" +
+      "<div class=\"chat-answer-text\"></div><div class=\"chat-sources-slot\"></div></div>";
+    log.appendChild(d);
+    return d;
+  }
+
+  function updateFirstRun() {
+    firstRun.hidden = !!engine.loaded();
+  }
+
+  /* Build the prompt: system prompt, the last few turns (questions and answers only),
+     then the current question with its retrieved passages. */
+  function buildMessages(q, passages, history) {
+    var msgs = [{ role: "system", content: PK_RAG.systemPrompt +
+      " You are in a conversation: the reader may ask follow-up questions, which refer to earlier questions and answers." }];
+    history.slice(-HISTORY_TURNS).forEach(function (t) {
+      msgs.push({ role: "user", content: t.question });
+      if (t.answer) msgs.push({ role: "assistant", content: t.answer.length > 700 ? t.answer.slice(0, 700) + " …" : t.answer });
     });
+    var lines = passages.map(function (p, i) {
+      var t = p.t;
+      if (t.length > 900) { var cut = t.lastIndexOf(" ", 900); t = t.slice(0, cut > 0 ? cut : 900) + " …"; }
+      return "[" + (i + 1) + "] " + p.pt + " — " + p.h + "\n" + t;
+    });
+    msgs.push({ role: "user", content: "Passages:\n\n" + lines.join("\n\n") + "\n\nQuestion: " + q +
+      "\n\nAnswer using only these passages, with inline citations like [1]. If the passages do not cover the question, say so plainly." });
+    return msgs;
   }
 
   function ask(q) {
     q = (q || "").trim();
     if (!q) { input.focus(); return; }
-    current.question = q;
-    var run = ++current.run;
-    results.hidden = false;
-    passagesEl.innerHTML = "<p>Searching the book…</p>";
-    ragReady.then(function () {
-      if (run !== current.run) return;
-      var passages = PK_RAG.search(q, 5);
-      current.passages = passages;
-      renderPassages(passages);
-      if (engine.loaded() && passages.length) {
-        synthesize(q, passages, run);
-      } else {
-        answerBox.hidden = false;
-        answerText.textContent = "";
-        answerNote.textContent = passages.length
-          ? "These are the passages the book offers for this question. To have a small language model write an answer from them, download and load a model below."
-          : "";
-        if (!passages.length) answerBox.hidden = true;
-      }
-      results.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  }
+    if (busy) return;
+    busy = true;
+    var prevQuestion = turns.length ? turns[turns.length - 1].question : "";
+    var history = turns.slice();
+    var tid = ++turnSeq;
+    addUserBubble(q);
+    var bubble = addAssistantBubble();
+    var note = bubble.querySelector(".chat-note");
+    var textEl = bubble.querySelector(".chat-answer-text");
+    var slot = bubble.querySelector(".chat-sources-slot");
+    note.textContent = "Searching the book…";
+    input.value = "";
+    scrollToEnd(bubble);
 
-  function synthesize(q, passages, run) {
-    answerBox.hidden = false;
-    answerText.textContent = "";
-    answerNote.textContent = "Writing an answer from the passages below…";
-    stopBtn.hidden = true;
-    var messages = PK_RAG.buildPrompt(q, passages);
-    var acc = "";
-    var t0 = performance.now();
-    engine.generate(messages, function (tok) {
-      if (run !== current.run) return;
-      acc += tok;
-      answerText.innerHTML = linkCitations(acc.replace(/<think>[\s\S]*?<\/think>/g, "").trim());
-    }).then(function (full) {
-      if (run !== current.run) return;
-      var text = (acc || full || "").replace(/<think>[\s\S]*?<\/think>/g, "").trim();
-      answerText.innerHTML = linkCitations(text);
-      var secs = ((performance.now() - t0) / 1000).toFixed(1);
-      answerNote.textContent = "Written on this device by " + modelName(engine.loaded()) + " in " + secs + " s, from the passages below. Check the cited passages: a small model can misread them.";
+    ragReady.then(function () {
+      // Follow-up questions are matched together with the previous question, so short
+      // follow-ups such as "and what about his view of change?" still find the right passages.
+      var query = prevQuestion ? q + " " + prevQuestion : q;
+      var passages = PK_RAG.search(query, 5);
+      var turn = { question: q, answer: "", passages: passages, prevQuestion: prevQuestion };
+      turns.push(turn);
+
+      if (!passages.length) {
+        note.textContent = "No passages matched this question. Try different words, or start from Start with a question.";
+        slot.innerHTML = "<p>No passages matched. Try different words, or start from <a href=\"questions.html\">Start with a question</a>.</p>";
+        busy = false;
+        return;
+      }
+
+      if (!engine.loaded()) {
+        note.textContent = "No model is loaded, so here are the passages the book offers for this question. Load a model below to get a written answer.";
+        slot.innerHTML = sourcesHtml(passages, tid, true);
+        updateFirstRun();
+        busy = false;
+        scrollToEnd(bubble);
+        return;
+      }
+
+      note.textContent = "Writing an answer from the passages of the book…";
+      stopBtn.hidden = false;
+      aborter = typeof AbortController === "function" ? new AbortController() : null;
+      var acc = "";
+      var t0 = performance.now();
+      var messages = buildMessages(q, passages, history);
+      engine.generate(messages, function (tok) {
+        acc += tok;
+        textEl.innerHTML = linkCitations(cleanAnswer(acc), tid, passages.length);
+      }, { signal: aborter ? aborter.signal : null }).then(function (full) {
+        var text = cleanAnswer(acc || full || "");
+        textEl.innerHTML = linkCitations(text, tid, passages.length);
+        turn.answer = text;
+        var secs = ((performance.now() - t0) / 1000).toFixed(1);
+        var stopped = aborter && aborter.signal.aborted;
+        note.textContent = (stopped ? "Stopped. Partly written" : "Written on this device") + " by " + modelName(engine.loaded()) + " in " + secs +
+          " s, from the passages below. Check the cited passages: a small model can misread them.";
+        slot.innerHTML = sourcesHtml(passages, tid, false);
+        if (!text) note.textContent = "The model did not write an answer. The matching passages are shown below.";
+      }, function (e) {
+        note.textContent = "The model could not write an answer (" + errText(e) + "). The matching passages are shown below.";
+        slot.innerHTML = sourcesHtml(passages, tid, true);
+      }).then(function () {
+        stopBtn.hidden = true;
+        busy = false;
+        scrollToEnd(bubble);
+      });
     }, function (e) {
-      if (run !== current.run) return;
-      answerNote.textContent = "The model could not write an answer (" + errText(e) + "). The matching passages are still shown below.";
+      note.textContent = "The passage index could not be loaded: " + e.message;
+      busy = false;
     });
   }
 
@@ -246,67 +398,119 @@
     return "the model";
   }
 
-  /* model picker */
+  function newChat() {
+    if (aborter) aborter.abort();
+    turns = [];
+    log.innerHTML = "";
+    emptyEl.hidden = false;
+    input.value = "";
+    if (history.replaceState && location.search) history.replaceState(null, "", location.pathname);
+    input.focus();
+  }
+
+  /* model picker, grouped by family */
   function renderModels() {
     var html = "";
-    MODELS.forEach(function (m, i) {
-      var size = typeof m.bytes === "number" ? fmtBytes(m.bytes) : fmtBytes(device === "wasm" ? m.bytes.wasm : m.bytes.webgpu);
-      html += "<li><label class=\"chat-model\"><input type=\"radio\" name=\"model\" value=\"" + m.key + "\"" + (i === 0 ? " checked" : "") + ">" +
-        "<span class=\"chat-model-body\"><span class=\"chat-tier\">" + esc(m.tier) + "</span> <strong>" + esc(m.name) + "</strong> <span class=\"chat-params\">" + esc(m.params) + "</span>" +
-        "<span class=\"chat-model-id\">" + esc(m.id) + " · about " + size + " download</span>" +
-        "<span class=\"chat-model-note\">" + esc(m.note) + "</span></span></label></li>";
+    var def = defaultModel();
+    FAMILIES.forEach(function (f) {
+      html += "<li class=\"chat-family\"><p class=\"chat-family-name\">" + esc(f.name) + "</p><ul class=\"chat-family-list\">";
+      f.models.forEach(function (m) {
+        html += "<li><label class=\"chat-model\"><input type=\"radio\" name=\"model\" value=\"" + m.key + "\"" + (m === def ? " checked" : "") + ">" +
+          "<span class=\"chat-model-body\">" +
+          (m.isDefault ? "<span class=\"chat-tier\">Default</span> " : "") +
+          (m.large ? "<span class=\"chat-tier chat-tier-large\">Large</span> " : "") +
+          "<strong>" + esc(m.name) + "</strong> <span class=\"chat-params\">" + esc(m.params) + "</span>" +
+          "<span class=\"chat-model-id\">" + esc(m.id) + " · " + esc(m.quant) + " · about " + fmtBytes(m.bytes) + " download</span>" +
+          "<span class=\"chat-model-note\">" + esc(m.note) + "</span>" +
+          "<span class=\"chat-model-cached\" data-cached-for=\"" + m.key + "\" hidden>Downloaded: kept in this browser</span></span></label></li>";
+      });
+      html += "</ul></li>";
     });
     modelList.innerHTML = html;
+    markCached();
+  }
+
+  /* Models downloaded earlier are remembered in this browser (localStorage), so the list can mark
+     them without loading the engine. The engine's own OPFS listing is merged in when available. */
+  var CACHE_KEY = "pk-downloaded-models";
+  function remembered() {
+    try { return JSON.parse(localStorage.getItem(CACHE_KEY) || "[]"); } catch (e) { return []; }
+  }
+  function remember(keys) {
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify(keys)); } catch (e) {}
+  }
+  function showCached(keys) {
+    Array.prototype.forEach.call(modelList.querySelectorAll("[data-cached-for]"), function (el) {
+      el.hidden = keys.indexOf(el.getAttribute("data-cached-for")) < 0;
+    });
+  }
+  function markCached() {
+    showCached(remembered());
   }
 
   function selectedModel() {
     var r = modelList.querySelector("input[name=model]:checked");
-    var key = r ? r.value : "small";
+    var key = r ? r.value : defaultModel().key;
     for (var i = 0; i < MODELS.length; i++) if (MODELS[i].key === key) return MODELS[i];
-    return MODELS[0];
+    return defaultModel();
+  }
+
+  function selectModel(key) {
+    var r = modelList.querySelector("input[value=\"" + key + "\"]");
+    if (r) r.checked = true;
   }
 
   engine.detect().then(function (d) {
     device = d;
     if (d === "webgpu") engineBadge.textContent = "WebGPU available: faster generation";
     else if (d === "native") engineBadge.textContent = "Native llama.cpp (Android app)";
-    else engineBadge.textContent = "WebGPU not available: using WebAssembly (slower)";
+    else engineBadge.textContent = "WebGPU not available: using the processor with WebAssembly (slower)";
     engineBadge.setAttribute("data-device", d);
     renderModels();
+    updateFirstRun();
   });
 
-  var files = {};
-  loadBtn.addEventListener("click", function () {
+  function loadSelected() {
     var m = selectedModel();
     loadBtn.disabled = true;
+    firstRunBtn.disabled = true;
     progressWrap.hidden = false;
     progressBar.value = 0;
     progressText.textContent = "Starting download of " + m.name + "…";
     modelState.textContent = "";
-    files = {};
     engine.load(m, function (p) {
       if (!p) return;
-      if (p.file && p.total) files[p.file] = { loaded: p.loaded || 0, total: p.total };
-      var loaded = 0, total = 0;
-      Object.keys(files).forEach(function (f) { loaded += files[f].loaded; total += files[f].total; });
-      if (total > 0) {
-        var pct = Math.min(100, Math.round(loaded / total * 100));
+      if (p.total) {
+        var pct = Math.min(100, Math.round((p.loaded || 0) / p.total * 100));
         progressBar.value = pct;
-        progressText.textContent = "Downloading " + m.name + ": " + pct + "% (" + fmtBytes(loaded) + " of " + fmtBytes(total) + ")";
+        progressText.textContent = "Downloading " + m.name + ": " + pct + "% (" + fmtBytes(p.loaded || 0) + " of " + fmtBytes(p.total) + ")";
       }
       if (p.status === "ready") progressText.textContent = "Preparing " + m.name + "…";
     }).then(function (info) {
       progressBar.value = 100;
       progressText.textContent = m.name + " is loaded.";
-      modelState.textContent = "Loaded: " + m.name + " (" + (info && info.device ? info.device : engine.device()) + "). Ask a question, or ask the current one again, to get a written answer. Models you have downloaded stay in this browser's cache, so switching back to them does not download them again.";
+      modelState.textContent = "Loaded: " + m.name + " (" + (info && info.device ? info.device : engine.device()) + "). Ask a question to get a written answer. Models you have downloaded stay in this browser, so switching back to them does not download them again, even offline.";
       loadBtn.disabled = false;
+      firstRunBtn.disabled = false;
       loadBtn.textContent = "Load selected model";
-      if (current.question && current.passages.length) synthesize(current.question, current.passages, ++current.run);
+      updateFirstRun();
+      var rem = remembered();
+      if (rem.indexOf(m.key) < 0) rem.push(m.key);
+      remember(rem);
+      markCached();
     }, function (e) {
       progressText.textContent = "The model could not be loaded: " + errText(e);
       modelState.textContent = "Passage search still works without a model.";
       loadBtn.disabled = false;
+      firstRunBtn.disabled = false;
     });
+  }
+
+  loadBtn.addEventListener("click", loadSelected);
+  firstRunBtn.addEventListener("click", function () {
+    selectModel(defaultModel().key);
+    loadSelected();
+    progressWrap.scrollIntoView({ behavior: "smooth", block: "center" });
   });
 
   clearBtn.addEventListener("click", function () {
@@ -314,21 +518,38 @@
       modelState.textContent = "Cached model files removed from this browser. The passage search still works.";
       progressWrap.hidden = true;
       loadBtn.textContent = "Download & load model";
+      remember([]);
+      updateFirstRun();
+      markCached();
     }, function (e) {
       modelState.textContent = "Could not clear the cached models: " + (e && e.message ? e.message : e);
     });
   });
 
+  /* A citation opens the sources under that answer before jumping to the passage. */
+  log.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a.chat-cite") : null;
+    if (!a) return;
+    var msg = a.closest(".chat-msg");
+    var det = msg && msg.querySelector("details.chat-sources");
+    if (det) det.open = true;
+  });
+
+  stopBtn.addEventListener("click", function () {
+    if (aborter) aborter.abort();
+    if (engine.stop) engine.stop();
+  });
+
+  newBtn.addEventListener("click", newChat);
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     ask(input.value);
-    if (history.replaceState) history.replaceState(null, "", "?ask=" + encodeURIComponent(input.value.trim()));
   });
 
   Array.prototype.forEach.call(document.querySelectorAll(".chat-sample"), function (b) {
     b.addEventListener("click", function () {
-      input.value = b.getAttribute("data-q");
-      ask(input.value);
+      ask(b.getAttribute("data-q"));
     });
   });
 
