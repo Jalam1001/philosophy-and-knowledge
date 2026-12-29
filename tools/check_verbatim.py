@@ -8,6 +8,12 @@ page's .manuscript container (plus the page title, which the build moves into th
 Figure captions and the closing footer (shown as .ms-foot) count as blocks; inline SVG figures are compared
 element for element.
 Ids added for navigation are ignored. Exits 1 on any difference.
+
+Also checks the supplied Zen landing page (manuscripts/zen-landing-page.html) against zen.html. The only allowed
+differences are the Z.07 heading change ordered by the Zen PRD ("Z.07 — Zen Masters and Texts" becomes
+"Z.07 — Zen Masters and Their Stories") and the poster, embedded as base64 in the manuscript and stored as
+img/zen/zen-poster.png (same bytes) on the page. Editorial additions inside the page (class "zen-ed") are left
+out of the comparison; the page's own CSS must be the manuscript's CSS, scoped to .zen-page.
 """
 import re, sys, pathlib
 from bs4 import BeautifulSoup
@@ -74,4 +80,68 @@ for ms, page in PAIRS:
                 print("  first difference at block", i); print("  manuscript:", x[:300]); print("  page:      ", y[:300]); break
         else:
             print("  extra blocks:", (a[len(b):] or b[len(a):])[:3])
+
+# ---- Zen landing page ----
+# The node headings sit in <summary> elements, so summaries count as blocks here.
+def zen_leaves(root):
+    out = []
+    for el in root.find_all(BLOCK + ["summary"]):
+        if el.find(BLOCK + ["summary"]):
+            continue
+        t = inner(el)
+        if t:
+            out.append(t)
+    return out
+
+import base64
+Z_OLD, Z_NEW = "Z.07 — Zen Masters and Texts", "Z.07 — Zen Masters and Their Stories"
+ms = (ROOT / "manuscripts/zen-landing-page.html").read_text(encoding="utf-8")
+src = BeautifulSoup(ms, "lxml")
+ms_style = src.find("style").get_text()
+for junk in src.find_all(["style", "title", "meta", "script"]):
+    junk.decompose()
+a = zen_leaves(src.body)
+n_old = sum(x.count(Z_OLD) for x in a)
+a = [x.replace(Z_OLD, Z_NEW) for x in a]
+out = BeautifulSoup((ROOT / "zen.html").read_text(encoding="utf-8"), "lxml")
+cont = out.select_one("main .manuscript")
+probs = []
+if cont is None:
+    probs.append("no .manuscript container on zen.html")
+else:
+    for ed in cont.select(".zen-ed"):
+        ed.decompose()
+    b = zen_leaves(cont)
+    if a != b:
+        probs.append(f"{len(a)} vs {len(b)} blocks")
+        for i, (x, y) in enumerate(zip(a, b)):
+            if x != y:
+                probs.append(f"first difference at block {i}: manuscript {x[:200]!r} page {y[:200]!r}"); break
+        else:
+            probs.append("extra blocks: " + repr((a[len(b):] or b[len(a):])[:3]))
+    if n_old != 1 or any(Z_OLD in x for x in b):
+        probs.append(f"Z.07 heading: {n_old} old headings in manuscript, old heading still on page: {any(Z_OLD in x for x in b)}")
+    img = cont.find("img")
+    m = re.search(r"data:image/png;base64,([^\"]+)", ms)
+    if img is None or not m or base64.b64decode(m.group(1)) != (ROOT / img["src"]).read_bytes():
+        probs.append("poster image differs from the embedded manuscript image")
+    page_css = " ".join(st.get_text() for st in out.find_all("style"))
+    squash = lambda t: re.sub(r"\s+", "", t)
+    for rule in ms_style.split("}"):
+        if not rule.strip():
+            continue
+        sel, _, decl = rule.partition("{")
+        sels = []
+        for one in sel.split(","):
+            one = one.strip()
+            sels.append(".zen-page *" if one == "*" else ".zen-page" if one in ("body", "main") else ".zen-page " + one)
+        want = squash(",".join(sels) + "{" + decl + "}")
+        if want not in squash(page_css):
+            probs.append("CSS rule missing or changed: " + rule.strip()[:120])
+if probs:
+    bad += 1
+    print("DIFF zen.html vs manuscripts/zen-landing-page.html: " + "; ".join(probs))
+else:
+    words = sum(len(re.sub(r"<[^>]+>", " ", x).split()) for x in a)
+    print(f"OK  zen.html: {len(a)} blocks, {words} words identical to manuscripts/zen-landing-page.html (allowed: Z.07 heading renamed to \"{Z_NEW}\", poster stored as a file with the same bytes); CSS identical")
 sys.exit(1 if bad else 0)

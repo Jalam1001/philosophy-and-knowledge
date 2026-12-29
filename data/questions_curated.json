@@ -394,6 +394,114 @@
      ]
     }
    ]
+  },
+  {
+   "id": "zen",
+   "title": "Zen: experience, mind, and inquiry",
+   "questions": [
+    {
+     "id": "zen-origins",
+     "q": "Where did Zen come from?",
+     "d": "Z.01 — Origins and Evolution on the Zen landing page, and essay 3 on Chan Buddhism and the Daoist language of China.",
+     "seeds": [
+      "c:z-01",
+      "c:zen",
+      "c:taoism",
+      "essay:reason-revelation-experience",
+      "essay:chinese-classics"
+     ],
+     "sections": [
+      [
+       "Z.01 — Origins and Evolution (Zen landing page)",
+       "zen.html#z-01"
+      ],
+      [
+       "Chan Buddhism and Daoist language (essay 3)",
+       "reason-revelation-experience.html#chan-dao"
+      ],
+      [
+       "Chinese classics map",
+       "chinese-classics.html"
+      ]
+     ]
+    },
+    {
+     "id": "zen-direct-experience",
+     "q": "Why does Zen put direct experience before explanation?",
+     "d": "The Zen landing page's 'Experience before explanation', Z.04 — Direct Experience, and the Pirsig essay on Zen and the direct realization of reality.",
+     "seeds": [
+      "c:z-04",
+      "c:zen",
+      "c:direct-experience",
+      "c:hinting",
+      "t:pirsig--robert-m"
+     ],
+     "sections": [
+      [
+       "Z.04 — Direct Experience (Zen landing page)",
+       "zen.html#z-04"
+      ],
+      [
+       "Zen Buddhism and Taoism (Pirsig essay)",
+       "robert-pirsig.html#zen-taoism"
+      ],
+      [
+       "What cannot be said, but can be hinted at (essay 3)",
+       "reason-revelation-experience.html#hinting"
+      ]
+     ]
+    },
+    {
+     "id": "zen-mind",
+     "q": "What can sitting in Zen show about the mind and the sense of self?",
+     "d": "Z.03 — Mind and Consciousness and Z.05 — Meditation and Zazen, with essay 6 on the neurologist James H. Austin and his Zen practice.",
+     "seeds": [
+      "c:z-03",
+      "c:z-05",
+      "c:absorption",
+      "t:austin--james-h",
+      "t:zen-and-the-brain"
+     ],
+     "sections": [
+      [
+       "Z.03 — Mind and Consciousness (Zen landing page)",
+       "zen.html#z-03"
+      ],
+      [
+       "Z.05 — Meditation and Zazen (Zen landing page)",
+       "zen.html#z-05"
+      ],
+      [
+       "James H. Austin: what can a neurologist learn by sitting in Zen? (essay 6)",
+       "mind-matter-life.html#austin"
+      ],
+      [
+       "Absorption and the falling away of the \"I\" (essay 6)",
+       "mind-matter-life.html#austin-absorption"
+      ]
+     ]
+    },
+    {
+     "id": "zen-koans",
+     "q": "What is a koan, and how can a story or paradox be a form of inquiry?",
+     "d": "Z.06 — Koans and Inquiry, where interactive koan experiences are planned next, and essay 1 on teaching stories.",
+     "seeds": [
+      "c:z-06",
+      "c:teaching-story",
+      "c:z-07"
+     ],
+     "sections": [
+      [
+       "Z.06 — Koans and Inquiry (Zen landing page)",
+       "zen.html#z-06"
+      ],
+      [
+       "Idries Shah and the teaching story (essay 1)",
+       "selfhood-myth-meaning.html#shah"
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

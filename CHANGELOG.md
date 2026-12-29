@@ -2,6 +2,21 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.7 (December 29, 2026)
+
+### Zen landing page (Deliverable 01)
+
+- **New page: Zen** (`zen.html`), the Zen landing page supplied by Javed Alam ("Zen: Experience, Explore, Understand"), kept as supplied. The original is saved as `manuscripts/zen-landing-page.html`, and `tools/check_verbatim.py` now checks it.
+- **Z.07 heading**: changed, as instructed, from "Z.07 — Zen Masters and Texts" to "Z.07 — Zen Masters and Their Stories". This is the only change to the supplied text. The poster image is unchanged, so it still shows the earlier label "Z.07 Zen Masters & Texts".
+- **Poster**: the embedded image (PNG, 1536 × 1024) is stored as `img/zen/zen-poster.png` with the same bytes, so the page is about 50 KB instead of 3.7 MB.
+- **Eight permanent knowledge nodes**, Z.01 Origins and Evolution, Z.02 Foundational Teachings, Z.03 Mind and Consciousness, Z.04 Direct Experience, Z.05 Meditation and Zazen, Z.06 Koans and Inquiry, Z.07 Zen Masters and Their Stories, Z.08 Zen in Everyday Life, with stable anchors `#z-01` to `#z-08` on the node cards of the landing page. A link to a node opens it. An editorial navigation list links to all eight; the numbering does not set a learning sequence.
+- **Node structure**: inside each node, an editorial framework with five parts, in this order: interactive experiences (first, as a container for future interactives; Z.06 notes that its koan experiences are the next deliverable), brief abstract, theoretical knowledge, open references, and assessment and reflection. Each part is a labelled placeholder until its content is supplied. Assessment also has a reflection prompt and a "Was this node useful to you?" choice saved only in the reader's browser.
+- **Connections**: each node lists related passages elsewhere in the monograph, marked as editorial connections or comparisons. Labelled editorial "See also" links were added to essay 3 (Chan Buddhism and Daoist language), essay 6 (Austin and Zen), the Pirsig essay (Zen Buddhism and Taoism) and the Chinese classics map.
+- **Navigation**: Zen is in the Contents menu of every page, on the home page, and in the Thinker index ("Zen (Chan)").
+- **Knowledge graph**: 293 nodes and 1,087 connections (was 282 and 1,019). New: the Zen page, a "Zen (Chan)" index entry, the Zen hub and the eight nodes, joined by 39 curated connections, each with a reason and a reference. Comparisons are marked as editorial parallels, not claims of influence.
+- **Start with a question**: a new theme, "Zen: experience, mind, and inquiry", with four editorial questions.
+- **PDF**: 305 pages (was 299), with the Zen page included.
+
 ## v0.6 (December 28, 2026)
 
 ### Start with a question

@@ -68,3 +68,7 @@ First edition, December 2026.
 ## Start with a question (v0.6, December 28, 2026)
 
 `questions.html` is an editorial addition, published in v0.6. It offers 30 curated questions grouped by theme, including the 19 question nodes of the knowledge graph, and an "Ask a question" box that runs entirely in the browser over the knowledge graph and a section index of the book (`data/questions_index.json`, built by `tools/build_questions.py`). No server or external service is used. To rebuild: `python3 build.py`, `python3 tools/build_questions.py`, `python3 build.py`.
+
+## Zen landing page (v0.7, December 29, 2026)
+
+`zen.html` is the Zen landing page supplied by Javed Alam, integrated as Deliverable 01 of the Zen section. The supplied file is saved unchanged as `manuscripts/zen-landing-page.html`. `src/zen.html` is generated from it by `python3 tools/build_zen.py`, which applies the one instructed text change (Z.07, "Zen Masters and Texts", becomes "Zen Masters and Their Stories"), stores the embedded poster as `img/zen/zen-poster.png` (same bytes), scopes the supplied CSS to the page, and adds the editorial node framework inside each of the eight nodes. `tools/check_verbatim.py` compares the result with the manuscript, allowing only those two differences. To rebuild everything: `python3 tools/build_zen.py`, `python3 build.py`, `python3 tools/build_graph.py`, `python3 tools/build_questions.py`, `python3 build.py`, `python3 pdf/build_pdf.py`.
