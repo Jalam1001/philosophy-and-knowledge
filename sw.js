@@ -3,7 +3,7 @@
    copy is fetched in the background, so updates to the site always reach readers on their next visit.
    Requests to other sites (fonts, the wllama library, model files from Hugging Face) are not
    handled here; wllama keeps downloaded GGUF models in its own OPFS storage. */
-var VERSION = "pk-shell-2026-12-28-2";
+var VERSION = "pk-shell-2026-12-28-3";
 var CORE = [
   "./", "index.html", "questions.html", "chat.html", "style.css", "listen.js", "questions.js",
   "rag.js", "chat.js", "data/rag_chunks.json", "manifest.webmanifest", "img/icon-192.png", "img/icon-512.png",

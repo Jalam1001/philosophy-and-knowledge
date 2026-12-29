@@ -1,6 +1,6 @@
 <p class="kicker">Ask the book · Editorial prototype</p>
 <h1>Ask the book (AI prototype)</h1>
-<p class="question">Ask a question in your own words. The book finds the passages that bear on it, and a small language model running on your own device can write an answer from those passages.</p>
+<p class="question">Ask a question in your own words, as in a conversation. The book finds the passages that bear on it, and a small language model running on your own device writes an answer. By default it answers from the book first and may add its own general knowledge, marked “Beyond the book”; switch to “Book only” to keep it to the passages.</p>
 
 <aside class="note editorial-banner no-listen" id="editorial-banner" aria-label="Editorial prototype">
 <p class="tag">Editorial prototype</p>
@@ -30,9 +30,41 @@
 </ul>
 </div>
 <form id="chat-form" class="chat-composer" action="chat.html" method="get">
+<div class="chat-options no-listen">
+<fieldset class="chat-opt" id="chat-mode">
+<legend>Answer from</legend>
+<label><input type="radio" name="chat-mode" value="open" checked> Book + general knowledge</label>
+<label><input type="radio" name="chat-mode" value="book"> Book only</label>
+</fieldset>
+<fieldset class="chat-opt" id="chat-style">
+<legend>Style</legend>
+<label><input type="radio" name="chat-style" value="short"> Short</label>
+<label><input type="radio" name="chat-style" value="normal" checked> Normal</label>
+<label><input type="radio" name="chat-style" value="detailed"> Detailed</label>
+<label><input type="radio" name="chat-style" value="simple"> Explain simply</label>
+</fieldset>
+<details class="chat-settings" id="chat-settings">
+<summary>Settings</summary>
+<div class="chat-settings-body">
+<fieldset class="chat-opt">
+<legend>Creativity</legend>
+<label><input type="radio" name="chat-temp" value="low" checked> Low</label>
+<label><input type="radio" name="chat-temp" value="medium"> Medium</label>
+<label><input type="radio" name="chat-temp" value="high"> High</label>
+</fieldset>
+<fieldset class="chat-opt">
+<legend>Passages used</legend>
+<label><input type="radio" name="chat-k" value="3"> 3</label>
+<label><input type="radio" name="chat-k" value="5" checked> 5</label>
+<label><input type="radio" name="chat-k" value="8"> 8</label>
+</fieldset>
+<p class="small">Your choices are remembered in this browser.</p>
+</div>
+</details>
+</div>
 <label for="chat-q">Ask in your own words</label>
 <div class="qd-ask-row">
-<input type="text" id="chat-q" name="ask" placeholder="How does water relate to strategy and wu wei?" autocomplete="off" enterkeyhint="send">
+<input type="text" id="chat-q" name="ask" placeholder="Ask a question, or say hello" autocomplete="off" enterkeyhint="send">
 <button type="submit" class="qd-go">Send</button>
 <button type="button" id="answer-stop" class="chat-secondary" hidden>Stop</button>
 </div>
@@ -41,7 +73,7 @@
 
 <section class="chat-models" aria-labelledby="chat-models-h">
 <h2 id="chat-models-h">The small language model on your device</h2>
-<p>Without a model, this page already finds and shows the passages. With a model loaded, it writes a short answer from those passages and cites them by number. The model is downloaded once and kept in your browser; you can then switch between downloaded models, or remove them to free space.</p>
+<p>Without a model, this page already finds and shows the passages. With a model loaded, it writes an answer and cites the passages it uses by number; in “Book + general knowledge” mode it may also add general knowledge of its own, shown separately under “Beyond the book”. The model is downloaded once and kept in your browser; you can then switch between downloaded models, or remove them to free space.</p>
 <p><span class="chat-badge" id="engine-badge">Checking for WebGPU…</span></p>
 <fieldset class="chat-model-fieldset">
 <legend>Choose a model</legend>
