@@ -2238,6 +2238,103 @@
     ]
    ],
    "people": []
+  },
+  {
+   "id": "zen",
+   "label": "Zen",
+   "anchor": "zen.html#zen",
+   "term": "Zen",
+   "people": [],
+   "text": "Zen (Chinese: Chan), a contemplative tradition rooted in Mahayana Buddhism. The Zen landing page sets out eight knowledge nodes, Z.01 to Z.08, to be explored in any order, action first.",
+   "sub": "Zen",
+   "aliases": [
+    "Chan",
+    "Chan Buddhism",
+    "Zen Buddhism"
+   ],
+   "hub": 1
+  },
+  {
+   "id": "z-01",
+   "label": "Z.01 — Origins and Evolution",
+   "anchor": "zen.html#z-01",
+   "term": "Origins and Evolution",
+   "people": [],
+   "text": "Zen node Z.01: the Indian Buddhist foundations, Chinese Chan, Japanese Zen and global diffusion.",
+   "sub": "Zen node",
+   "aliases": [
+    "Chan"
+   ]
+  },
+  {
+   "id": "z-02",
+   "label": "Z.02 — Foundational Teachings",
+   "anchor": "zen.html#z-02",
+   "term": "Foundational Teachings",
+   "people": [],
+   "text": "Zen node Z.02: impermanence, emptiness, non-self, attachment, nonduality and awakening.",
+   "sub": "Zen node"
+  },
+  {
+   "id": "z-03",
+   "label": "Z.03 — Mind and Consciousness",
+   "anchor": "zen.html#z-03",
+   "term": "Mind and Consciousness",
+   "people": [],
+   "text": "Zen node Z.03: awareness, attention, perception, conceptual thinking and the sense of self.",
+   "sub": "Zen node"
+  },
+  {
+   "id": "z-04",
+   "label": "Z.04 — Direct Experience",
+   "anchor": "zen.html#z-04",
+   "term": "Direct Experience",
+   "people": [],
+   "text": "Zen node Z.04: experiential understanding and the limitations of language and conceptual representation.",
+   "sub": "Zen node"
+  },
+  {
+   "id": "z-05",
+   "label": "Z.05 — Meditation and Zazen",
+   "anchor": "zen.html#z-05",
+   "term": "Meditation and Zazen",
+   "people": [],
+   "text": "Zen node Z.05: posture, breathing, attention, observation and silent sitting.",
+   "sub": "Zen node",
+   "aliases": [
+    "Zazen"
+   ]
+  },
+  {
+   "id": "z-06",
+   "label": "Z.06 — Koans and Inquiry",
+   "anchor": "zen.html#z-06",
+   "term": "Koans and Inquiry",
+   "people": [],
+   "text": "Zen node Z.06: traditional koans, paradoxes, dialogues and Zen stories.",
+   "sub": "Zen node",
+   "aliases": [
+    "Koan",
+    "Koans"
+   ]
+  },
+  {
+   "id": "z-07",
+   "label": "Z.07 — Zen Masters and Their Stories",
+   "anchor": "zen.html#z-07",
+   "term": "Zen Masters and Their Stories",
+   "people": [],
+   "text": "Zen node Z.07: influential teachers, historical traditions, original writings and interpretations.",
+   "sub": "Zen node"
+  },
+  {
+   "id": "z-08",
+   "label": "Z.08 — Zen in Everyday Life",
+   "anchor": "zen.html#z-08",
+   "term": "Zen in Everyday Life",
+   "people": [],
+   "text": "Zen node Z.08: ordinary activities, relationships, work, nature, art, poetry and creativity.",
+   "sub": "Zen node"
   }
  ],
  "relations": [
@@ -4008,6 +4105,290 @@
    "why": "Change in the I Ching is shown as the interplay of yin and yang lines.",
    "ref": "chinese-classics.html#i-ching-note",
    "l": "related to"
+  },
+  {
+   "s": "c:z-01",
+   "t": "c:zen",
+   "k": "part",
+   "why": "One of the eight permanent knowledge nodes of the Zen landing page.",
+   "ref": "zen.html#z-01"
+  },
+  {
+   "s": "c:z-02",
+   "t": "c:zen",
+   "k": "part",
+   "why": "One of the eight permanent knowledge nodes of the Zen landing page.",
+   "ref": "zen.html#z-02"
+  },
+  {
+   "s": "c:z-03",
+   "t": "c:zen",
+   "k": "part",
+   "why": "One of the eight permanent knowledge nodes of the Zen landing page.",
+   "ref": "zen.html#z-03"
+  },
+  {
+   "s": "c:z-04",
+   "t": "c:zen",
+   "k": "part",
+   "why": "One of the eight permanent knowledge nodes of the Zen landing page.",
+   "ref": "zen.html#z-04"
+  },
+  {
+   "s": "c:z-05",
+   "t": "c:zen",
+   "k": "part",
+   "why": "One of the eight permanent knowledge nodes of the Zen landing page.",
+   "ref": "zen.html#z-05"
+  },
+  {
+   "s": "c:z-06",
+   "t": "c:zen",
+   "k": "part",
+   "why": "One of the eight permanent knowledge nodes of the Zen landing page.",
+   "ref": "zen.html#z-06"
+  },
+  {
+   "s": "c:z-07",
+   "t": "c:zen",
+   "k": "part",
+   "why": "One of the eight permanent knowledge nodes of the Zen landing page.",
+   "ref": "zen.html#z-07"
+  },
+  {
+   "s": "c:z-08",
+   "t": "c:zen",
+   "k": "part",
+   "why": "One of the eight permanent knowledge nodes of the Zen landing page.",
+   "ref": "zen.html#z-08"
+  },
+  {
+   "s": "c:zen",
+   "t": "t:zen",
+   "k": "relates",
+   "why": "The Thinker index lists Zen (Chan) with the landing page, its eight nodes, and the passages on Chan and Zen elsewhere in the book.",
+   "ref": "thinkers.html#t-zen",
+   "l": "listed in the Thinker index as"
+  },
+  {
+   "s": "c:zen",
+   "t": "essay:chinese-classics",
+   "k": "relates",
+   "why": "Chan, the Chinese source of Zen, grew up in China; the Chinese classics map gathers the Tao Te Ching and the other Chinese classics of this book.",
+   "ref": "zen.html#z-01-related",
+   "l": "Chinese background"
+  },
+  {
+   "s": "t:zen-and-the-brain",
+   "t": "c:zen",
+   "k": "relates",
+   "why": "Austin's Zen and the Brain (1998), discussed in essay 6, studies Zen meditation and consciousness.",
+   "ref": "mind-matter-life.html#austin",
+   "l": "studies"
+  },
+  {
+   "s": "t:austin--james-h",
+   "t": "c:zen",
+   "k": "theme",
+   "why": "Austin began Zen practice in 1974 in Kyoto and studied meditation and consciousness in Zen and the Brain.",
+   "ref": "mind-matter-life.html#austin"
+  },
+  {
+   "s": "t:pirsig--robert-m",
+   "t": "c:zen",
+   "k": "theme",
+   "why": "Pirsig's first book, Zen and the Art of Motorcycle Maintenance (1974), carries Zen in its title; the Pirsig essay discusses Zen Buddhism and Taoism.",
+   "ref": "robert-pirsig.html#zen-taoism"
+  },
+  {
+   "s": "c:z-01",
+   "t": "essay:reason-revelation-experience",
+   "k": "relates",
+   "why": "Essay 3 describes how early Chinese translators of Buddhist texts borrowed Daoist terms and notes that Chan (Japanese: Zen) grew up later in a China shaped partly by the Laozi and the Zhuangzi.",
+   "ref": "reason-revelation-experience.html#chan-dao",
+   "l": "historical background in"
+  },
+  {
+   "s": "c:z-01",
+   "t": "c:taoism",
+   "k": "relates",
+   "why": "Chan grew up in a China whose language for emptiness, naturalness and spontaneity had been shaped partly by the Laozi and the Zhuangzi; shared vocabulary is not shared doctrine.",
+   "ref": "reason-revelation-experience.html#chan-dao",
+   "l": "historical and linguistic background"
+  },
+  {
+   "s": "c:z-01",
+   "t": "t:laozi",
+   "k": "relates",
+   "why": "Essay 3 names the Laozi among the texts that shaped the Chinese language in which Chan grew up.",
+   "ref": "reason-revelation-experience.html#chan-dao",
+   "l": "historical background"
+  },
+  {
+   "s": "c:z-01",
+   "t": "essay:chinese-classics",
+   "k": "relates",
+   "why": "The Chinese classics map gathers the Tao Te Ching and the other Chinese classics beside which Chan developed.",
+   "ref": "zen.html#z-01-related",
+   "l": "Chinese background"
+  },
+  {
+   "s": "c:z-02",
+   "t": "c:usefulness-of-emptiness",
+   "k": "parallel",
+   "why": "Editorial comparison: emptiness is named among the foundational teachings of Z.02, and chapter 11 of the Tao Te Ching treats the usefulness of emptiness; the Daoist and Buddhist ideas are not the same.",
+   "ref": "zen.html#z-02-related"
+  },
+  {
+   "s": "c:z-02",
+   "t": "c:uncarved-block",
+   "k": "parallel",
+   "why": "Editorial comparison: the uncarved block (pu), unspoiled simplicity, set beside the Zen interest in what comes before conceptual shaping.",
+   "ref": "zen.html#z-02-related"
+  },
+  {
+   "s": "c:z-03",
+   "t": "c:consciousness",
+   "k": "relates",
+   "why": "Z.03 examines awareness, attention and the sense of self; the graph node for consciousness gathers the book's discussions of awareness.",
+   "ref": "zen.html#z-03-related",
+   "l": "examines"
+  },
+  {
+   "s": "c:z-03",
+   "t": "c:absorption",
+   "k": "relates",
+   "why": "Austin's states in which attention turns inward and the physical sense of self drops away, from his study of Zen practice.",
+   "ref": "mind-matter-life.html#austin-absorption",
+   "l": "studied in Zen practice"
+  },
+  {
+   "s": "c:z-03",
+   "t": "t:austin--james-h",
+   "k": "studied",
+   "why": "Austin, a neurologist and Zen practitioner, studied meditation and consciousness.",
+   "ref": "mind-matter-life.html#austin"
+  },
+  {
+   "s": "c:z-04",
+   "t": "c:direct-experience",
+   "k": "parallel",
+   "why": "Editorial comparison: direct spiritual experience in Nasr's account of Sufism, knowing by realization rather than by gathering information, set beside direct experience in Zen.",
+   "ref": "nasr-essay.html#ne-sufism"
+  },
+  {
+   "s": "c:z-04",
+   "t": "c:hinting",
+   "k": "parallel",
+   "why": "Editorial comparison: essay 3 asks what can still be hinted at when experience outruns language, close to Z.04's question about the limitations of language.",
+   "ref": "reason-revelation-experience.html#hinting"
+  },
+  {
+   "s": "c:z-04",
+   "t": "c:dhawq",
+   "k": "parallel",
+   "why": "Editorial comparison: dhawq, knowing a state by being in it, set beside experiential understanding in Zen.",
+   "ref": "reason-revelation-experience.html#ghazali-dhawq"
+  },
+  {
+   "s": "c:z-04",
+   "t": "c:knowledge-by-presence",
+   "k": "parallel",
+   "why": "Editorial comparison: Suhrawardi's knowledge by presence, knowing by direct acquaintance rather than by representation.",
+   "ref": "suhrawardi-essay.html#sx-presence"
+  },
+  {
+   "s": "c:z-04",
+   "t": "c:map-territory",
+   "k": "parallel",
+   "why": "Editorial comparison: Korzybski's point that the map is not the territory, set beside the warning against mistaking words for what they point to.",
+   "ref": "knowledge-language-reality.html#korzybski"
+  },
+  {
+   "s": "c:z-04",
+   "t": "t:pirsig--robert-m",
+   "k": "theme",
+   "why": "The Pirsig essay says Zen has long emphasized the distinction between intellectual descriptions of reality and the direct realization of reality.",
+   "ref": "robert-pirsig.html#zen-taoism"
+  },
+  {
+   "s": "c:z-04",
+   "t": "c:tao-naming",
+   "k": "parallel",
+   "why": "Editorial comparison: the Tao that cannot be named, set beside the limitations of language and conceptual representation examined in Z.04.",
+   "ref": "reason-revelation-experience.html#laozi-naming"
+  },
+  {
+   "s": "c:z-05",
+   "t": "t:austin--james-h",
+   "k": "studied",
+   "why": "Austin practised Zen sitting and studied meditation and the brain.",
+   "ref": "mind-matter-life.html#austin"
+  },
+  {
+   "s": "c:z-05",
+   "t": "c:breath-attention",
+   "k": "parallel",
+   "why": "Editorial comparison: attention between two breaths, a contemplative technique discussed in essay 3, set beside breathing and attention in zazen.",
+   "ref": "reason-revelation-experience.html#rajneesh-breath"
+  },
+  {
+   "s": "c:z-05",
+   "t": "c:samadhi",
+   "k": "parallel",
+   "why": "Editorial comparison: samādhi, the last of Vivekananda's steps of concentration, set beside meditative absorption.",
+   "ref": "reason-revelation-experience.html#vivekananda-ladder"
+  },
+  {
+   "s": "c:z-05",
+   "t": "c:absorption",
+   "k": "relates",
+   "why": "Austin's absorption states, reported from Zen practice, in which the sense of self drops away.",
+   "ref": "mind-matter-life.html#austin-absorption",
+   "l": "studied in Zen practice"
+  },
+  {
+   "s": "c:z-06",
+   "t": "c:teaching-story",
+   "k": "parallel",
+   "why": "Editorial comparison: Idries Shah's teaching stories, which work on the listener in ways explanation does not, set beside koans and Zen stories.",
+   "ref": "selfhood-myth-meaning.html#shah"
+  },
+  {
+   "s": "c:z-07",
+   "t": "c:teaching-story",
+   "k": "parallel",
+   "why": "Editorial comparison: stories used for teaching, set beside the stories told of Zen masters.",
+   "ref": "selfhood-myth-meaning.html#shah"
+  },
+  {
+   "s": "c:z-07",
+   "t": "t:austin--james-h",
+   "k": "relates",
+   "why": "Essay 6 names Austin's Zen teachers, the Rinzai teacher Nanrei Kobori in Kyoto and Myokyo-ni in London.",
+   "ref": "mind-matter-life.html#austin",
+   "l": "teachers named in essay 6"
+  },
+  {
+   "s": "c:z-08",
+   "t": "t:pirsig--robert-m",
+   "k": "theme",
+   "why": "The Pirsig essay notes that Pirsig investigates the limits of conceptual thought through scientific reasoning and craftsmanship, without withdrawing from the material world.",
+   "ref": "robert-pirsig.html#zen-taoism"
+  },
+  {
+   "s": "c:z-08",
+   "t": "c:gumption",
+   "k": "parallel",
+   "why": "Editorial comparison: gumption, the enthusiasm that sustains a person through a difficult task, set beside attention to ordinary work.",
+   "ref": "robert-pirsig.html#gumption"
+  },
+  {
+   "s": "c:z-08",
+   "t": "c:wu-wei",
+   "k": "parallel",
+   "why": "Editorial comparison: wu wei as restraint rather than avoidance in an ordinary disagreement, set beside Zen in everyday activities.",
+   "ref": "reason-revelation-experience.html#wu-wei"
   }
  ]
 }

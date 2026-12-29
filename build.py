@@ -21,6 +21,7 @@ PROFILES = [
  ("tao-te-ching", "reason", "Chapter: The Tao Te Ching", "The Tao Te Ching (Daodejing), the Classic of the Way and Virtue, ascribed to Laozi: the legend and the manuscripts, nine main ideas, and all eighty-one chapters in Chinese with James Legge's English translation. An editorial addition."),
  ("art-of-war", "reason", "Chapter: The Art of War", "The Art of War (Sunzi bingfa), the classic of strategy ascribed to Sunzi, read as philosophy: its author and the Yinqueshan slips, seven main ideas, comparisons with the Tao Te Ching, and all thirteen chapters in Chinese with Lionel Giles's English translation. An editorial addition."),
  ("chinese-classics", "reason", "Map: Chinese classics", "A node map of the Chinese classics group: the Tao Te Ching, Nasr's Sufi commentary on it, The Art of War and the I Ching, with their authors and interpreters and the ideas that link them. An editorial addition."),
+ ("zen", "mind", "Section: Zen", "Zen: Experience, Explore, Understand. The supplied Zen landing page with eight permanent knowledge nodes, Z.01 Origins and Evolution to Z.08 Zen in Everyday Life, each with places for interactive experiences, a brief abstract, theoretical knowledge, open references, and assessment and reflection."),
 ]
 # Essays that belong to a thinker page (listed under it in the menu; pager goes back to the thinker page).
 ARTICLES = [
@@ -375,10 +376,11 @@ def main():
             readings_parts.append(f'<h2 id="r-{slug}"><a href="{slug}.html">{title}</a></h2>\n' + strip_ids(m.group(1)))
     for slug, key, title, desc in PROFILES + [a[:4] for a in ARTICLES]:
         body = (ROOT/"src"/f"{slug}.html").read_text()
-        body = wrap_essay_band(body, key)
-        body = inject_sticky_toc(body)
-        body = inject_cast(body, slug)
-        (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body, f"essay e-{key} profile"))
+        if slug != "zen":  # the Zen landing page keeps its own supplied heading and layout
+            body = wrap_essay_band(body, key)
+            body = inject_sticky_toc(body)
+            body = inject_cast(body, slug)
+        (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body, f"essay e-{key} profile" + (" zen-body" if slug == "zen" else "")))
         m = re.search(r'<!--READINGS-->(.*?)<!--/READINGS-->', body, re.S)
         if m:
             readings_parts.append(f'<h2 id="r-{slug}"><a href="{slug}.html">{title}</a></h2>\n' + strip_ids(m.group(1)))
