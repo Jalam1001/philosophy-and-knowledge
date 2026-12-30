@@ -1,0 +1,286 @@
+{
+ "references": {
+  "sep-jpzen": [
+   "Stanford Encyclopedia of Philosophy: Japanese Zen Buddhist Philosophy",
+   "https://plato.stanford.edu/entries/japanese-zen/"
+  ],
+  "sep-attention": [
+   "Stanford Encyclopedia of Philosophy: Attention",
+   "https://plato.stanford.edu/entries/attention/"
+  ],
+  "nccih": [
+   "National Center for Complementary and Integrative Health: Meditation and Mindfulness — Effectiveness and Safety",
+   "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety"
+  ],
+  "ati-anapanasati": [
+   "Access to Insight: Ānāpānasati Sutta (MN 118), Mindfulness of Breathing, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/mn/mn.118.than.html"
+  ],
+  "ati-sati": [
+   "Access to Insight: Satipaṭṭhāna Sutta (MN 10), Frames of Reference, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/mn/mn.010.than.html"
+  ],
+  "sc-mn10": [
+   "SuttaCentral: Satipaṭṭhāna Sutta (MN 10), translated by Bhikkhu Sujato",
+   "https://suttacentral.net/mn10/en/sujato"
+  ],
+  "szc-fukanzazengi": [
+   "Soto Zen: Fukanzazengi (Universal Recommendation for Zazen), by Dōgen",
+   "https://www.sotozen.com/eng/practice/sutra/pdf/01/02.pdf"
+  ]
+ },
+ "groups": [
+  {
+   "id": "posture",
+   "img": "lotus",
+   "en": "Posture",
+   "zh": "坐姿",
+   "blurb": "How to sit, on a cushion or on a chair.",
+   "items": [
+    1
+   ]
+  },
+  {
+   "id": "sitting",
+   "img": "half",
+   "en": "Sitting Practice",
+   "zh": "坐禪",
+   "blurb": "Guided zazen, natural breathing, and just sitting.",
+   "items": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "walking",
+   "img": "kinhin",
+   "en": "Walking",
+   "zh": "經行",
+   "blurb": "Walking meditation between periods of sitting.",
+   "items": [
+    5
+   ]
+  },
+  {
+   "id": "timer",
+   "img": "chair",
+   "en": "Timer",
+   "zh": "計時",
+   "blurb": "A timer for daily practice, with optional bells.",
+   "items": [
+    6
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "kind": "postures",
+   "en": "Sitting Postures",
+   "zh": "坐姿",
+   "terms": "Posture · Japanese zazen 坐禪 · Chinese 坐姿",
+   "traditional": [
+    "Traditional zazen instructions, such as Dōgen’s Fukanzazengi, describe sitting upright on a cushion, with the legs crossed, the hands resting in the lap, and the eyes half open and lowered. The back is straight but not stiff, and the body is settled and still.",
+    "Full lotus, half lotus, Burmese posture and kneeling with a bench are all used. A chair is a common alternative when sitting on the floor is difficult or painful."
+   ],
+   "science": [
+    "Research on meditation has studied attention, mood and stress more than posture itself. There is no established scientific finding that one sitting posture is best for everyone.",
+    "Comfort and safety matter: if a posture causes pain, numbness or strain, change it. People with joint, back or circulation problems may prefer a chair."
+   ],
+   "connections": [
+    [
+     "page-02.html",
+     "Guided Zazen",
+     "Settling into posture before sitting."
+    ],
+    [
+     "../../zen.html#z-05",
+     "Z.05 — Meditation and Zazen",
+     "The section on the Zen page."
+    ],
+    [
+     "../z07/story-28.html",
+     "Z.07, story 28: The Wall",
+     "Bodhidharma’s steady sitting."
+    ]
+   ],
+   "refs": [
+    "szc-fukanzazengi",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "kind": "guided",
+   "en": "Guided Zazen",
+   "zh": "引導坐禪",
+   "terms": "Zazen · Japanese 坐禪 · Chinese 坐禪",
+   "traditional": [
+    "Zazen is seated meditation in the Zen tradition. Instruction usually begins with posture, then attention to breathing, and then simply sitting, letting thoughts come and go without following them.",
+    "Guidance here is a set of short prompts that you move through yourself. It is a practice aid, not a substitute for a teacher."
+   ],
+   "science": [
+    "Studies of meditation programs report modest average benefits for some outcomes, such as anxiety, depression and pain, while results vary and study quality differs. Such findings concern particular programs and are not proof about zazen specifically."
+   ],
+   "connections": [
+    [
+     "page-01.html",
+     "Sitting Postures",
+     "The posture used in zazen."
+    ],
+    [
+     "page-03.html",
+     "Natural Breathing Awareness",
+     "Breathing without forcing it."
+    ],
+    [
+     "page-06.html",
+     "Meditation Timer",
+     "Timing a period of sitting."
+    ],
+    [
+     "../z02/teaching-12.html",
+     "Z.02, teaching 12: Ordinary Mind and Everyday Awareness",
+     "Awareness in the present activity."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen",
+    "nccih",
+    "szc-fukanzazengi"
+   ]
+  },
+  {
+   "kind": "breath",
+   "en": "Natural Breathing Awareness",
+   "zh": "自然呼吸覺知",
+   "terms": "Mindfulness of breathing · Pali ānāpānasati · Chinese 安那般那",
+   "traditional": [
+    "Early Buddhist instructions on mindfulness of breathing ask the practitioner to know a long breath as long and a short breath as short, without trying to make the breath different. Zen sitting likewise lets the breath be natural.",
+    "The breath is not controlled or deepened on purpose. Attention rests with it and returns to it when it wanders."
+   ],
+   "science": [
+    "Breathing practices that deliberately change the breath are studied separately from simply noticing natural breathing. This page is about noticing, not about breath control, and it makes no health claims."
+   ],
+   "connections": [
+    [
+     "page-02.html",
+     "Guided Zazen",
+     "Breathing as part of guided sitting."
+    ],
+    [
+     "../z04/lab-06.html",
+     "Z.04, exercise 6: Awareness of Change and Impermanence",
+     "Observing one breath."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Abreath-attention",
+     "Attention between two breaths, in the knowledge graph",
+     "Attention and breathing in this book."
+    ]
+   ],
+   "refs": [
+    "ati-anapanasati",
+    "ati-sati",
+    "sep-attention"
+   ]
+  },
+  {
+   "kind": "shikantaza",
+   "en": "Shikantaza — Just Sitting",
+   "zh": "只管打坐",
+   "terms": "Shikantaza · Japanese 只管打坐 · Chinese 只管打坐",
+   "traditional": [
+    "Shikantaza, “just sitting”, is associated especially with the Sōtō school and with Dōgen. The practitioner sits without a particular object, technique or goal, awake and present.",
+    "Thoughts are neither pursued nor pushed away. The sitting itself is the practice."
+   ],
+   "science": [
+    "Scientific studies rarely distinguish shikantaza from other forms of meditation. There is no established scientific account of what “just sitting” does, so this page presents it as a traditional practice."
+   ],
+   "connections": [
+    [
+     "page-06.html",
+     "Meditation Timer",
+     "A timed period of just sitting."
+    ],
+    [
+     "../z02/teaching-14.html",
+     "Z.02, teaching 14: The Relationship between Practice and Realization",
+     "Practice as realization, associated with Dōgen."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen",
+    "szc-fukanzazengi"
+   ]
+  },
+  {
+   "kind": "walking",
+   "en": "Walking Meditation — Kinhin",
+   "zh": "經行",
+   "terms": "Kinhin · Japanese 經行 · Chinese 經行",
+   "traditional": [
+    "Kinhin is slow walking meditation, often practised between periods of zazen. In the common Zen form the hands are held in front of the chest, and each step is small and deliberate, coordinated with the breath.",
+    "The Satipaṭṭhāna Sutta also includes knowing when one is walking."
+   ],
+   "science": [
+    "Walking meditation has been studied less than seated meditation. General findings about physical activity do not by themselves establish effects of kinhin."
+   ],
+   "connections": [
+    [
+     "page-06.html",
+     "Meditation Timer",
+     "Timing a period of walking."
+    ],
+    [
+     "page-02.html",
+     "Guided Zazen",
+     "Sitting and walking alternate in many practice schedules."
+    ],
+    [
+     "../z04/lab-03.html",
+     "Z.04, exercise 3: Sensory Awareness",
+     "Noticing the feet."
+    ]
+   ],
+   "refs": [
+    "sc-mn10",
+    "ati-sati",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "kind": "timer",
+   "en": "Meditation Timer",
+   "zh": "禪修計時器",
+   "terms": "Timer · bells · Chinese 計時 · 鐘 bell",
+   "traditional": [
+    "In Zen halls, periods of sitting are often marked by bells or wooden signals: a signal to begin, and a signal to end. Practice may be silent between them.",
+    "A timer is a convenience. The practice does not depend on it."
+   ],
+   "science": [
+    "A timer helps keep a chosen length of practice. It does not measure the quality of practice, and this page is not a clinical tool."
+   ],
+   "connections": [
+    [
+     "page-02.html",
+     "Guided Zazen",
+     "Use the timer for a guided or unguided sitting."
+    ],
+    [
+     "page-04.html",
+     "Shikantaza — Just Sitting",
+     "Just sitting for a set period."
+    ],
+    [
+     "page-05.html",
+     "Walking Meditation — Kinhin",
+     "A timed walking period."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen",
+    "nccih"
+   ]
+  }
+ ]
+}

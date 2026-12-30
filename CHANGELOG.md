@@ -2,6 +2,46 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.10 (December 30, 2026)
+
+### Z.05 Meditation and Zazen
+
+- **New daily practice environment**, `zen/z05/`: an entrance page with six pages in four groups, with four ink-sketch illustrations in light natural colours: Posture (sitting postures), Sitting Practice (guided zazen, natural breathing awareness, shikantaza), Walking (walking meditation, kinhin), and Timer.
+- **Pages** (`page-01.html` to `page-06.html`): English and traditional Chinese titles, concise instructions first, then “Traditional practice” and “Scientifically established findings” as separate sections, then connections and references.
+  - Sitting postures: full lotus, half lotus and a chair alternative, each illustrated, with notes that apply to every posture.
+  - Guided zazen: six short steps, moved through by the visitor.
+  - Natural breathing awareness: letting the breath be natural, with an optional breath counter that does not set a pace.
+  - Shikantaza, just sitting: short instructions and a link to the timer.
+  - Walking meditation, kinhin: illustrated instructions.
+  - Meditation timer: presets or any length from 1 to 180 minutes, pause and end, optional opening and closing bells generated in the browser after the visitor taps Start, a silent practice mode, and a screen wake lock where the browser supports it. The remaining time is calculated from the clock, so it stays accurate if the page is slowed or suspended. Settings are remembered on the device.
+  - “Return to Daily Practice” and the browser’s Back button return to the same place on the entrance page.
+- **References**: a consolidated index, `zen/z05/references.html`, with 7 sources.
+- **Z.05 card**: in the Interactive experiences part of Z.05 on `zen.html`, the placeholder is replaced by an editorial link, added through `tools/build_zen.py`.
+- **Knowledge graph**: 300 nodes and 1,145 connections (was 299 and 1,139). New node “Z.05 — Meditation and Zazen: daily practice environment” (`c:z05-practice`), part of Z.05, linked to the Z.04 laboratory, the Z.03 laboratory, attention between two breaths, the Z.02 teachings and the Z.07 stories.
+
+### Shared navigation
+
+- **Section entrances** Z.01 to Z.07, including the Z.06 introduction `zen/z06-koans.html`: a small bar under the footer with the previous section, the next section, “Zen home” (`zen.html`) and “Home” (the main page). Z.05 is followed by Z.06; Z.08 is not built, so Z.07 has no next section.
+- **Individual pages and reference pages** inside Z.01 to Z.05 and Z.07: previous item, next item, the section entrance and Home.
+- The bar is plain HTML and CSS (`zen/nav.css`), added by `tools/add_zen_nav.py`, which is run after the section builders. The full-screen Z.06 koan experience is unchanged. `tools/check_verbatim.py` allows exactly this addition on the Z.06 introduction and nothing else.
+
+## v0.9.2 (December 30, 2026)
+
+### Z.04 Direct Experience
+
+- **New experiential laboratory**, `zen/z04/`: an entrance page with six exercises in four groups, each group with one ink-sketch illustration in light natural colours: Listening (attentive listening), Seeing and Sensing (visual observation without labeling, sensory awareness), Observation and Silence (observation versus interpretation, experiencing silence), and Change (awareness of change and impermanence).
+- **Exercises** (`lab-01.html` to `lab-06.html`): each page has English and traditional Chinese titles, the group illustration, and the exercise first. The “Philosophical significance” and “Related scientific notes” appear only after the visitor has done the exercise, followed by an everyday example, a reflection question, connections and references.
+  - Attentive listening: one minute of listening, either to the room or to gentle sounds generated in the browser (a bell, a water drop, a breath of wind), with a tap for each sound noticed.
+  - Visual observation without labeling: 45 seconds of looking at one object without naming it.
+  - Sensory awareness: visiting seeing, hearing, touch, smell and taste, and the body.
+  - Observation versus interpretation: sorting four sentences, with feedback on each.
+  - Experiencing silence: one silent minute, with an optional tap for sounds noticed.
+  - Awareness of change and impermanence: observing one breath, a fading sound, changing light and sensations in the body.
+  - “Return to Laboratory” and the browser’s Back button return to the same place on the entrance page.
+- **References**: a consolidated index, `zen/z04/references.html`, with 14 sources, mainly the Stanford Encyclopedia of Philosophy, the Internet Encyclopedia of Philosophy, and Buddhist primary texts in translation.
+- **Z.04 card**: in the Interactive experiences part of Z.04 on `zen.html`, the placeholder is replaced by an editorial link, added through `tools/build_zen.py`.
+- **Knowledge graph**: 299 nodes and 1,139 connections (was 298 and 1,131). New node “Z.04 — Direct Experience: experiential laboratory” (`c:z04-lab`), part of Z.04, linked to the Z.03 laboratory, the Z.02 teachings, direct experience, knowledge by presence, Z.05, the Z.07 stories and attention between two breaths.
+
 ## v0.9.1 (December 30, 2026)
 
 ### Z.03 Mind and Consciousness

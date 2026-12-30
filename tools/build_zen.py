@@ -119,7 +119,13 @@ def slots(nid, code, title, prompt, links):
     L.append(f'<div role="group" class="zen-slot zen-slot-interactive" id="{nid}-interactive" aria-labelledby="{nid}-interactive-h">')
     L.append(f'<h3 id="{nid}-interactive-h"><span class="zen-slot-n">1</span> Interactive experiences</h3>')
     L.append(f'<div class="zen-interactive-container" data-interactive-slot="{code}" id="{nid}-interactive-slot">')
-    if nid == "z-03":
+    if nid == "z-04":
+        L.append('<p class="zen-exp-link"><a href="zen/z04/index.html">Direct Experience: an experiential laboratory in six exercises →</a></p>')
+        L.append('<p class="zen-why">Editorial link. Opens the laboratory written for this monograph: attentive listening, looking without labeling, sensory awareness, observation and interpretation, silence, and change. The philosophical significance of each exercise is revealed after it is done. Use the browser’s Back button to return.</p>')
+    elif nid == "z-05":
+        L.append('<p class="zen-exp-link"><a href="zen/z05/index.html">Meditation and Zazen: a daily practice environment →</a></p>')
+        L.append('<p class="zen-why">Editorial link. Opens the practice environment written for this monograph: sitting postures including a chair, guided zazen, natural breathing awareness, shikantaza, walking meditation, and a timer with optional bells and a silent mode. Use the browser’s Back button to return.</p>')
+    elif nid == "z-03":
         L.append('<p class="zen-exp-link"><a href="zen/z03/index.html">Mind and Consciousness: an interactive laboratory in six experiences →</a></p>')
         L.append('<p class="zen-why">Editorial link. Opens the laboratory written for this monograph: selective attention, optical illusions, attention switching, labeling, observing thoughts, and awareness and the sense of self. Each experience is followed by a short explanation that separates scientific findings from Zen interpretation. Use the browser’s Back button to return.</p>')
     elif nid == "z-02":
