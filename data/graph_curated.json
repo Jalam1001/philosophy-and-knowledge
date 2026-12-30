@@ -2459,6 +2459,191 @@
     "日常生活中的禪",
     "Everyday practice"
    ]
+  },
+  {
+   "id": "aw-hub",
+   "label": "The Art of War — strategy, decision and effective action",
+   "anchor": "art-of-war/index.html",
+   "term": "Art of War",
+   "people": [
+    "sunzi"
+   ],
+   "text": "The interactive Art of War section: thirteen chapter nodes, AW.01 to AW.13, with laboratories for AW.01 Laying Plans, AW.02 Waging War and AW.03 Attack by Stratagem, and connections to the Tao Te Ching, the I Ching and Zen. Editorial content.",
+   "sub": "Art of War",
+   "hub": 1,
+   "aliases": [
+    "孫子兵法",
+    "Sunzi bingfa"
+   ]
+  },
+  {
+   "id": "aw-01",
+   "label": "AW.01 — Laying Plans · 始計",
+   "anchor": "art-of-war/aw-01.html",
+   "term": "Laying Plans",
+   "people": [],
+   "text": "Art of War node AW.01, Laying Plans (始計), developed in Phase 1 with an interactive laboratory.",
+   "sub": "Art of War node",
+   "aliases": [
+    "始計",
+    "AW.01"
+   ]
+  },
+  {
+   "id": "aw-02",
+   "label": "AW.02 — Waging War · 作戰",
+   "anchor": "art-of-war/aw-02.html",
+   "term": "Waging War",
+   "people": [],
+   "text": "Art of War node AW.02, Waging War (作戰), developed in Phase 1 with an interactive laboratory.",
+   "sub": "Art of War node",
+   "aliases": [
+    "作戰",
+    "AW.02"
+   ]
+  },
+  {
+   "id": "aw-03",
+   "label": "AW.03 — Attack by Stratagem · 謀攻",
+   "anchor": "art-of-war/aw-03.html",
+   "term": "Attack by Stratagem",
+   "people": [],
+   "text": "Art of War node AW.03, Attack by Stratagem (謀攻), developed in Phase 1 with an interactive laboratory.",
+   "sub": "Art of War node",
+   "aliases": [
+    "謀攻",
+    "AW.03"
+   ]
+  },
+  {
+   "id": "aw-04",
+   "label": "AW.04 — Tactical Dispositions · 軍形",
+   "anchor": "art-of-war/index.html#aw-04",
+   "term": "Tactical Dispositions",
+   "people": [],
+   "text": "Art of War node AW.04, Tactical Dispositions (軍形). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "軍形",
+    "AW.04"
+   ]
+  },
+  {
+   "id": "aw-05",
+   "label": "AW.05 — Energy · 兵勢",
+   "anchor": "art-of-war/index.html#aw-05",
+   "term": "Energy",
+   "people": [],
+   "text": "Art of War node AW.05, Energy (兵勢). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "兵勢",
+    "AW.05"
+   ]
+  },
+  {
+   "id": "aw-06",
+   "label": "AW.06 — Weak Points and Strong · 虛實",
+   "anchor": "art-of-war/index.html#aw-06",
+   "term": "Weak Points and Strong",
+   "people": [],
+   "text": "Art of War node AW.06, Weak Points and Strong (虛實). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "虛實",
+    "AW.06"
+   ]
+  },
+  {
+   "id": "aw-07",
+   "label": "AW.07 — Maneuvering · 軍爭",
+   "anchor": "art-of-war/index.html#aw-07",
+   "term": "Maneuvering",
+   "people": [],
+   "text": "Art of War node AW.07, Maneuvering (軍爭). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "軍爭",
+    "AW.07"
+   ]
+  },
+  {
+   "id": "aw-08",
+   "label": "AW.08 — Variation in Tactics · 九變",
+   "anchor": "art-of-war/index.html#aw-08",
+   "term": "Variation in Tactics",
+   "people": [],
+   "text": "Art of War node AW.08, Variation in Tactics (九變). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "九變",
+    "AW.08"
+   ]
+  },
+  {
+   "id": "aw-09",
+   "label": "AW.09 — The Army on the March · 行軍",
+   "anchor": "art-of-war/index.html#aw-09",
+   "term": "The Army on the March",
+   "people": [],
+   "text": "Art of War node AW.09, The Army on the March (行軍). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "行軍",
+    "AW.09"
+   ]
+  },
+  {
+   "id": "aw-10",
+   "label": "AW.10 — Terrain · 地形",
+   "anchor": "art-of-war/index.html#aw-10",
+   "term": "Terrain",
+   "people": [],
+   "text": "Art of War node AW.10, Terrain (地形). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "地形",
+    "AW.10"
+   ]
+  },
+  {
+   "id": "aw-11",
+   "label": "AW.11 — The Nine Situations · 九地",
+   "anchor": "art-of-war/index.html#aw-11",
+   "term": "The Nine Situations",
+   "people": [],
+   "text": "Art of War node AW.11, The Nine Situations (九地). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "九地",
+    "AW.11"
+   ]
+  },
+  {
+   "id": "aw-12",
+   "label": "AW.12 — Attack by Fire · 火攻",
+   "anchor": "art-of-war/index.html#aw-12",
+   "term": "Attack by Fire",
+   "people": [],
+   "text": "Art of War node AW.12, Attack by Fire (火攻). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "火攻",
+    "AW.12"
+   ]
+  },
+  {
+   "id": "aw-13",
+   "label": "AW.13 — The Use of Spies · 用間",
+   "anchor": "art-of-war/index.html#aw-13",
+   "term": "The Use of Spies",
+   "people": [],
+   "text": "Art of War node AW.13, The Use of Spies (用間). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "sub": "Art of War node",
+   "aliases": [
+    "用間",
+    "AW.13"
+   ]
   }
  ],
  "relations": [
@@ -4999,6 +5184,217 @@
    "k": "relates",
    "why": "The topics link to Z.07 stories such as The Empty Cup, The Rice Mill, The Silent Temple and The Present Moment.",
    "ref": "zen/z08/topic-02.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-hub",
+   "t": "t:art-of-war",
+   "k": "relates",
+   "why": "The interactive section develops the earlier Art of War chapter without replacing it.",
+   "ref": "art-of-war.html",
+   "l": "develops"
+  },
+  {
+   "s": "c:aw-hub",
+   "t": "t:tao-te-ching",
+   "k": "relates",
+   "why": "The landing page connects The Art of War with the Tao Te Ching: strategic restraint, yielding and knowing when to stop.",
+   "ref": "art-of-war/index.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-hub",
+   "t": "t:i-ching",
+   "k": "relates",
+   "why": "The landing page connects The Art of War with the I Ching: change, uncertainty and possibilities.",
+   "ref": "art-of-war/index.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-hub",
+   "t": "c:zen",
+   "k": "relates",
+   "why": "The landing page connects The Art of War with Zen: awareness, attention and disciplined action.",
+   "ref": "art-of-war/index.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-hub",
+   "t": "c:change-yi",
+   "k": "relates",
+   "why": "Strategy depends on adapting to changing circumstances, the theme of change in the I Ching.",
+   "ref": "art-of-war/index.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-01",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.01 Laying Plans is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-01"
+  },
+  {
+   "s": "c:aw-02",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.02 Waging War is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-02"
+  },
+  {
+   "s": "c:aw-03",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.03 Attack by Stratagem is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-03"
+  },
+  {
+   "s": "c:aw-04",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.04 Tactical Dispositions is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-04"
+  },
+  {
+   "s": "c:aw-05",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.05 Energy is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-05"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.06 Weak Points and Strong is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-06"
+  },
+  {
+   "s": "c:aw-07",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.07 Maneuvering is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-07"
+  },
+  {
+   "s": "c:aw-08",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.08 Variation in Tactics is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-08"
+  },
+  {
+   "s": "c:aw-09",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.09 The Army on the March is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-09"
+  },
+  {
+   "s": "c:aw-10",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.10 Terrain is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-10"
+  },
+  {
+   "s": "c:aw-11",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.11 The Nine Situations is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-11"
+  },
+  {
+   "s": "c:aw-12",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.12 Attack by Fire is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-12"
+  },
+  {
+   "s": "c:aw-13",
+   "t": "c:aw-hub",
+   "k": "part",
+   "why": "AW.13 The Use of Spies is one of the thirteen chapter nodes of the Art of War section.",
+   "ref": "art-of-war/index.html#aw-13"
+  },
+  {
+   "s": "c:aw-01",
+   "t": "c:yin-yang",
+   "k": "relates",
+   "why": "Chapter 1 counts yin and yang among the factors of Heaven, used in assessing conditions before action.",
+   "ref": "art-of-war/aw-01.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-01",
+   "t": "c:knowing-when-to-stop",
+   "k": "relates",
+   "why": "Laying plans includes judging whether the conditions favour action, beside the Tao Te Ching theme of knowing when to stop.",
+   "ref": "art-of-war/aw-01.html",
+   "l": "compared with"
+  },
+  {
+   "s": "c:aw-02",
+   "t": "c:knowing-when-to-stop",
+   "k": "relates",
+   "why": "The resource lab asks when continuing a costly course is no longer worth it, beside knowing when to stop.",
+   "ref": "art-of-war/aw-02.html",
+   "l": "compared with"
+  },
+  {
+   "s": "c:aw-02",
+   "t": "c:z08-life",
+   "k": "relates",
+   "why": "The resource chapter links to simplicity and nonattachment in Z.08, as a comparison about not holding on to what has already been spent.",
+   "ref": "art-of-war/aw-02.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-03",
+   "t": "c:wu-wei",
+   "k": "compared",
+   "why": "Winning without fighting is set beside wu wei, acting without forcing. An editorial comparison, not a claim of influence.",
+   "ref": "art-of-war/aw-03.html",
+   "l": "compared with"
+  },
+  {
+   "s": "c:aw-03",
+   "t": "c:yielding",
+   "k": "relates",
+   "why": "Avoiding destructive confrontation is set beside yielding, already compared in the earlier Art of War chapter.",
+   "ref": "art-of-war/aw-03.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-05",
+   "t": "c:shi",
+   "k": "relates",
+   "why": "AW.05 Energy is chapter 5, Bing shi, the chapter on strategic configuration.",
+   "ref": "art-of-war/index.html#aw-05",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:usefulness-of-emptiness",
+   "k": "compared",
+   "why": "AW.06 Weak Points and Strong is chapter 6, which sets the empty against the full, compared with emptiness in the Tao Te Ching.",
+   "ref": "art-of-war/index.html#aw-06",
+   "l": "compared with"
+  },
+  {
+   "s": "c:zen",
+   "t": "c:aw-hub",
+   "k": "relates",
+   "why": "The Zen landing page links to the interactive Art of War section as awareness and disciplined action.",
+   "ref": "zen.html",
+   "l": "linked to"
+  },
+  {
+   "s": "t:tao-te-ching",
+   "t": "c:aw-hub",
+   "k": "relates",
+   "why": "The Tao Te Ching chapter links to the interactive Art of War section on restraint, yielding and knowing when to stop.",
+   "ref": "tao-te-ching.html",
    "l": "linked to"
   }
  ]

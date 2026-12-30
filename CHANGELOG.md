@@ -2,6 +2,18 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v1.1 (December 30, 2026)
+
+### The Art of War, Phase 1
+
+- **New section**, `art-of-war/`: a landing page with a historical illustration, a short introduction, and thirteen chapter nodes, AW.01 to AW.13, using the chapter titles of the project plan. AW.01 to AW.03 are developed. AW.04 to AW.13 are registered and open the matching chapter in the earlier `art-of-war.html`.
+- **AW.01 Laying Plans**: a strategic-planning laboratory with the five factors, the seven considerations compared with an alternative, four civilian scenarios, and a weighted comparison of up to three options.
+- **AW.02 Waging War**: a resource laboratory with sliders for budget, monthly cost, months and growth of cost, a chart of cumulative cost, diminishing returns, and opportunity cost and sunk cost.
+- **AW.03 Attack by Stratagem**: a negotiation laboratory with repeated cooperation and competition, interests and positions, and four ways of dealing with a disagreement.
+- Each developed chapter gives an abstract, the laboratory first, the Chinese text and Lionel Giles’s 1910 translation in collapsible sections, an interpretation that separates the original military context from a modern civilian reading, modern applications, connections and references.
+- Six illustrations. The earlier `art-of-war.html` and `chinese-classics.html` keep their addresses, and editorial links connect them, the home page, the Tao Te Ching and Zen with the new section.
+- **Knowledge graph**: 315 nodes and 1,181 connections (was 301 and 1,152). New hub and nodes AW.01 to AW.13.
+
 ## v1.0 (December 30, 2026)
 
 ### Z.08 Zen in Everyday Life
