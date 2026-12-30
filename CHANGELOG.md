@@ -2,6 +2,15 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v1.2.1 (December 30, 2026)
+
+### The Art of War: one entry page
+
+- **One entry**: the illustrated page `art-of-war/index.html` is the entry page for The Art of War. The site menu on every page, the home page, the readings page, the Chinese classics map and its list, the thinker index, the Tao Te Ching pages and Zen now link there, under the name "The Art of War". The home page, which listed it twice, now has one entry.
+- **Full text**: `art-of-war.html` stays at its address with all its anchors, and is presented as the full text of the same work. The illustrated page has a "Read the full text (Chinese and English)" button, and the full text page has a prominent link at the top back to `art-of-war/index.html`. Wording that suggested two versions ("earlier chapter", "interactive section") is removed.
+- **Knowledge graph**: all node IDs are kept. The work node for The Art of War now opens `art-of-war/index.html`. The node for `art-of-war.html` is labelled "The Art of War: full text (Chinese and English)".
+- Deep links to particular sections of the full text are unchanged.
+
 ## v1.2 (December 30, 2026)
 
 ### The Art of War, AW.04 to AW.06
