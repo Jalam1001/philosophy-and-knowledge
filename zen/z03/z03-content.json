@@ -1,0 +1,372 @@
+{
+ "references": {
+  "sep-attention": [
+   "Stanford Encyclopedia of Philosophy: Attention",
+   "https://plato.stanford.edu/entries/attention/"
+  ],
+  "sep-perception": [
+   "Stanford Encyclopedia of Philosophy: The Problem of Perception",
+   "https://plato.stanford.edu/entries/perception-problem/"
+  ],
+  "sep-consciousness": [
+   "Stanford Encyclopedia of Philosophy: Consciousness",
+   "https://plato.stanford.edu/entries/consciousness/"
+  ],
+  "sep-selfcon": [
+   "Stanford Encyclopedia of Philosophy: Self-Consciousness",
+   "https://plato.stanford.edu/entries/self-consciousness/"
+  ],
+  "sep-concepts": [
+   "Stanford Encyclopedia of Philosophy: Concepts",
+   "https://plato.stanford.edu/entries/concepts/"
+  ],
+  "sep-neuro": [
+   "Stanford Encyclopedia of Philosophy: The Neuroscience of Consciousness",
+   "https://plato.stanford.edu/entries/consciousness-neuroscience/"
+  ],
+  "iep-con": [
+   "Internet Encyclopedia of Philosophy: Consciousness",
+   "https://iep.utm.edu/consciousness/"
+  ],
+  "iep-selfcon": [
+   "Internet Encyclopedia of Philosophy: Self-Consciousness",
+   "https://iep.utm.edu/self-con/"
+  ],
+  "bach-ml": [
+   "Michael Bach, Optical Illusions & Visual Phenomena: Müller-Lyer illusion",
+   "https://michaelbach.de/ot/sze-muelue/index.html"
+  ],
+  "bach-necker": [
+   "Michael Bach, Optical Illusions & Visual Phenomena: Necker cube",
+   "https://michaelbach.de/ot/sze-Necker/index.html"
+  ],
+  "bach-kanizsa": [
+   "Michael Bach, Optical Illusions & Visual Phenomena: Kanizsa’s triangle",
+   "https://michaelbach.de/ot/cog-Kanizsa/index.html"
+  ],
+  "sps-stroop": [
+   "Simply Psychology: Stroop Effect (secondary overview)",
+   "https://www.simplypsychology.org/stroop-effect.html"
+  ],
+  "wp-switch": [
+   "Wikipedia: Task switching (psychology) (general reference)",
+   "https://en.wikipedia.org/wiki/Task_switching_(psychology)"
+  ],
+  "wp-wander": [
+   "Wikipedia: Mind-wandering (general reference)",
+   "https://en.wikipedia.org/wiki/Mind-wandering"
+  ],
+  "ati-sati": [
+   "Access to Insight: Satipaṭṭhāna Sutta (MN 10), Frames of Reference, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/mn/mn.010.than.html"
+  ],
+  "sc-mn10": [
+   "SuttaCentral: Satipaṭṭhāna Sutta (MN 10), translated by Bhikkhu Sujato",
+   "https://suttacentral.net/mn10/en/sujato"
+  ],
+  "sc-anatta": [
+   "SuttaCentral: Anattalakkhaṇa Sutta (SN 22.59), translated by Bhikkhu Sujato",
+   "https://suttacentral.net/sn22.59/en/sujato"
+  ],
+  "sep-chan": [
+   "Stanford Encyclopedia of Philosophy: Chan Buddhism",
+   "https://plato.stanford.edu/entries/buddhism-chan/"
+  ],
+  "sep-jpzen": [
+   "Stanford Encyclopedia of Philosophy: Japanese Zen Buddhist Philosophy",
+   "https://plato.stanford.edu/entries/japanese-zen/"
+  ]
+ },
+ "groups": [
+  {
+   "id": "attention",
+   "img": "attention",
+   "en": "Attention and Perception",
+   "zh": "注意與知覺",
+   "blurb": "What the mind selects, and how seeing is constructed.",
+   "items": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "switching",
+   "img": "switching",
+   "en": "Switching and Labeling",
+   "zh": "轉換與標籤",
+   "blurb": "Moving between tasks, and putting names on experience.",
+   "items": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "thoughts",
+   "img": "thoughts",
+   "en": "Thoughts Arising",
+   "zh": "念頭生起",
+   "blurb": "Watching thoughts as they come and go.",
+   "items": [
+    5
+   ]
+  },
+  {
+   "id": "self",
+   "img": "self",
+   "en": "Awareness and the Self",
+   "zh": "覺知與自我",
+   "blurb": "Who, if anyone, is aware?",
+   "items": [
+    6
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "en": "Selective Attention",
+   "zh": "選擇性注意",
+   "terms": "Selective attention · Chinese 選擇性注意",
+   "science": [
+    "Attention selects some information for further processing and leaves other information aside. A well-known demonstration is the Stroop effect: people are slower, and often make more errors, when they name the ink colour of a colour word printed in a different colour, because reading the word is hard to suppress.",
+    "In this short demo the number of trials is small and conditions vary from person to person, so your own times are only an illustration, not a measurement."
+   ],
+   "zen": [
+    "Zen practice often trains sustained, undistracted attention, and also notices how readily the mind is pulled by habit, such as the habit of reading. Watching that pull directly is itself a form of observation.",
+    "This is an interpretation of practice, not a scientific finding."
+   ],
+   "example": "In a noisy room you can follow one conversation, yet your name spoken across the room may still catch your attention.",
+   "reflect": "What usually pulls your attention away when you try to focus on one thing?",
+   "connections": [
+    [
+     "../../zen.html#z-05",
+     "Z.05 — Meditation and Zazen",
+     "Attention is central to sitting practice."
+    ],
+    [
+     "../z02/teaching-12.html",
+     "Z.02, teaching 12: Ordinary Mind and Everyday Awareness",
+     "Everyday attention."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Abreath-attention",
+     "Attention between two breaths, in the knowledge graph",
+     "Attention in contemplative practice."
+    ],
+    [
+     "lab-03.html",
+     "Experience 3: Attention Switching",
+     "Moving attention from one task to another."
+    ]
+   ],
+   "refs": [
+    "sep-attention",
+    "sps-stroop"
+   ]
+  },
+  {
+   "en": "Visual Perception and Optical Illusions",
+   "zh": "視覺與錯覺",
+   "terms": "Perception · Chinese 知覺 · 錯覺 illusion",
+   "science": [
+    "Perception is not a simple copy of the world. The visual system uses context and expectations, and illusions show this clearly. In the Müller-Lyer illusion two lines of equal length look unequal because of the arrowheads at their ends; the Stanford Encyclopedia notes that the illusion can persist even when one knows the lines are the same length.",
+    "The Necker cube is an ambiguous figure that can be seen in two orientations, and Kanizsa figures produce illusory contours: edges that are seen where no line is drawn."
+   ],
+   "zen": [
+    "Zen and Buddhist reflection often point out that what we take as simply “given” is shaped by the mind. Illusions offer a small, direct way to notice this.",
+    "This comparison is philosophical; it does not explain how the visual system works."
+   ],
+   "example": "A straight stick partly under water looks bent, yet we know it is straight.",
+   "reflect": "Where else do you trust an impression that might be shaped by context or expectation?",
+   "connections": [
+    [
+     "../z02/teaching-08.html",
+     "Z.02, teaching 8: Suchness — Tathatā",
+     "Seeing things as they are, apart from labels."
+    ],
+    [
+     "../z02/teaching-01.html",
+     "Z.02, teaching 1: Direct Experience beyond Conceptual Knowledge",
+     "Direct seeing and conceptual overlay."
+    ],
+    [
+     "../z07/story-05.html",
+     "Z.07, story 5: The Wind and the Flag",
+     "What moves: the flag, the wind, or the mind?"
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Aconsciousness",
+     "Consciousness, in the knowledge graph",
+     "Perception and awareness in this book."
+    ]
+   ],
+   "refs": [
+    "sep-perception",
+    "bach-ml",
+    "bach-necker",
+    "bach-kanizsa"
+   ]
+  },
+  {
+   "en": "Attention Switching",
+   "zh": "注意轉換",
+   "terms": "Task switching · Chinese 注意轉換",
+   "science": [
+    "When people switch between two tasks, responses on a switch trial are usually slower and more error-prone than on a trial that repeats the same task. This difference is called the switch cost. It suggests that changing the current task takes time and control.",
+    "A few trials on a phone give only a rough impression of this effect."
+   ],
+   "zen": [
+    "Everyday life constantly asks the mind to change tasks. Zen practice values doing one thing completely, and also the ability to let go of one activity and enter the next without carrying the previous one along."
+   ],
+   "example": "Switching from writing an email to answering a question, you may need a moment to reorient.",
+   "reflect": "When you move from one activity to another, what of the previous one stays with you?",
+   "connections": [
+    [
+     "../z07/story-04.html",
+     "Z.07, story 4: The Two Monks",
+     "Carrying something in the mind after it is over."
+    ],
+    [
+     "lab-01.html",
+     "Experience 1: Selective Attention",
+     "Selecting one stream of information."
+    ],
+    [
+     "../z02/teaching-07.html",
+     "Z.02, teaching 7: Nonattachment",
+     "Letting go rather than holding on."
+    ]
+   ],
+   "refs": [
+    "wp-switch",
+    "sep-attention"
+   ]
+  },
+  {
+   "en": "Conceptual Thinking and Mental Labeling",
+   "zh": "概念思維與心理標籤",
+   "terms": "Concepts · Chinese 概念 · 標籤 label",
+   "science": [
+    "Concepts are the mental representations that let us classify things, draw inferences and use words. Labeling helps us recognise and communicate, but a label also groups different things together and leaves out details.",
+    "Philosophers and cognitive scientists debate how concepts are structured; this page does not settle that debate."
+   ],
+   "zen": [
+    "Zen teachings often warn that names and concepts can be mistaken for the things themselves. The invitation is not to abandon words, but to see labeling as an activity of the mind."
+   ],
+   "example": "Calling a landscape “beautiful” or “dull” can change what you notice in it.",
+   "reflect": "Think of a label you often apply to yourself or others. What does it leave out?",
+   "connections": [
+    [
+     "../z02/teaching-01.html",
+     "Z.02, teaching 1: Direct Experience beyond Conceptual Knowledge",
+     "Experience before and beyond concepts."
+    ],
+    [
+     "../z02/teaching-08.html",
+     "Z.02, teaching 8: Suchness — Tathatā",
+     "Things as they are, before labels."
+    ],
+    [
+     "../z06-koan-experience.html",
+     "Z.06 — The 48 koans",
+     "Koans often interrupt habitual thinking."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Atao-naming",
+     "The Tao and what cannot be named, in the knowledge graph",
+     "Limits of naming, in the Tao Te Ching."
+    ]
+   ],
+   "refs": [
+    "sep-concepts",
+    "sep-chan"
+   ]
+  },
+  {
+   "en": "Observation of Spontaneous Thoughts",
+   "zh": "觀察自然生起的念頭",
+   "terms": "Mind-wandering · Chinese 念頭 · 妄念 wandering thoughts",
+   "science": [
+    "Thoughts often arise without being deliberately chosen, and attention can drift away from a task. Researchers call much of this mind-wandering. The Stanford Encyclopedia discusses mind-wandering as attention that is attentive but unguided.",
+    "Counting thoughts by tapping is a personal observation. People differ in how readily they notice thoughts, so the count is not a measure of ability."
+   ],
+   "zen": [
+    "In Zen sitting, thoughts are often described as arising and passing like clouds. The practice is usually not to fight them, but to notice them and return to the present.",
+    "Early Buddhist mindfulness instructions likewise include knowing the mind and its states as they are."
+   ],
+   "example": "While reading, you may suddenly notice that you have been thinking about something else for a while.",
+   "reflect": "What kinds of thoughts came up most often: plans, memories, comments, worries?",
+   "connections": [
+    [
+     "../../zen.html#z-05",
+     "Z.05 — Meditation and Zazen",
+     "Noticing thoughts in sitting practice."
+    ],
+    [
+     "../z07/story-28.html",
+     "Z.07, story 28: The Wall",
+     "Bodhidharma’s steady sitting."
+    ],
+    [
+     "../z02/teaching-12.html",
+     "Z.02, teaching 12: Ordinary Mind and Everyday Awareness",
+     "Awareness in the present activity."
+    ],
+    [
+     "lab-06.html",
+     "Experience 6: Awareness and the Sense of Self",
+     "Who notices the thoughts?"
+    ]
+   ],
+   "refs": [
+    "sep-attention",
+    "wp-wander",
+    "ati-sati",
+    "sc-mn10"
+   ]
+  },
+  {
+   "en": "Awareness and the Sense of Self",
+   "zh": "覺知與自我感",
+   "terms": "Self-consciousness · Chinese 覺知 · 自我 self",
+   "science": [
+    "Self-consciousness is awareness of oneself as oneself. Philosophers distinguish several kinds, such as awareness of one’s body, one’s thoughts, or oneself as a subject of experience. How the sense of self arises, and whether it corresponds to a single entity, is debated.",
+    "Neuroscience studies correlates of self-related processing, but there is no agreed scientific account of the self."
+   ],
+   "zen": [
+    "Buddhist teaching analyses the person into changing constituents and finds no permanent, independent self among them. Zen practice often turns attention back on the one who is aware, as in the question of one’s original face.",
+    "These are philosophical and religious interpretations, distinct from scientific findings."
+   ],
+   "example": "In a dream you may feel yourself to be someone, and on waking that self dissolves.",
+   "reflect": "When you looked for the one who is aware, what did you find: a thing, a feeling, or just the experiences themselves?",
+   "connections": [
+    [
+     "../z02/teaching-05.html",
+     "Z.02, teaching 5: Non-self — Anātman",
+     "The Buddhist teaching of non-self."
+    ],
+    [
+     "../z07/story-29.html",
+     "Z.07, story 29: Studying the Self",
+     "Dōgen on studying and forgetting the self."
+    ],
+    [
+     "../z06-koan-experience.html",
+     "Z.06 — The 48 koans",
+     "Koans that ask who is acting or asking."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Athree-forms",
+     "Three forms of consciousness, in the knowledge graph",
+     "Consciousness as discussed in this book."
+    ]
+   ],
+   "refs": [
+    "sep-selfcon",
+    "iep-selfcon",
+    "sep-consciousness",
+    "sc-anatta",
+    "sep-jpzen"
+   ]
+  }
+ ]
+}
