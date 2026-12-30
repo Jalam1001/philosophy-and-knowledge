@@ -1,0 +1,152 @@
+
+@font-face{font-family:"Source Serif Pro";src:url("fonts/SourceSerifPro-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Serif Pro";src:url("fonts/SourceSerifPro-Semibold.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Source Serif Pro";src:url("fonts/SourceSerifPro-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Source Serif Pro";src:url("fonts/SourceSerifPro-It.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url("fonts/PlayfairDisplay-Italic-VariableFont_wght.ttf") format("truetype");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Noto Serif TC Z07";src:url("fonts/noto-serif-tc-z07.woff2") format("woff2");font-weight:200 900;font-display:swap}
+:root{
+  --paper:#f2e6cd; --panel:#f7efdc; --panel2:#fbf6ea; --ink:#2a221b; --ink2:#4d4134;
+  --red:#8e1f1a; --red2:#a3261f; --reddeep:#6e1612; --frame:#b08a55; --frame2:#c9a977; --rule:#d9c39c;
+  --pill:#f4ead3; --pillline:#dcc7a2;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font-family:"Source Serif Pro","Noto Serif TC Z07",Georgia,"Noto Serif TC",serif;font-size:20px;line-height:1.7;
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(ellipse at 20% 10%,rgba(255,250,235,.55),transparent 55%),
+    radial-gradient(ellipse at 85% 90%,rgba(150,110,60,.10),transparent 60%),
+    radial-gradient(rgba(120,90,50,.055) 1px,transparent 1.2px);
+  background-size:auto,auto,7px 7px;
+  overflow-x:hidden}
+a{color:var(--red);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.zh,.zh-title,.t-zh,.seal,.zh-block,.side-title .zh{font-family:"Noto Serif TC Z07","Noto Serif TC",serif}
+
+/* edge decorations */
+.deco{position:absolute;pointer-events:none;user-select:none;z-index:0;mix-blend-mode:multiply}
+.deco-maple{top:0;left:0;width:230px}
+.deco-mountains{top:0;right:0;width:330px}
+.deco-bamboo{left:0;bottom:0;width:210px;position:fixed}
+.page{position:relative;z-index:1}
+
+/* header */
+.mast{position:relative;text-align:center;padding:26px 16px 10px;max-width:1180px;margin:0 auto}
+.mast-row{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:nowrap}
+.enso{width:74px;height:74px;flex:0 0 auto;opacity:.92}
+.mast h1{margin:0;min-width:0;font-family:"Playfair Display","Source Serif Pro",Georgia,serif;font-style:italic;font-weight:700;color:var(--red);font-size:50px;line-height:1.08;letter-spacing:-.005em;text-shadow:0 1px 0 rgba(255,250,240,.6)}
+.zh-line{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:4px}
+.zh-title{font-size:34px;color:#1f1a15;font-weight:600;letter-spacing:.18em;margin:0;line-height:1.3}
+.seal{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;background:var(--red2);color:#f8ecd2;font-size:28px;font-weight:700;border-radius:5px;line-height:1;
+  box-shadow:inset 0 0 0 2px rgba(248,236,210,.75), inset 0 0 0 3.5px var(--red2), 0 1px 2px rgba(80,20,10,.35);transform:rotate(-2deg)}
+.subtitle{margin:8px auto 0;font-size:20px;font-style:italic;color:#2f2820;max-width:760px;line-height:1.5}
+.crumb{font-size:16px;color:var(--ink2);margin:0 0 2px;letter-spacing:.03em}
+.crumb a{color:var(--red)}
+
+/* framed panel */
+.frame{position:relative;max-width:1180px;margin:14px auto 40px;padding:10px;border-radius:14px;
+  background:linear-gradient(180deg,#f4e8cf,#efe0c2);
+  border:2px solid var(--frame);
+  box-shadow:0 0 0 4px rgba(247,239,220,.9),0 0 0 5px var(--frame2),0 8px 24px rgba(90,60,20,.14), inset 0 0 30px rgba(160,120,60,.10)}
+.panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--frame2);border-radius:8px;padding:22px}
+
+/* TOC */
+.toc-intro{margin:0 0 14px;font-size:20px;color:var(--ink2)}
+.toc-intro .zh{display:block;font-size:20px}
+.mocknote{font-size:16px;line-height:1.5;color:var(--ink2);border-left:3px solid var(--red);padding:3px 0 3px 12px;margin:10px 0 16px;font-style:italic}
+ol.toc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:10px}
+.entry{display:flex;align-items:center;gap:14px;min-height:84px;padding:8px 14px 8px 8px;border-radius:14px;background:var(--pill);border:1px solid var(--pillline);color:var(--ink);box-shadow:0 1px 0 rgba(255,255,255,.6) inset}
+a.entry{background:linear-gradient(180deg,#fbf4e4,#f3e6cb)}
+a.entry:active{background:#ecd9b6}
+.thumb{flex:0 0 96px;width:96px;height:72px;object-fit:cover;border-radius:9px;border:1px solid var(--pillline);background:var(--paper);display:block}
+.meta{flex:1 1 auto;min-width:0}
+.num{font-weight:700;color:var(--red);margin-right:6px}
+.t-en{font-size:23px;line-height:1.25;font-weight:600;display:block}
+.t-zh{font-size:21px;line-height:1.45;color:var(--red2);display:block;letter-spacing:.06em}
+.master{font-size:17px;line-height:1.4;color:var(--ink2);display:block;font-style:italic}
+.chev{flex:0 0 auto;color:var(--red);font-size:30px;line-height:1;padding:0 4px}
+
+/* story layout */
+.layout{display:block}
+.side{display:none}
+.story-title{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin:0 0 14px}
+.story-title h2{margin:0;color:var(--red);font-weight:700;font-size:36px;line-height:1.15}
+.brush{position:relative;display:inline-block;padding:2px 22px;isolation:isolate}
+.brush::before{content:"";position:absolute;inset:-6px -10px;background:url("img/deco-brush.webp") center/100% 100% no-repeat;z-index:-1;opacity:.95}
+.brush .ct{font-family:"Noto Serif TC Z07",serif;font-size:28px;font-weight:600;color:#1f1a15;letter-spacing:.12em;white-space:nowrap}
+.story-master{margin:-6px 0 14px;font-size:19px;color:var(--ink2)}
+.story-master b{color:var(--ink);font-weight:600}
+.story-grid{display:grid;grid-template-columns:1fr;gap:18px}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:6px;border:1px solid var(--frame2);box-shadow:0 2px 8px rgba(80,50,20,.12)}
+.lang{font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:600;margin:0 0 4px}
+p.en{font-size:22px;line-height:1.7;margin:0 0 18px}
+.zh-box{position:relative;border:1.5px solid #c8a36a;border-radius:8px;background:rgba(253,248,236,.75);padding:22px 18px 16px;margin-top:6px}
+.zh-box::before{content:"";position:absolute;left:18px;right:18px;top:11px;border-top:1.5px solid var(--red2);opacity:.85}
+.zh-block{font-size:21px;line-height:1.9;margin:0;letter-spacing:.02em}
+.lower{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+.box{position:relative;border:1.5px solid #c8a36a;border-radius:8px;background:rgba(253,248,236,.75);padding:14px 18px 12px;overflow:hidden}
+.box h3{margin:0 0 6px;font-size:23px;font-style:italic;font-weight:700;color:#1f1a15}
+.box h3 .zh{font-style:normal;font-weight:500;margin-left:8px;font-size:21px;color:var(--red2);letter-spacing:.06em}
+.box p,.box dd{font-size:19px;line-height:1.6;margin:0 0 4px}
+.box dl{margin:0}
+.box dt{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600;margin-top:8px}
+.box dd{margin-left:0}
+.teaching p{font-size:20px}
+.lotus{position:absolute;right:6px;bottom:4px;width:92px;mix-blend-mode:multiply;opacity:.9;pointer-events:none}
+.teaching{padding-right:96px}
+.actions{display:flex;justify-content:center;margin:26px 0 4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;min-width:250px;padding:10px 30px;border-radius:999px;border:1.5px solid #b08a55;
+  background:linear-gradient(180deg,#fbefd6,#ecd6ad);color:#2a221b;font:600 21px/1.2 "Source Serif Pro","Noto Serif TC Z07",serif;box-shadow:0 2px 4px rgba(90,60,20,.18), inset 0 1px 0 rgba(255,255,255,.7)}
+.btn .zh{font-weight:500;white-space:nowrap}
+.btn{white-space:nowrap}
+.btn:active{background:#e6cfa2}
+footer{margin:18px auto 26px;font-size:16px;color:var(--ink2);text-align:center;position:relative;z-index:1}
+
+/* phones */
+@media (max-width:600px){
+  .deco-maple{width:120px;opacity:.9}
+  .deco-mountains{width:170px;opacity:.85}
+  .deco-bamboo{width:120px;opacity:.8}
+  .mast{padding:18px 12px 6px}
+  .mast-row{gap:8px}
+  .enso{width:46px;height:46px}
+  .mast h1{font-size:31px}
+  .zh-title{font-size:26px}
+  .seal{width:38px;height:38px;font-size:23px}
+  .subtitle{font-size:18px;padding:0 8px}
+  .frame{margin:10px 8px 30px;padding:6px;border-radius:12px}
+  .panel{padding:14px 12px}
+  .thumb{flex-basis:84px;width:84px;height:63px}
+  .entry{gap:11px;padding:8px 8px 8px 8px}
+  .t-en{font-size:22px}
+  .story-title h2{font-size:31px}
+  .brush .ct{font-size:25px}
+}
+
+/* tablet: two-column story body */
+@media (min-width:601px) and (max-width:999px){
+  .mast h1{font-size:42px}
+  .enso{width:60px;height:60px}
+  .deco-maple{width:170px}
+  .deco-mountains{width:260px}
+}
+@media (min-width:760px){
+  .story-grid{grid-template-columns:1.05fr 1fr;gap:24px;align-items:start}
+  .lower{grid-template-columns:1fr 1.25fr}
+  ol.toc{grid-template-columns:1fr 1fr;gap:12px 16px}
+}
+
+/* wide: sidebar */
+@media (min-width:1000px){
+  .layout{display:grid;grid-template-columns:270px 1fr;gap:26px;align-items:start}
+  .side{display:block;border:1.5px solid #c8a36a;border-radius:10px;background:rgba(253,248,236,.6);padding:12px 10px 14px}
+  .side-title{display:block;text-align:center;background:linear-gradient(180deg,#a3261f,#7d1a15);color:#fbefd6;border-radius:8px;font-weight:700;font-size:22px;padding:8px 10px;margin:0 0 10px;box-shadow:0 1px 3px rgba(80,20,10,.3)}
+  ol.side-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;max-height:none}
+  .side-list a,.side-list span.pill{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border-radius:999px;border:1px solid var(--pillline);background:linear-gradient(180deg,#fbf4e4,#f2e4c8);color:#2a221b;font-size:18px;line-height:1.3}
+  .side-list .n{font-weight:700;min-width:24px}
+  .side-list [aria-current="page"]{background:linear-gradient(180deg,#a3261f,#7d1a15);border-color:#7d1a15;color:#fbefd6}
+  .side-list span.pill{color:#5a4c3c}
+  ol.toc{grid-template-columns:1fr 1fr 1fr}
+}
