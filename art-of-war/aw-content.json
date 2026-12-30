@@ -1,0 +1,249 @@
+{
+ "chapters": [
+  {
+   "n": 1,
+   "en": "Laying Plans",
+   "zh": "始計",
+   "img": "plans",
+   "lab": "planning",
+   "abstract": "The opening chapter treats war as a matter of life and death for the state, and sets out how to assess a situation before acting: five factors, seven comparisons, and careful calculation in advance.",
+   "military": [
+    "In its original setting the chapter is advice to a ruler and a general. The five factors — the Moral Law (道), Heaven, Earth, the Commander, and Method and discipline — describe the conditions of a state and its army. The seven comparisons weigh one side against the other, and the chapter ends by saying that the side that calculates more carefully beforehand is more likely to win.",
+    "The chapter also describes war as a way of deception, with a list of devices for misleading an opponent. That part belongs to its military context."
+   ],
+   "civilian": [
+    "Read for civilian life, the chapter suggests a habit: examine the conditions, the people, the resources and the organization before committing to a course of action, and compare realistic alternatives rather than relying on hope.",
+    "This is a modern application, not a claim that Sun Tzu wrote about business or personal decisions. The deception advice is not carried over here as a model for ordinary dealings."
+   ],
+   "applications": [
+    "Before starting a project, list the conditions that favour it and those that work against it, and compare them with the alternatives.",
+    "Check whether the people involved share the aim, and whether roles and responsibilities are clear.",
+    "Estimate time, money and skills honestly, including what could go wrong.",
+    "Write down the assumptions behind the plan, and review them as circumstances change."
+   ],
+   "connections": [
+    [
+     "../art-of-war.html#ch-1",
+     "The existing Art of War chapter, Chapter 1",
+     "The same chapter in the earlier Art of War chapter of this monograph, with notes."
+    ],
+    [
+     "../art-of-war.html#five-factors",
+     "The five factors (existing chapter)",
+     "An explanation of the five factors."
+    ],
+    [
+     "aw-02.html",
+     "AW.02 — Waging War",
+     "The cost of carrying out a plan."
+    ],
+    [
+     "../tao-te-ching.html",
+     "Tao Te Ching",
+     "Another of the Chinese classics in this monograph."
+    ],
+    [
+     "../zen.html",
+     "Zen",
+     "Awareness and disciplined action."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
+  },
+  {
+   "n": 2,
+   "en": "Waging War",
+   "zh": "作戰",
+   "img": "resources",
+   "lab": "resources",
+   "abstract": "The second chapter is about the cost of war: the expense of raising and supplying an army, the burden on the people, and the danger of a long campaign. It advises bringing a campaign to a conclusion rather than letting it drag on.",
+   "military": [
+    "The chapter counts chariots, soldiers, provisions and daily expenditure, and notes that a long war exhausts the state. It advises using supplies captured from the enemy where possible, and treating captured soldiers well.",
+    "Its concern is economic as well as military: resources are finite, and delay has a price."
+   ],
+   "civilian": [
+    "In civilian terms, the chapter invites attention to the cost of continuing any prolonged effort: money, time, energy and opportunities given up. It also raises the question of when to stop or change a course that is consuming resources without progress.",
+    "The resource lab below uses simple models to illustrate these ideas. They are illustrations, not forecasts."
+   ],
+   "applications": [
+    "Track the cost of a project over time, not only its starting budget.",
+    "Ask what else the same money, time or people could achieve: the opportunity cost.",
+    "Notice when extra effort brings smaller and smaller gains.",
+    "Do not continue only because much has already been spent; past costs cannot be recovered."
+   ],
+   "connections": [
+    [
+     "../art-of-war.html#ch-2",
+     "The existing Art of War chapter, Chapter 2",
+     "The same chapter in the earlier Art of War chapter of this monograph."
+    ],
+    [
+     "aw-01.html",
+     "AW.01 — Laying Plans",
+     "Assessment before commitment."
+    ],
+    [
+     "aw-03.html",
+     "AW.03 — Attack by Stratagem",
+     "Achieving aims without costly confrontation."
+    ],
+    [
+     "../chinese-classics.html",
+     "Chinese classics: a map",
+     "The Chinese classics in this monograph."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
+  },
+  {
+   "n": 3,
+   "en": "Attack by Stratagem",
+   "zh": "謀攻",
+   "img": "strategy",
+   "lab": "negotiation",
+   "abstract": "The third chapter argues that the highest excellence is to achieve the aim without fighting, and that knowing the other side and oneself is the basis of sound strategy.",
+   "military": [
+    "The chapter ranks ways of winning: keeping the opposing state, army or unit intact is better than destroying it. It warns against besieging walled cities, and describes the harm caused when a ruler interferes with an army that knows the situation.",
+    "Its famous conclusion is that one who knows the enemy and knows himself will not be endangered in a hundred battles."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice to seek solutions that avoid destructive confrontation, through preparation, negotiation and understanding the other side's interests.",
+    "Game-theory models such as the prisoner's dilemma are modern tools. They are used here to illustrate cooperation and competition, not as ideas found in the classical text."
+   ],
+   "applications": [
+    "Before a dispute, ask what each side really needs, not only what each side demands.",
+    "Look for outcomes in which both sides gain something important.",
+    "Consider the long run: repeated dealings reward a reputation for cooperation.",
+    "Know your own limits and alternatives as well as the other side's."
+   ],
+   "connections": [
+    [
+     "../art-of-war.html#ch-3",
+     "The existing Art of War chapter, Chapter 3",
+     "The same chapter in the earlier Art of War chapter of this monograph."
+    ],
+    [
+     "../art-of-war.html#ideas",
+     "Seven ideas in The Art of War",
+     "Winning without fighting, and knowing the enemy and yourself."
+    ],
+    [
+     "aw-02.html",
+     "AW.02 — Waging War",
+     "The cost of prolonged conflict."
+    ],
+    [
+     "../reason-revelation-experience.html#wu-wei",
+     "Wu wei: a practical example",
+     "Restraint rather than confrontation, in this book."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "sep-gt",
+    "ck"
+   ]
+  }
+ ],
+ "all": [
+  [
+   1,
+   "Laying Plans",
+   "始計"
+  ],
+  [
+   2,
+   "Waging War",
+   "作戰"
+  ],
+  [
+   3,
+   "Attack by Stratagem",
+   "謀攻"
+  ],
+  [
+   4,
+   "Tactical Dispositions",
+   "軍形"
+  ],
+  [
+   5,
+   "Energy",
+   "兵勢"
+  ],
+  [
+   6,
+   "Weak Points and Strong",
+   "虛實"
+  ],
+  [
+   7,
+   "Maneuvering",
+   "軍爭"
+  ],
+  [
+   8,
+   "Variation in Tactics",
+   "九變"
+  ],
+  [
+   9,
+   "The Army on the March",
+   "行軍"
+  ],
+  [
+   10,
+   "Terrain",
+   "地形"
+  ],
+  [
+   11,
+   "The Nine Situations",
+   "九地"
+  ],
+  [
+   12,
+   "Attack by Fire",
+   "火攻"
+  ],
+  [
+   13,
+   "The Use of Spies",
+   "用間"
+  ]
+ ],
+ "references": {
+  "ws": [
+   "Chinese Wikisource: 孫子兵法, the received Chinese text",
+   "https://zh.wikisource.org/wiki/孫子兵法"
+  ],
+  "giles17405": [
+   "Project Gutenberg: Sun Tzu on the Art of War, translated by Lionel Giles (1910), eBook #17405",
+   "https://www.gutenberg.org/ebooks/17405"
+  ],
+  "giles66706": [
+   "Project Gutenberg: Sun Tzu on the Art of War, Giles translation with commentary, eBook #66706",
+   "https://www.gutenberg.org/ebooks/66706"
+  ],
+  "ck": [
+   "ChinaKnowledge.de: Sunzi bingfa 孫子兵法, by Ulrich Theobald",
+   "http://www.chinaknowledge.de/Literature/Diverse/sunzibingfa.html"
+  ],
+  "sep-gt": [
+   "Stanford Encyclopedia of Philosophy: Game Theory",
+   "https://plato.stanford.edu/entries/game-theory/"
+  ]
+ }
+}

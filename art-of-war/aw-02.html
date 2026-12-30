@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AW.02 — Waging War · 作戰 — The Art of War</title>
+<meta name="description" content="The second chapter is about the cost of war: the expense of raising and supplying an army, the burden on the people, and the danger of a long campaign. It advises bringing a campaign to a conclusion rather than letting it drag on.">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="nav.css"></head>
+<body>
+<img class="deco deco-maple" src="img/deco-maple.webp" alt="" aria-hidden="true">
+<img class="deco deco-mountains" src="img/deco-mountains.webp" alt="" aria-hidden="true">
+<img class="deco deco-bamboo" src="img/deco-bamboo.webp" alt="" aria-hidden="true">
+<div class="page">
+<header class="mast">
+  <p class="crumb"><a href="../index.html">Home</a> · <a class="to-toc" href="index.html#aw-02">The Art of War</a> · AW.02</p>
+  <div class="mast-row"><img class="enso" src="img/deco-enso.webp" alt="" aria-hidden="true"><h1>The Art of War</h1></div>
+  <div class="zh-line"><p class="zh-title" lang="zh-Hant">孫子兵法</p><span class="seal" lang="zh-Hant" aria-hidden="true">兵</span></div>
+  <p class="subtitle">Strategy, decision-making and effective action.</p>
+</header>
+
+<main class="frame"><div class="panel">
+<article data-chapter="2">
+<p class="ms-kicker">AW.02 · Chapter 2 of 13</p>
+<div class="story-title"><h2>Waging War</h2><span class="brush"><span class="ct" lang="zh-Hant">作戰</span></span></div>
+<p class="hook">How long can a plan keep spending before the cost outweighs the gain?</p>
+<figure class="ms-figure">
+<img src="img/aw-resources.webp" width="1600" height="1200" alt="Waging War">
+<figcaption>AW.02 · Waging War <span class="zh" lang="zh-Hant">作戰</span></figcaption>
+</figure>
+<section aria-labelledby="abs-h">
+<h3 id="abs-h" class="sec-h">Abstract<span class="zh" lang="zh-Hant">提要</span></h3>
+<div class="text ms-text"><p class="en">The second chapter is about the cost of war: the expense of raising and supplying an army, the burden on the people, and the danger of a long campaign. It advises bringing a campaign to a conclusion rather than letting it drag on.</p></div>
+</section>
+<section class="lab" data-lab="resources" aria-labelledby="lab-h">
+<h3 id="lab-h" class="sec-h">Resource lab<span class="zh" lang="zh-Hant">資源實驗室</span> <span class="ed">(editorial, simplified model)</span></h3>
+<p class="ix-prompt">Adjust the sliders and watch how cost, returns and the value of continuing change. All figures are in arbitrary units.</p>
+<div class="box">
+<h4>1 · Cost over time</h4>
+<label class="aw-slider">Budget <input type="range" class="rs-budget" min="50" max="500" step="10" value="200"> <output class="rs-budget-o">200</output></label>
+<label class="aw-slider">Cost per month <input type="range" class="rs-cost" min="5" max="60" step="1" value="20"> <output class="rs-cost-o">20</output></label>
+<label class="aw-slider">Months planned <input type="range" class="rs-months" min="1" max="24" step="1" value="12"> <output class="rs-months-o">12</output></label>
+<label class="aw-slider">Monthly growth of cost (%) <input type="range" class="rs-growth" min="0" max="20" step="1" value="0"> <output class="rs-growth-o">0</output></label>
+<div class="rs-chart"></div>
+<p class="rs-cost-out lab-result-line" aria-live="polite"></p>
+</div>
+<div class="box">
+<h4>2 · Diminishing returns</h4>
+<p class="ix-prompt">Each extra unit of effort or resource adds less than the one before.</p>
+<label class="aw-slider">Resources applied <input type="range" class="dr-x" min="0" max="20" step="1" value="6"> <output class="dr-x-o">6</output></label>
+<label class="aw-slider">Diminishing factor <input type="range" class="dr-k" min="1" max="10" step="1" value="4"> <output class="dr-k-o">4</output></label>
+<div class="dr-chart"></div>
+<p class="dr-out lab-result-line" aria-live="polite"></p>
+</div>
+<div class="box">
+<h4>3 · Opportunity cost and sunk cost</h4>
+<label class="aw-slider">Already spent (sunk) <input type="range" class="sc-sunk" min="0" max="300" step="10" value="120"> <output class="sc-sunk-o">120</output></label>
+<label class="aw-slider">Cost still needed to continue <input type="range" class="sc-future" min="0" max="300" step="10" value="80"> <output class="sc-future-o">80</output></label>
+<label class="aw-slider">Expected benefit of continuing <input type="range" class="sc-benefit" min="0" max="300" step="10" value="60"> <output class="sc-benefit-o">60</output></label>
+<label class="aw-slider">Benefit of the best alternative use <input type="range" class="sc-alt" min="0" max="300" step="10" value="50"> <output class="sc-alt-o">50</output></label>
+<p class="sc-out lab-result-line" aria-live="polite"></p>
+<p class="lab-note">A simplified illustration. Money already spent cannot be recovered, so it should not by itself decide whether to continue. What matters is the future cost, the future benefit, and what else the resources could do.</p>
+</div>
+</section>
+
+<section class="texts" aria-labelledby="txt-h">
+<h3 id="txt-h" class="sec-h">The text<span class="zh" lang="zh-Hant">原文與譯文</span></h3>
+<details class="aw-text">
+<summary>Chinese text · <span lang="zh-Hant">中文原文</span></summary>
+<div class="zh-block" lang="zh-Hant">
+<p lang="zh-Hant">孫子曰：凡用兵之法，馳車千駟，革車千乘，帶甲十萬，千里饋糧，則內外之費，賓客之用，膠漆之材，車甲之奉，日費千金，然後十萬之師舉矣。其用戰也，貴勝，久則鈍兵挫銳，攻城則力屈，久暴師則國用不足。夫鈍兵挫銳，屈力殫貨，則諸侯乘其弊而起，雖有智者，不能善其後矣。故兵聞拙速，未睹巧之久也。夫兵久而國利者，未之有也。故不盡知用兵之害者，則不能盡知用兵之利也。</p>
+<p lang="zh-Hant">善用兵者，役不再籍，糧不三載；取用於國，因糧於敵，故軍食可足也。</p>
+<p lang="zh-Hant">國之貧於師者遠輸，遠輸則百姓貧；近師者貴賣，貴賣則百姓財竭，財竭則急於丘役。力屈財殫，中原內虛於家。百姓之費，十去其七；公家之費，破車罷馬，甲胄矢弩，戟楯蔽櫓，丘牛大車，十去其六。</p>
+<p lang="zh-Hant">故智將務食於敵，食敵一鍾，當吾二十鍾；萁稈一石，當吾二十石。</p>
+<p lang="zh-Hant">故殺敵者，怒也；取敵之利者，貨也。故車戰，得車十乘以上，賞其先得者，而更其旌旗。車雜而乘之，卒善而養之，是謂勝敵而益強。</p>
+<p lang="zh-Hant">故兵貴勝，不貴久。故知兵之將，民之司命，國家安危之主也。</p>
+</div>
+</details>
+<details class="aw-text">
+<summary>English translation · Lionel Giles, 1910</summary>
+<div class="text ms-text giles">
+<p>1. Sun Tzŭ said: In the operations of war, where there are in the field a thousand swift chariots, as many heavy chariots, and a hundred thousand mail-clad soldiers,</p>
+<p>with provisions enough to carry them a thousand <em>li</em>,</p>
+<p>the expenditure at home and at the front, including entertainment of guests, small items such as glue and paint, and sums spent on chariots and armour, will reach the total of a thousand ounces of silver per day. Such is the cost of raising an army of 100,000 men.</p>
+<p>2. When you engage in actual fighting, if victory is long in coming, the men’s weapons will grow dull and their ardour will be damped. If you lay siege to a town, you will exhaust your strength.</p>
+<p>3. Again, if the campaign is protracted, the resources of the State will not be equal to the strain.</p>
+<p>4. Now, when your weapons are dulled, your ardour damped, your strength exhausted and your treasure spent, other chieftains will spring up to take advantage of your extremity. Then no man, however wise, will be able to avert the consequences that must ensue.</p>
+<p>5. Thus, though we have heard of stupid haste in war, cleverness has never been seen associated with long delays.</p>
+<p>6. There is no instance of a country having benefited from prolonged warfare.</p>
+<p>7. It is only one who is thoroughly acquainted with the evils of war that can thoroughly understand the profitable way of carrying it on.</p>
+<p>8. The skilful soldier does not raise a second levy, neither are his supply-waggons loaded more than twice.</p>
+<p>9. Bring war material with you from home, but forage on the enemy. Thus the army will have food enough for its needs.</p>
+<p>10. Poverty of the State exchequer causes an army to be maintained by contributions from a distance. Contributing to maintain an army at a distance causes the people to be impoverished.</p>
+<p>11. On the other hand, the proximity of an army causes prices to go up; and high prices cause the people’s substance to be drained away.</p>
+<p>12. When their substance is drained away, the peasantry will be afflicted by heavy exactions.</p>
+<p>13, 14. With this loss of substance and exhaustion of strength, the homes of the people will be stripped bare, and three-tenths of their incomes will be dissipated;</p>
+<p>while Government expenses for broken chariots, worn-out horses, breast-plates and helmets, bows and arrows, spears and shields, protective mantlets, draught-oxen and heavy waggons, will amount to four-tenths of its total revenue.</p>
+<p>15. Hence a wise general makes a point of foraging on the enemy. One cartload of the enemy’s provisions is equivalent to twenty of one’s own, and likewise a single <em>picul</em> of his provender is equivalent to twenty from one’s own store.</p>
+<p>16. Now in order to kill the enemy, our men must be roused to anger; that there may be advantage from defeating the enemy, they must have their rewards.</p>
+<p>17. Therefore in chariot fighting, when ten or more chariots have been taken, those should be rewarded who took the first. Our own flags should be substituted for those of the enemy, and the chariots mingled and used in conjunction with ours. The captured soldiers should be kindly treated and kept.</p>
+<p>18. This is called, using the conquered foe to augment one’s own strength.</p>
+<p>19. In war, then, let your great object be victory, not lengthy campaigns.</p>
+<p>20. Thus it may be known that the leader of armies is the arbiter of the people’s fate, the man on whom it depends whether the nation shall be in peace or in peril.</p>
+</div>
+</details>
+<p class="lab-note">The Chinese text is from Wikisource. The English is Lionel Giles’s translation of 1910, public domain. Both are the same texts used in the <a href="../art-of-war.html#ch-2">earlier Art of War chapter</a>.</p>
+</section>
+<section class="explain" aria-labelledby="int-h">
+<h3 id="int-h" class="sec-h">Interpretation<span class="zh" lang="zh-Hant">解讀</span></h3>
+<div class="two-reads">
+<div class="read military">
+<h4>Original military context</h4>
+<p class="en">The chapter counts chariots, soldiers, provisions and daily expenditure, and notes that a long war exhausts the state. It advises using supplies captured from the enemy where possible, and treating captured soldiers well.</p>
+<p class="en">Its concern is economic as well as military: resources are finite, and delay has a price.</p>
+</div>
+<div class="read civilian">
+<h4>Modern civilian reading <span class="ed">(editorial)</span></h4>
+<p class="en">In civilian terms, the chapter invites attention to the cost of continuing any prolonged effort: money, time, energy and opportunities given up. It also raises the question of when to stop or change a course that is consuming resources without progress.</p>
+<p class="en">The resource lab below uses simple models to illustrate these ideas. They are illustrations, not forecasts.</p>
+</div>
+</div>
+</section>
+<section class="box" aria-labelledby="app-h">
+<h3 id="app-h">Modern applications<span class="zh" lang="zh-Hant">現代應用</span> <span class="ed">(editorial)</span></h3>
+<ul class="apps">
+<li>Track the cost of a project over time, not only its starting budget.</li>
+<li>Ask what else the same money, time or people could achieve: the opportunity cost.</li>
+<li>Notice when extra effort brings smaller and smaller gains.</li>
+<li>Do not continue only because much has already been spent; past costs cannot be recovered.</li>
+</ul>
+</section>
+<div class="lower">
+<section class="box" aria-labelledby="con">
+<h3 id="con">Connections<span class="zh" lang="zh-Hant">相關連結</span> <span class="ed">(editorial)</span></h3>
+<ul class="conns">
+<li><a href="../art-of-war.html#ch-2">The existing Art of War chapter, Chapter 2</a><span class="why">The same chapter in the earlier Art of War chapter of this monograph.</span></li>
+<li><a href="aw-01.html">AW.01 — Laying Plans</a><span class="why">Assessment before commitment.</span></li>
+<li><a href="aw-03.html">AW.03 — Attack by Stratagem</a><span class="why">Achieving aims without costly confrontation.</span></li>
+<li><a href="../chinese-classics.html">Chinese classics: a map</a><span class="why">The Chinese classics in this monograph.</span></li>
+<li><a href="../tao-te-ching.html#knowing-stop">Tao Te Ching: knowing when to stop</a><span class="why">When continuing costs more than it returns.</span></li>
+<li><a href="../zen/z08/topic-08.html">Z.08: Simplicity and Nonattachment</a><span class="why">Not holding on to what has already been spent.</span></li>
+</ul>
+</section>
+<section class="box" aria-labelledby="ref">
+<h3 id="ref">References<span class="zh" lang="zh-Hant">參考文獻</span></h3>
+<ul class="refs">
+<li><a href="https://zh.wikisource.org/wiki/孫子兵法" rel="noopener">Chinese Wikisource: 孫子兵法, the received Chinese text</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/17405" rel="noopener">Project Gutenberg: Sun Tzu on the Art of War, translated by Lionel Giles (1910), eBook #17405</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/66706" rel="noopener">Project Gutenberg: Sun Tzu on the Art of War, Giles translation with commentary, eBook #66706</a></li>
+<li><a href="http://www.chinaknowledge.de/Literature/Diverse/sunzibingfa.html" rel="noopener">ChinaKnowledge.de: Sunzi bingfa 孫子兵法, by Ulrich Theobald</a></li>
+</ul>
+</section>
+</div>
+<div class="actions"><a class="btn to-toc" href="index.html#aw-02">← Return to The Art of War <span class="zh" lang="zh-Hant">返回孫子兵法</span></a></div>
+</article>
+</div></main>
+<footer>The Art of War · <span lang="zh-Hant" class="zh">孫子兵法</span> · <a href="../art-of-war.html">The earlier Art of War chapter</a> · <a href="../chinese-classics.html">Chinese classics</a> · <a href="../index.html">Home</a></footer>
+<!-- aw-nav:start -->
+<nav class="zen-nav zen-nav-item" aria-label="Pages in this section">
+<a class="zen-nav-prev" href="aw-01.html" aria-label="Previous: AW.01"><span aria-hidden="true">←</span> AW.01</a>
+<a class="zen-nav-home" href="index.html">Art of War</a>
+<a class="zen-nav-home" href="../index.html" aria-label="Home, the main page">Home</a>
+<a class="zen-nav-next" href="aw-03.html" aria-label="Next: AW.03">AW.03 <span aria-hidden="true">→</span></a>
+</nav>
+<!-- aw-nav:end -->
+</div>
+<script src="lab.js"></script>
+</body></html>
