@@ -1,0 +1,1301 @@
+{
+ "module": "Z.07",
+ "title": "Zen Masters and Their Stories",
+ "editorial_status": "Verified edition, December 30, 2026. Narratives kept as supplied; source, attribution and status metadata checked and corrected where needed (see VERIFICATION.md). All English narratives are retellings, not quotations.",
+ "stories": [
+  {
+   "title": "The Empty Cup",
+   "master": "Nan-in",
+   "ct": "空杯",
+   "en": "A professor visited Nan-in to ask about Zen. The master served tea, continuing to pour after the cup was full. Alarmed by the spilling tea, the professor asked him to stop. Nan-in explained that a mind filled with its own assumptions has no room to receive a new understanding.",
+   "zh": "一位教授拜訪南隱，請教禪的道理。南隱為他斟茶，杯已滿，仍繼續斟。教授見茶水溢出，急忙請他停手。南隱指出，若心中充滿自己的成見，又怎能容納新的理解？",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 1,
+    "entry_title": "A Cup of Tea",
+    "url": "https://www.101zenstories.info/p/1-cup-of-tea.html",
+    "link_label": "101 Zen Stories, no. 1: A Cup of Tea",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-01",
+   "illustration_brief": "Meiji-era professor in Western clothing watches tea spill from a cup as Nan-in pours at a low table. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote from the modern Zen story collections. Nan-in is usually identified with the Meiji-era teacher Nan-in Zengu (1834–1904), but the encounter is a teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 1,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "narrative corroborated by retrieved source"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 1,
+     "entry_title": "A Cup of Tea",
+     "url": "https://www.101zenstories.info/p/1-cup-of-tea.html",
+     "link_label": "101 Zen Stories, no. 1: A Cup of Tea",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-01.webp",
+    "thumbnail": "img/z07-01-thumb.webp"
+   }
+  },
+  {
+   "title": "The Moon Cannot Be Stolen",
+   "master": "Ryōkan",
+   "ct": "偷不走的月亮",
+   "en": "Returning to his mountain hut, Ryōkan encountered a thief who had found nothing worth taking. Rather than rebuke him, the monk gave him his own clothes. After the thief departed, Ryōkan sat beneath the moon, wishing that he could share its beauty with his visitor as well.",
+   "zh": "良寬回到山間草庵，遇見一名找不到財物的小偷。他沒有責罵對方，反而將自己的衣服送給他。小偷離去後，良寬坐在月光下，心想若也能與那人分享這片月色，該有多好。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 9,
+    "entry_title": "The Moon Cannot Be Stolen",
+    "url": "https://www.101zenstories.info/p/9-moon-cannot-be-stolen.html",
+    "link_label": "101 Zen Stories, no. 9: The Moon Cannot Be Stolen",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-02",
+   "illustration_brief": "Ryōkan sits outside a bare mountain hut beneath a full moon; departing thief carries a folded robe. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Ryōkan (1758–1831), the Sōtō monk and poet. Told as a story about him, not as a documented episode.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 9,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "narrative corroborated by retrieved source"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 9,
+     "entry_title": "The Moon Cannot Be Stolen",
+     "url": "https://www.101zenstories.info/p/9-moon-cannot-be-stolen.html",
+     "link_label": "101 Zen Stories, no. 9: The Moon Cannot Be Stolen",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "editorial_note": "In the source Ryōkan sits naked after giving away his clothes; the retelling says only that he sat beneath the moon. The retelling is kept as supplied.",
+   "illustration": {
+    "file": "img/z07-02.webp",
+    "thumbnail": "img/z07-02-thumb.webp"
+   }
+  },
+  {
+   "title": "Is That So?",
+   "master": "Hakuin",
+   "ct": "是這樣嗎",
+   "en": "A young woman accused Hakuin of fathering her child. Though his neighbors turned against him, he accepted the infant and cared for it. When the woman eventually revealed the true father, her parents apologized and asked for the child back. Hakuin returned the baby as calmly as he had received it.",
+   "zh": "一名女子誣稱白隱是孩子的父親。鄰人因此責難他，他卻接下嬰兒，悉心照料。後來女子說出真正的父親是誰，父母前來道歉，請求領回孩子。白隱平靜地將孩子交還，正如當初平靜地接納一般。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 3,
+    "entry_title": "Is That So?",
+    "url": "https://www.101zenstories.info/p/3-is-that-so.html",
+    "link_label": "101 Zen Stories, no. 3: Is That So?",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-03",
+   "illustration_brief": "Hakuin cradles an infant as apologetic parents approach his modest dwelling. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Hakuin Ekaku (1686–1769). A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 3,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "narrative corroborated by retrieved source"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 3,
+     "entry_title": "Is That So?",
+     "url": "https://www.101zenstories.info/p/3-is-that-so.html",
+     "link_label": "101 Zen Stories, no. 3: Is That So?",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-03.webp",
+    "thumbnail": "img/z07-03-thumb.webp",
+    "note": "Redrawn so that the apologetic parents are clearly the mother and the father, as in the story."
+   }
+  },
+  {
+   "title": "The Two Monks",
+   "master": "Tanzan and Ekido",
+   "ct": "兩僧與泥路",
+   "en": "Tanzan carried a woman across a muddy road. Hours later Ekido objected. Tanzan pointed out that he had already put her down, while Ekido was still carrying her in his mind.",
+   "zh": "坦山抱女子過泥路。同行僧久後責問。坦山說自己早已放下，而對方心中仍未放下。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 14,
+    "entry_title": "Muddy Road",
+    "url": "https://www.101zenstories.info/p/14-muddy-road.html",
+    "link_label": "101 Zen Stories, no. 14: Muddy Road",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-04",
+   "illustration_brief": "Tanzan carries a woman in a kimono across a muddy road while Ekido watches. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Tanzan (Hara Tanzan, 1819–1892) and Ekidō. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 14,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "entry number identified; full narrative not independently checked"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 14,
+     "entry_title": "Muddy Road",
+     "url": "https://www.101zenstories.info/p/14-muddy-road.html",
+     "link_label": "101 Zen Stories, no. 14: Muddy Road",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-04.webp",
+    "thumbnail": "img/z07-04-thumb.webp"
+   }
+  },
+  {
+   "title": "The Wind and the Flag",
+   "master": "Huineng",
+   "ct": "風幡",
+   "en": "Two monks argued whether wind or flag was moving. Huineng interrupted their dispute by directing attention to the moving mind.",
+   "zh": "二僧爭論風動或幡動。惠能指出，應觀察自己的心動。",
+   "source": {
+    "work": "Platform Sutra (六祖壇經), chapter 1, 行由品",
+    "url": "https://zh.wikisource.org/wiki/六祖壇經/行由品",
+    "link_label": "Platform Sutra, 行由品 (Chinese Wikisource)",
+    "checked": "The passage 因二僧論風幡義……仁者心動 was located on December 30, 2026."
+   },
+   "id": "Z07-05",
+   "illustration_brief": "Huineng stands between two arguing monks beneath a fluttering temple banner. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional narrative from the Platform Sutra of the Sixth Patriarch (六祖壇經, compiled by Huineng's followers). It belongs to the Chan tradition's account of Huineng, not to independently documented history.",
+   "source_original": {
+    "work_or_hint": "Platform Sutra, Huineng narrative",
+    "url": "https://www.bdkamerica.org/",
+    "verification": "bibliographic lead only; locate exact passage before publication"
+   },
+   "references": [
+    {
+     "work": "Platform Sutra (六祖壇經), chapter 1, 行由品",
+     "url": "https://zh.wikisource.org/wiki/六祖壇經/行由品",
+     "link_label": "Platform Sutra, 行由品 (Chinese Wikisource)",
+     "checked": "The passage 因二僧論風幡義……仁者心動 was located on December 30, 2026."
+    },
+    {
+     "work": "The Gateless Gate (無門關), case 29",
+     "url": "https://zh.wikisource.org/wiki/無門關",
+     "link_label": "無門關 (Chinese Wikisource)"
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional narrative",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "z06_cross_reference": {
+    "case": 29,
+    "title": "Neither wind nor flag",
+    "href": "z06-koan-experience.html",
+    "note": "The same encounter is case 29 of The Gateless Gate in the Z.06 koan experience."
+   },
+   "illustration": {
+    "file": "img/z07-05.webp",
+    "thumbnail": "img/z07-05-thumb.webp"
+   }
+  },
+  {
+   "title": "The Emperor and the Monk",
+   "master": "Bodhidharma",
+   "ct": "帝王問禪",
+   "en": "Emperor Wu listed his religious works and asked about their merit. Bodhidharma denied that such accomplishments amounted to ultimate merit. The emperor did not understand him.",
+   "zh": "梁武帝列舉佛事而問功德。達摩指出此非究竟功德。帝未能領會。",
+   "source": {
+    "work": "Blue Cliff Record (碧巖錄), case 1",
+    "url": "https://zh.wikisource.org/wiki/碧巖錄/卷第一",
+    "link_label": "碧巖錄, 卷第一 (Chinese Wikisource)",
+    "checked": "Case 1 located on December 30, 2026."
+   },
+   "id": "Z07-06",
+   "illustration_brief": "Bodhidharma in plain robes faces Emperor Wu in an ornate Chinese audience hall. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional Chan legend. The dialogue is recorded in Chan collections such as the Blue Cliff Record (碧巖錄, case 1, 1125), centuries after Bodhidharma; it is not a contemporary historical record.",
+   "source_original": {
+    "work_or_hint": "Blue Cliff Record, case 1",
+    "url": "https://www.bdkamerica.org/",
+    "verification": "bibliographic lead only; locate exact passage before publication"
+   },
+   "references": [
+    {
+     "work": "Blue Cliff Record (碧巖錄), case 1",
+     "url": "https://zh.wikisource.org/wiki/碧巖錄/卷第一",
+     "link_label": "碧巖錄, 卷第一 (Chinese Wikisource)",
+     "checked": "Case 1 located on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional legend",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "editorial_note": "The retelling follows the commentary passage in which Emperor Wu asks what merit he has gained by building temples and ordaining monks, and Bodhidharma answers that there is no merit (無功德).",
+   "illustration": {
+    "file": "img/z07-06.webp",
+    "thumbnail": "img/z07-06-thumb.webp"
+   }
+  },
+  {
+   "title": "The Stone in the Mind",
+   "master": "Fayan (Hōgen)",
+   "ct": "心中之石",
+   "en": "Hōgen asked a traveling monk whether a stone lay inside or outside his mind. The monk answered that it was inside. Hōgen questioned why he carried such a heavy burden.",
+   "zh": "法眼問行腳僧石在心內或心外。僧答在心內。師問何必背負如此重物。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 76,
+    "entry_title": "The Stone Mind",
+    "url": "https://www.101zenstories.info/p/76-stone-mind.html",
+    "link_label": "101 Zen Stories, no. 76: The Stone Mind",
+    "checked": "Narrative compared with this entry on December 30, 2026.",
+    "note": "In the source, four travelling monks are warming themselves at a fire and arguing about subjectivity and objectivity when Fayan asks about the stone."
+   },
+   "id": "Z07-07",
+   "illustration_brief": "Fayan gestures toward a large roadside stone beside a traveling monk. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Fayan Wenyi (885–958), founder of the Fayan school. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "Open Your Own Treasure House / related Fayan anecdote — exact source requires checking",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 76,
+     "entry_title": "The Stone Mind",
+     "url": "https://www.101zenstories.info/p/76-stone-mind.html",
+     "link_label": "101 Zen Stories, no. 76: The Stone Mind",
+     "checked": "Narrative compared with this entry on December 30, 2026.",
+     "note": "In the source, four travelling monks are warming themselves at a fire and arguing about subjectivity and objectivity when Fayan asks about the stone."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "The supplied hint pointed to 101 Zen Stories no. 28, “Open Your Own Treasure House”, which is a different anecdote (Daju and Mazu). The matching entry is no. 76, “The Stone Mind”.",
+   "illustration": {
+    "file": "img/z07-07.webp",
+    "thumbnail": "img/z07-07-thumb.webp"
+   }
+  },
+  {
+   "title": "The Sound of One Hand",
+   "master": "Mokurai and Toyo",
+   "ct": "隻手之聲",
+   "en": "Young Toyo sought the sound of one hand. He repeatedly brought sounds to his teacher, who rejected them. Eventually he reached beyond the sounds he had been collecting.",
+   "zh": "童子求隻手之聲，屢以所聞呈師，皆不契。終不再執著於所收集的聲音。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 21,
+    "entry_title": "The Sound of One Hand",
+    "url": "https://www.101zenstories.info/p/21-sound-of-one-hand.html",
+    "link_label": "101 Zen Stories, no. 21: The Sound of One Hand",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-08",
+   "illustration_brief": "Young novice Toyo meditates alone in a quiet Japanese temple at dusk. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about the boy Toyo and Mokurai, as told in the modern Zen story collections. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 21,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "teacher corrected to Mokurai; check full entry"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 21,
+     "entry_title": "The Sound of One Hand",
+     "url": "https://www.101zenstories.info/p/21-sound-of-one-hand.html",
+     "link_label": "101 Zen Stories, no. 21: The Sound of One Hand",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-08.webp",
+    "thumbnail": "img/z07-08-thumb.webp"
+   }
+  },
+  {
+   "title": "The Last Poem",
+   "master": "Shisui",
+   "ct": "臨終之圓",
+   "en": "Asked for a final poem, Shisui drew a circle, put down his brush and died. His final expression was an image rather than a verbal explanation.",
+   "zh": "紫翠臨終被請作偈，提筆畫圓，擱筆而逝。",
+   "source": {
+    "work": "“The Death of Shisui”, retold by John Diamond",
+    "url": "https://drjohndiamond.com/the-death-of-shisui/",
+    "link_label": "“The Death of Shisui” (John Diamond)",
+    "checked": "The retelling (asked for a death poem, Shisui painted a circle and died) was read on December 30, 2026."
+   },
+   "id": "Z07-09",
+   "illustration_brief": "Elderly Shisui holds a brush above a freshly drawn ink circle, attendants nearby. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about the death of the monk Shisui. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "Shisui death-circle anecdote — exact source requires checking",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "“The Death of Shisui”, retold by John Diamond",
+     "url": "https://drjohndiamond.com/the-death-of-shisui/",
+     "link_label": "“The Death of Shisui” (John Diamond)",
+     "checked": "The retelling (asked for a death poem, Shisui painted a circle and died) was read on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Not found in 101 Zen Stories; the supplied hint was unconfirmed. A matching modern retelling is cited instead.",
+   "illustration": {
+    "file": "img/z07-09.webp",
+    "thumbnail": "img/z07-09-thumb.webp"
+   }
+  },
+  {
+   "title": "The First Principle",
+   "master": "Kosen",
+   "ct": "第一義",
+   "en": "A pupil repeatedly criticized Kosen’s calligraphy. When the pupil stepped away, Kosen wrote without self-consciousness. The pupil returned and admired the result.",
+   "zh": "弟子屢評古仙書法。弟子暫離，師自在揮毫。弟子歸來，稱賞其作。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 19,
+    "entry_title": "The First Principle",
+    "url": "https://www.101zenstories.info/p/19-first-principle.html",
+    "link_label": "101 Zen Stories, no. 19: The First Principle",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-10",
+   "illustration_brief": "Kosen brushes large calligraphy on paper in a quiet temple room, inkstone beside him. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Kosen and the gate inscription of Manpuku-ji (Ōbaku-san) in Kyoto. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 19,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "entry number identified; full narrative not independently checked"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 19,
+     "entry_title": "The First Principle",
+     "url": "https://www.101zenstories.info/p/19-first-principle.html",
+     "link_label": "101 Zen Stories, no. 19: The First Principle",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-10.webp",
+    "thumbnail": "img/z07-10-thumb.webp"
+   }
+  },
+  {
+   "title": "The True Path",
+   "master": "Gasan",
+   "ct": "真道",
+   "en": "A student read passages from the Bible to Gasan. The teacher recognized wisdom in them and encouraged the student to continue learning.",
+   "zh": "學生向峨山讀聖經。師見其中智慧，勉其繼續學習。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 16,
+    "entry_title": "Not Far From Buddhahood",
+    "url": "https://www.101zenstories.info/p/16-not-far-from-buddhahood.html",
+    "link_label": "101 Zen Stories, no. 16: Not Far From Buddhahood",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-11",
+   "illustration_brief": "Gasan listens as a visitor reads from an open book in a temple. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Gasan Jōseki (1275–1366). A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 16,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "entry number identified; full narrative not independently checked"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 16,
+     "entry_title": "Not Far From Buddhahood",
+     "url": "https://www.101zenstories.info/p/16-not-far-from-buddhahood.html",
+     "link_label": "101 Zen Stories, no. 16: Not Far From Buddhahood",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "editorial_note": "In the source Gasan says of the Gospel words that whoever uttered them is an enlightened man, or not far from Buddhahood. The retelling's “encouraged the student to continue learning” is a loose paraphrase; it is kept as supplied.",
+   "source_correction": "The supplied entry number 16 is correct, but the title hint “The True Path” belongs to no. 56, a different story (Ikkyū and Ninakawa). Entry 16 is “Not Far From Buddhahood”.",
+   "illustration": {
+    "file": "img/z07-11.webp",
+    "thumbnail": "img/z07-11-thumb.webp"
+   }
+  },
+  {
+   "title": "The Taste of Banzo’s Sword",
+   "master": "Banzo and Matajuro",
+   "ct": "劍道",
+   "en": "A student asked how quickly he could master swordsmanship. Banzo gave longer estimates whenever the student promised to work harder. The student eventually learned through ordinary chores and unexpected practice.",
+   "zh": "弟子問何時能成劍術。愈求速成，師所言年數愈長。後於日常勞作及突然練習中學習。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 91,
+    "entry_title": "The Taste of Ban-Zo's Sword",
+    "url": "https://www.101zenstories.info/p/91-taste-of-ban-zos-sword.html",
+    "link_label": "101 Zen Stories, no. 91: The Taste of Ban-Zo's Sword",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-12",
+   "illustration_brief": "Banzo surprises his apprentice during ordinary kitchen chores with a wooden practice sword. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Matajurō Yagyū and the swordsman Banzo. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "The Taste of Banzo’s Sword",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 91,
+     "entry_title": "The Taste of Ban-Zo's Sword",
+     "url": "https://www.101zenstories.info/p/91-taste-of-ban-zos-sword.html",
+     "link_label": "101 Zen Stories, no. 91: The Taste of Ban-Zo's Sword",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied; identified as 101 Zen Stories no. 91.",
+   "illustration": {
+    "file": "img/z07-12.webp",
+    "thumbnail": "img/z07-12-thumb.webp"
+   }
+  },
+  {
+   "title": "The Tunnel",
+   "master": "Zenkai",
+   "ct": "鑿隧道",
+   "en": "After killing a man, Zenkai undertook to cut a tunnel through a dangerous mountain path. The victim’s son came seeking revenge, but helped finish the tunnel and ultimately abandoned vengeance.",
+   "zh": "禪海殺人後，誓鑿山路隧道。死者之子來復仇，後助其完工，終放下仇恨。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 60,
+    "entry_title": "The Tunnel",
+    "url": "https://www.101zenstories.info/p/60-tunnel.html",
+    "link_label": "101 Zen Stories, no. 60: The Tunnel",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-13",
+   "illustration_brief": "Two men labor with hand tools at a rough mountain tunnel entrance. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Zenkai and the tunnel in Buzen. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 86,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "entry number identified; full narrative not independently checked"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 60,
+     "entry_title": "The Tunnel",
+     "url": "https://www.101zenstories.info/p/60-tunnel.html",
+     "link_label": "101 Zen Stories, no. 60: The Tunnel",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "The supplied entry number 86 is “The Living Buddha and the Tubmaker”, a different story. The Tunnel is no. 60.",
+   "illustration": {
+    "file": "img/z07-13.webp",
+    "thumbnail": "img/z07-13-thumb.webp"
+   }
+  },
+  {
+   "title": "A Single Flute Note",
+   "master": "Kakua",
+   "ct": "笛聲",
+   "en": "An emperor asked Kakua to explain Zen. Kakua played a single note on his flute and departed.",
+   "zh": "帝問覺阿禪旨。師吹笛一聲而去。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 68,
+    "entry_title": "One Note of Zen",
+    "url": "https://www.101zenstories.info/p/68-one-note-of-zen.html",
+    "link_label": "101 Zen Stories, no. 68: One Note of Zen",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-14",
+   "illustration_brief": "Kakua plays a flute before a seated Japanese emperor and courtiers. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Kakua, said to be the first Japanese to study Zen in China. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "The First Zen Teacher in Japan",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 68,
+     "entry_title": "One Note of Zen",
+     "url": "https://www.101zenstories.info/p/68-one-note-of-zen.html",
+     "link_label": "101 Zen Stories, no. 68: One Note of Zen",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied; identified as 101 Zen Stories no. 68, “One Note of Zen”.",
+   "illustration": {
+    "file": "img/z07-14.webp",
+    "thumbnail": "img/z07-14-thumb.webp"
+   }
+  },
+  {
+   "title": "The Present Moment",
+   "master": "Tanzan",
+   "ct": "此刻",
+   "en": "Tanzan wrote his final messages announcing his departure from this world. He then died, leaving an example of directness in facing mortality.",
+   "zh": "坦山臨終寫信告別世間，隨後去世，直面生死。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 7,
+    "entry_title": "Announcement",
+    "url": "https://www.101zenstories.info/p/7-announcement.html",
+    "link_label": "101 Zen Stories, no. 7: Announcement",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-15",
+   "illustration_brief": "Tanzan writes farewell notes at a low desk beside an inkstone. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Told of Tanzan (Hara Tanzan, 1819–1892), who died on July 27, 1892, the date on the cards. Reported as an episode of his life in the story collections.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "A Letter to a Dying Man / Tanzan farewell anecdote — exact source requires checking",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 7,
+     "entry_title": "Announcement",
+     "url": "https://www.101zenstories.info/p/7-announcement.html",
+     "link_label": "101 Zen Stories, no. 7: Announcement",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "documented episode, as told in tradition",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "The supplied hint “A Letter to a Dying Man” is no. 95, a letter by Bassui. The matching entry is no. 7, “Announcement”: Tanzan wrote sixty postal cards on the last day of his life.",
+   "illustration": {
+    "file": "img/z07-15.webp",
+    "thumbnail": "img/z07-15-thumb.webp"
+   }
+  },
+  {
+   "title": "The Thief and the Master",
+   "master": "Shichiri",
+   "ct": "盜與禪師",
+   "en": "A thief demanded money from Shichiri. The master told him where to find it and asked him to leave enough for taxes. Later the master refused to accuse him of theft, and the man became his student.",
+   "zh": "盜賊索財，七里告以所在，請留稅款。後師不以盜罪指控之，賊終從師學習。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 44,
+    "entry_title": "The Thief Who Became a Disciple",
+    "url": "https://www.101zenstories.info/p/44-thief-who-became-disciple.html",
+    "link_label": "101 Zen Stories, no. 44: The Thief Who Became a Disciple",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-16",
+   "illustration_brief": "Shichiri calmly gestures toward a money drawer while an intruder stands nearby. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Shichiri Kojun. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "The Thief Who Became a Disciple",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 44,
+     "entry_title": "The Thief Who Became a Disciple",
+     "url": "https://www.101zenstories.info/p/44-thief-who-became-disciple.html",
+     "link_label": "101 Zen Stories, no. 44: The Thief Who Became a Disciple",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied; identified as 101 Zen Stories no. 44.",
+   "illustration": {
+    "file": "img/z07-16.webp",
+    "thumbnail": "img/z07-16-thumb.webp"
+   }
+  },
+  {
+   "title": "The Blind Man’s Lantern",
+   "master": "Anonymous",
+   "ct": "盲人提燈",
+   "en": "A blind man carried a lantern so others would not collide with him. Someone bumped into him anyway: the lantern had gone out without his knowing.",
+   "zh": "盲人提燈，以免他人相撞。仍有人撞來，原來燈已熄而不自知。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 97,
+    "entry_title": "Teaching the Ultimate",
+    "url": "https://www.101zenstories.info/p/97-teaching-ultimate.html",
+    "link_label": "101 Zen Stories, no. 97: Teaching the Ultimate",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-17",
+   "illustration_brief": "A blind traveler holds an extinguished paper lantern on a dark village lane. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote, with no named master. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "The Blind Man’s Lantern",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 97,
+     "entry_title": "Teaching the Ultimate",
+     "url": "https://www.101zenstories.info/p/97-teaching-ultimate.html",
+     "link_label": "101 Zen Stories, no. 97: Teaching the Ultimate",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied; identified as 101 Zen Stories no. 97, “Teaching the Ultimate”.",
+   "illustration": {
+    "file": "img/z07-17.webp",
+    "thumbnail": "img/z07-17-thumb.webp",
+    "note": "Redrawn so that the lantern is extinguished, with a thin wisp of smoke, as the story requires."
+   }
+  },
+  {
+   "title": "The Strawberry",
+   "master": "Traditional parable",
+   "ct": "草莓",
+   "en": "A man fleeing a tiger hung from a vine above another tiger. Mice gnawed the vine. Seeing a strawberry within reach, he tasted it.",
+   "zh": "一人避虎攀藤，下亦有虎，鼠齧其藤。見旁有草莓，遂摘而食之。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 18,
+    "entry_title": "A Parable",
+    "url": "https://www.101zenstories.info/p/18-parable.html",
+    "link_label": "101 Zen Stories, no. 18: A Parable",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-18",
+   "illustration_brief": "A traveler clings to a vine on a cliff and reaches toward a wild strawberry, tigers above and below. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional Buddhist parable, told in the collections as a parable of the Buddha. Not a biography of a Zen master.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 18,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "entry number identified; full narrative not independently checked"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 18,
+     "entry_title": "A Parable",
+     "url": "https://www.101zenstories.info/p/18-parable.html",
+     "link_label": "101 Zen Stories, no. 18: A Parable",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional Buddhist parable, not a master biography",
+   "status_kind": "traditional parable",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-18.webp",
+    "thumbnail": "img/z07-18-thumb.webp"
+   }
+  },
+  {
+   "title": "The Gates of Paradise",
+   "master": "Hakuin",
+   "ct": "天堂地獄",
+   "en": "A warrior asked about heaven and hell. Hakuin provoked him until he drew his sword, then pointed to the hell of anger. When the warrior calmed and bowed, Hakuin pointed to heaven.",
+   "zh": "武士問天堂地獄。白隱激其怒而拔劍，指出此即地獄。武士息怒行禮，師指出此即天堂。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 57,
+    "entry_title": "The Gates of Paradise",
+    "url": "https://www.101zenstories.info/p/57-gates-of-paradise.html",
+    "link_label": "101 Zen Stories, no. 57: The Gates of Paradise",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-19",
+   "illustration_brief": "A samurai lowers his sword and bows before a composed Hakuin. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Hakuin and the samurai Nobushige. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry": 57,
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "entry number identified; full narrative not independently checked"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 57,
+     "entry_title": "The Gates of Paradise",
+     "url": "https://www.101zenstories.info/p/57-gates-of-paradise.html",
+     "link_label": "101 Zen Stories, no. 57: The Gates of Paradise",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-19.webp",
+    "thumbnail": "img/z07-19-thumb.webp"
+   }
+  },
+  {
+   "title": "The Giver Should Be Thankful",
+   "master": "Seisetsu",
+   "ct": "施者感恩",
+   "en": "A merchant donated money to build a larger temple and expected thanks. Seisetsu challenged his expectation, suggesting that the giver should be grateful for the opportunity to give.",
+   "zh": "商人捐資建寺，期待道謝。清拙指出，施者亦應感謝布施之機。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 53,
+    "entry_title": "The Giver Should Be Thankful",
+    "url": "https://www.101zenstories.info/p/53-giver-should-be-thankful.html",
+    "link_label": "101 Zen Stories, no. 53: The Giver Should Be Thankful",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-20",
+   "illustration_brief": "A wealthy merchant presents a bag of coins to Seisetsu in a temple hall. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Seisetsu and the merchant Umezu. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "The Giver Should Be Thankful",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 53,
+     "entry_title": "The Giver Should Be Thankful",
+     "url": "https://www.101zenstories.info/p/53-giver-should-be-thankful.html",
+     "link_label": "101 Zen Stories, no. 53: The Giver Should Be Thankful",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied; identified as 101 Zen Stories no. 53.",
+   "illustration": {
+    "file": "img/z07-20.webp",
+    "thumbnail": "img/z07-20-thumb.webp"
+   }
+  },
+  {
+   "title": "The Silent Temple",
+   "master": "Four monks",
+   "ct": "默坐",
+   "en": "Four monks agreed to meditate in silence. One spoke about the lamp, another corrected him, a third criticized both, and the fourth congratulated himself on remaining silent.",
+   "zh": "四僧約定默坐。一僧言燈，次僧責其言，第三僧又責二人，第四僧自誇未言。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 71,
+    "entry_title": "Learning to Be Silent",
+    "url": "https://www.101zenstories.info/p/71-learning-to-be-silent.html",
+    "link_label": "101 Zen Stories, no. 71: Learning to Be Silent",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-21",
+   "illustration_brief": "Four monks sit around an oil lamp in a dark meditation hall, one gesturing as he speaks. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about four pupils of the Tendai school, set before Zen came to Japan. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "Learning to Be Silent",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 71,
+     "entry_title": "Learning to Be Silent",
+     "url": "https://www.101zenstories.info/p/71-learning-to-be-silent.html",
+     "link_label": "101 Zen Stories, no. 71: Learning to Be Silent",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied. The title hint “Learning to Be Silent” is no. 71, which matches. No. 100, “The Silent Temple”, is a different story (Shōichi of Tōfuku-ji).",
+   "illustration": {
+    "file": "img/z07-21.webp",
+    "thumbnail": "img/z07-21-thumb.webp"
+   }
+  },
+  {
+   "title": "The Black-Nosed Buddha",
+   "master": "A nun",
+   "ct": "黑鼻佛",
+   "en": "A nun burned incense before her golden Buddha and tried to direct the smoke only toward her own statue. The concentrated smoke blackened its nose.",
+   "zh": "尼供金佛，欲使香煙只向己佛，煙聚而熏黑佛鼻。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 49,
+    "entry_title": "Black-Nosed Buddha",
+    "url": "https://www.101zenstories.info/p/49-black-nosed-buddha.html",
+    "link_label": "101 Zen Stories, no. 49: Black-Nosed Buddha",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-22",
+   "illustration_brief": "A nun looks at the soot-darkened nose of a small golden Buddha beside burning incense. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about an unnamed nun. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "The Black-Nosed Buddha",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 49,
+     "entry_title": "Black-Nosed Buddha",
+     "url": "https://www.101zenstories.info/p/49-black-nosed-buddha.html",
+     "link_label": "101 Zen Stories, no. 49: Black-Nosed Buddha",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied; identified as 101 Zen Stories no. 49.",
+   "illustration": {
+    "file": "img/z07-22.webp",
+    "thumbnail": "img/z07-22-thumb.webp"
+   }
+  },
+  {
+   "title": "The Stingy Artist",
+   "master": "Gessen",
+   "ct": "畫師",
+   "en": "Gessen demanded high payment for his paintings. His apparent greed concealed charitable purposes, including helping people during famine.",
+   "zh": "月僊作畫索高價，貌似貪財，實以所得救濟饑民等。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 47,
+    "entry_title": "The Stingy Artist",
+    "url": "https://www.101zenstories.info/p/47-stingy-artist.html",
+    "link_label": "101 Zen Stories, no. 47: The Stingy Artist",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-23",
+   "illustration_brief": "Gessen paints at a desk while a wealthy patron offers payment; scrolls nearby. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about the monk-painter Gessen (月僊). A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "The Stingy Artist",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 47,
+     "entry_title": "The Stingy Artist",
+     "url": "https://www.101zenstories.info/p/47-stingy-artist.html",
+     "link_label": "101 Zen Stories, no. 47: The Stingy Artist",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied; identified as 101 Zen Stories no. 47.",
+   "illustration": {
+    "file": "img/z07-23.webp",
+    "thumbnail": "img/z07-23-thumb.webp"
+   }
+  },
+  {
+   "title": "Living Among the Poor",
+   "master": "Tosui",
+   "ct": "與貧者同住",
+   "en": "Tosui lived among the poor. A former student sought him out, but found the hardships of his teacher’s life difficult to endure.",
+   "zh": "桃水與貧者同住。舊弟子尋師而來，卻難忍其生活之苦。",
+   "source": {
+    "work": "101 Zen Stories",
+    "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+    "entry": 43,
+    "entry_title": "Zen in a Beggar's Life",
+    "url": "https://www.101zenstories.info/p/43-zen-in-beggars-life.html",
+    "link_label": "101 Zen Stories, no. 43: Zen in a Beggar's Life",
+    "checked": "Narrative compared with this entry on December 30, 2026."
+   },
+   "id": "Z07-24",
+   "illustration_brief": "Tosui and a former disciple sit among impoverished travelers in a humble shelter. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional anecdote about Tōsui. A teaching story, not a documented event.",
+   "source_original": {
+    "work": "101 Zen Stories",
+    "entry_title_or_search_hint": "Zen in a Beggar’s Life",
+    "url": "https://www.101zenstories.info/p/table-of-contents.html",
+    "verification": "verify attribution and entry before publication"
+   },
+   "references": [
+    {
+     "work": "101 Zen Stories",
+     "compiler": "Nyogen Senzaki and Paul Reps (1939)",
+     "entry": 43,
+     "entry_title": "Zen in a Beggar's Life",
+     "url": "https://www.101zenstories.info/p/43-zen-in-beggars-life.html",
+     "link_label": "101 Zen Stories, no. 43: Zen in a Beggar's Life",
+     "checked": "Narrative compared with this entry on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional anecdote",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "Entry number not supplied; identified as 101 Zen Stories no. 43.",
+   "illustration": {
+    "file": "img/z07-24.webp",
+    "thumbnail": "img/z07-24-thumb.webp"
+   }
+  },
+  {
+   "title": "The Tea Master and the Warrior",
+   "master": "Tea master",
+   "ct": "茶師與武士",
+   "en": "A tea master faced a duel. A sword teacher advised him to approach it with the same composure he brought to tea. His calm bearing persuaded his opponent to withdraw.",
+   "zh": "茶師將決鬥，劍師勸其如行茶道般安定。其從容使對手退去。",
+   "source": {
+    "work": "“Tea Master”, author unknown (modern retelling)",
+    "url": "https://www.wisdom2be.com/gems-poetry-wisdomstories/tea-master-author-unknown",
+    "link_label": "“Tea Master” (Wisdom2Be)",
+    "checked": "The retelling matches: a tea master challenged to a duel is advised to face it with the composure of the tea ceremony, and the soldier lowers his sword and leaves."
+   },
+   "id": "Z07-25",
+   "illustration_brief": "A tea master in formal robes stands calmly opposite a swordsman in an open courtyard. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "A modern retelling of a tea-master legend, with no named master. Not a documented event.",
+   "source_original": {
+    "work_or_hint": "Traditional Japanese tea-master legend; see D. T. Suzuki, Zen and Japanese Culture",
+    "url": "https://www.bdkamerica.org/",
+    "verification": "bibliographic lead only; locate exact passage before publication"
+   },
+   "references": [
+    {
+     "work": "“Tea Master”, author unknown (modern retelling)",
+     "url": "https://www.wisdom2be.com/gems-poetry-wisdomstories/tea-master-author-unknown",
+     "link_label": "“Tea Master” (Wisdom2Be)",
+     "checked": "The retelling matches: a tea master challenged to a duel is advised to face it with the composure of the tea ceremony, and the soldier lowers his sword and leaves."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "modern retelling of a legend",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "source_correction": "The supplied hint pointed to D. T. Suzuki, Zen and Japanese Culture. The 101 Zen Stories entry “The Tea Master and the Assassin” (no. 55, Sen no Rikyū) is a different story. The narrative matches the modern anonymous retelling cited here; the older source was not located.",
+   "illustration": {
+    "file": "img/z07-25.webp",
+    "thumbnail": "img/z07-25-thumb.webp"
+   }
+  },
+  {
+   "title": "The Flower Sermon",
+   "master": "Mahākāśyapa",
+   "ct": "拈花微笑",
+   "en": "In a Chan transmission legend, the Buddha held up a flower. Mahākāśyapa smiled, and the gesture became an emblem of transmission beyond words.",
+   "zh": "禪宗傳說佛陀拈花，迦葉微笑，成為不立文字傳承之象徵。",
+   "source": {
+    "work": "The Gateless Gate (無門關), case 6",
+    "url": "https://zh.wikisource.org/wiki/無門關",
+    "link_label": "無門關 (Chinese Wikisource)"
+   },
+   "id": "Z07-26",
+   "illustration_brief": "The Buddha raises a flower before an assembly; Mahākāśyapa smiles. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Chan transmission legend, first attested in Song-dynasty Chan literature, long after the Buddha. Not a historical record of the Buddha's life.",
+   "source_original": {
+    "work_or_hint": "Chan transmission legend; Gateless Gate, case 6 (overlap with Z.06)",
+    "url": "https://www.bdkamerica.org/",
+    "verification": "bibliographic lead only; locate exact passage before publication"
+   },
+   "references": [
+    {
+     "work": "The Gateless Gate (無門關), case 6",
+     "url": "https://zh.wikisource.org/wiki/無門關",
+     "link_label": "無門關 (Chinese Wikisource)"
+    },
+    {
+     "work": "Flower Sermon (overview)",
+     "url": "https://en.wikipedia.org/wiki/Flower_Sermon",
+     "link_label": "Flower Sermon (Wikipedia)"
+    }
+   ],
+   "historical_status_original": "transmission legend; duplicates Z.06 case 6; cross-link or replace with verified nonduplicate story",
+   "status_kind": "transmission legend",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "z06_cross_reference": {
+    "case": 6,
+    "title": "The Buddha raises a flower",
+    "href": "z06-koan-experience.html",
+    "note": "The same legend is case 6 of The Gateless Gate in the Z.06 koan experience."
+   },
+   "illustration": {
+    "file": "img/z07-26.webp",
+    "thumbnail": "img/z07-26-thumb.webp"
+   }
+  },
+  {
+   "title": "The Rice Mill",
+   "master": "Huineng",
+   "ct": "碓房",
+   "en": "Huineng worked pounding rice at the monastery. The account places his spiritual insight alongside ordinary labor rather than scholarly rank.",
+   "zh": "惠能於寺中舂米。故事將悟境與日常勞作相連，而不以學位論高下。",
+   "source": {
+    "work": "Platform Sutra (六祖壇經), chapter 1, 行由品",
+    "url": "https://zh.wikisource.org/wiki/六祖壇經/行由品",
+    "link_label": "Platform Sutra, 行由品 (Chinese Wikisource)",
+    "checked": "The passage 差惠能破柴踏碓，經八月餘 was located on December 30, 2026."
+   },
+   "id": "Z07-27",
+   "illustration_brief": "Huineng works a wooden rice-pounding apparatus in a monastery courtyard. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional narrative from the Platform Sutra (六祖壇經): Huineng spent more than eight months splitting firewood and treading the rice pestle (踏碓) at the Fifth Patriarch's monastery. Part of the tradition's account of Huineng, not independently documented history.",
+   "source_original": {
+    "work_or_hint": "Platform Sutra, Huineng narrative",
+    "url": "https://www.bdkamerica.org/",
+    "verification": "bibliographic lead only; locate exact passage before publication"
+   },
+   "references": [
+    {
+     "work": "Platform Sutra (六祖壇經), chapter 1, 行由品",
+     "url": "https://zh.wikisource.org/wiki/六祖壇經/行由品",
+     "link_label": "Platform Sutra, 行由品 (Chinese Wikisource)",
+     "checked": "The passage 差惠能破柴踏碓，經八月餘 was located on December 30, 2026."
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional narrative",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-27.webp",
+    "thumbnail": "img/z07-27-thumb.webp"
+   }
+  },
+  {
+   "title": "The Wall",
+   "master": "Bodhidharma",
+   "ct": "面壁",
+   "en": "Tradition depicts Bodhidharma sitting facing a wall for years. The image became a symbol of steadfast meditation.",
+   "zh": "傳說達摩多年面壁而坐，成為堅定禪修之象徵。",
+   "source": {
+    "work": "Bodhidharma (overview)",
+    "url": "https://en.wikipedia.org/wiki/Bodhidharma",
+    "link_label": "Bodhidharma (Wikipedia)"
+   },
+   "id": "Z07-28",
+   "illustration_brief": "Bodhidharma meditates facing a bare rock wall in a secluded cave. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "Traditional legend that Bodhidharma sat facing a wall for nine years. Later Chan tradition; not a contemporary historical record.",
+   "source_original": {
+    "work_or_hint": "Bodhidharma tradition; see Anthology of the Patriarchal Hall",
+    "url": "https://www.bdkamerica.org/",
+    "verification": "bibliographic lead only; locate exact passage before publication"
+   },
+   "references": [
+    {
+     "work": "Bodhidharma (overview)",
+     "url": "https://en.wikipedia.org/wiki/Bodhidharma",
+     "link_label": "Bodhidharma (Wikipedia)"
+    }
+   ],
+   "historical_status_original": "traditional anecdote; historicity not independently established",
+   "status_kind": "traditional legend",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-28.webp",
+    "thumbnail": "img/z07-28-thumb.webp"
+   }
+  },
+  {
+   "title": "Studying the Self",
+   "master": "Dōgen",
+   "ct": "學道",
+   "en": "Dōgen describes studying the self as a way toward forgetting the self. This is a teaching rather than a biographical encounter.",
+   "zh": "道元言學佛道即學自己，學自己即忘自己。此為教說，非生平逸事。",
+   "source": {
+    "work": "Dōgen, Genjōkōan",
+    "url": "https://tricycle.org/article/dogen-genjokoan/",
+    "link_label": "“To Study the Self Is to Forget the Self” (Tricycle)"
+   },
+   "id": "Z07-29",
+   "illustration_brief": "Dōgen writes at a low desk beside a meditation cushion in a quiet monastery. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "A teaching, not a story: from Dōgen's Genjōkōan (1233), “To study the Buddha way is to study the self; to study the self is to forget the self.”",
+   "source_original": {
+    "work_or_hint": "Dōgen, Genjōkōan (teaching)",
+    "url": "https://www.bdkamerica.org/",
+    "verification": "bibliographic lead only; locate exact passage before publication"
+   },
+   "references": [
+    {
+     "work": "Dōgen, Genjōkōan",
+     "url": "https://tricycle.org/article/dogen-genjokoan/",
+     "link_label": "“To Study the Self Is to Forget the Self” (Tricycle)"
+    }
+   ],
+   "historical_status_original": "teaching or biographical portrait, not a discrete story; replace if strict story count required",
+   "status_kind": "teaching",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-29.webp",
+    "thumbnail": "img/z07-29-thumb.webp"
+   }
+  },
+  {
+   "title": "The Begging Bowl",
+   "master": "Ryōkan",
+   "ct": "托鉢",
+   "en": "Ryōkan’s life as a mendicant poet is remembered for simplicity and affection for children. His bowl and games became enduring images of his way of life.",
+   "zh": "良寬以托鉢詩僧之簡樸生活及喜愛孩童著稱。鉢與童戲成其生活之象徵。",
+   "source": {
+    "work": "Ryōkan (overview)",
+    "url": "https://en.wikipedia.org/wiki/Ry%C5%8Dkan",
+    "link_label": "Ryōkan (Wikipedia)"
+   },
+   "id": "Z07-30",
+   "illustration_brief": "Ryōkan plays with village children beside a simple begging bowl in a rural lane. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+   "chinese_text_type": "modern Traditional Chinese rendering",
+   "historical_status": "A biographical portrait, not a single anecdote: Ryōkan (1758–1831), Sōtō monk, poet and calligrapher, remembered for his simple life and his fondness for children.",
+   "source_original": {
+    "work_or_hint": "Ryōkan biographical tradition; thematic portrait, not a specific anecdote",
+    "url": "https://www.bdkamerica.org/",
+    "verification": "bibliographic lead only; locate exact passage before publication"
+   },
+   "references": [
+    {
+     "work": "Ryōkan (overview)",
+     "url": "https://en.wikipedia.org/wiki/Ry%C5%8Dkan",
+     "link_label": "Ryōkan (Wikipedia)"
+    }
+   ],
+   "historical_status_original": "teaching or biographical portrait, not a discrete story; replace if strict story count required",
+   "status_kind": "biographical portrait",
+   "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
+   "illustration": {
+    "file": "img/z07-30.webp",
+    "thumbnail": "img/z07-30-thumb.webp"
+   }
+  }
+ ]
+}
