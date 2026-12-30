@@ -122,6 +122,9 @@ def slots(nid, code, title, prompt, links):
     if nid == "z-04":
         L.append('<p class="zen-exp-link"><a href="zen/z04/index.html">Direct Experience: an experiential laboratory in six exercises →</a></p>')
         L.append('<p class="zen-why">Editorial link. Opens the laboratory written for this monograph: attentive listening, looking without labeling, sensory awareness, observation and interpretation, silence, and change. The philosophical significance of each exercise is revealed after it is done. Use the browser’s Back button to return.</p>')
+    elif nid == "z-08":
+        L.append('<p class="zen-exp-link"><a href="zen/z08/index.html">Zen in Everyday Life: twelve everyday practices →</a></p>')
+        L.append('<p class="zen-why">Editorial link. Opens the collection written for this monograph: mindful eating, tea, walking, gardening, cooking, work, listening, simplicity, art, acceptance, silence and living in the present, each with a practical activity. Use the browser’s Back button to return.</p>')
     elif nid == "z-05":
         L.append('<p class="zen-exp-link"><a href="zen/z05/index.html">Meditation and Zazen: a daily practice environment →</a></p>')
         L.append('<p class="zen-why">Editorial link. Opens the practice environment written for this monograph: sitting postures including a chair, guided zazen, natural breathing awareness, shikantaza, walking meditation, and a timer with optional bells and a silent mode. Use the browser’s Back button to return.</p>')

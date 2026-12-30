@@ -298,3 +298,6 @@ section.lab.box,.lab .box{background:rgba(255,250,238,.9)}
 
 /* the hidden attribute must win over display rules */
 [hidden]{display:none !important}
+
+/* Keep the breadcrumb clear of the maple-leaf decoration on narrow screens. */
+@media (max-width: 600px){ .mast{padding-top:58px} }

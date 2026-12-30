@@ -1,0 +1,639 @@
+{
+ "references": {
+  "sep-jpzen": [
+   "Stanford Encyclopedia of Philosophy: Japanese Zen Buddhist Philosophy",
+   "https://plato.stanford.edu/entries/japanese-zen/"
+  ],
+  "sep-chan": [
+   "Stanford Encyclopedia of Philosophy: Chan Buddhism",
+   "https://plato.stanford.edu/entries/buddhism-chan/"
+  ],
+  "sep-aesth": [
+   "Stanford Encyclopedia of Philosophy: Japanese Aesthetics",
+   "https://plato.stanford.edu/entries/japanese-aesthetics/"
+  ],
+  "sep-dao": [
+   "Stanford Encyclopedia of Philosophy: Daoism",
+   "https://plato.stanford.edu/entries/daoism/"
+  ],
+  "ati-sati": [
+   "Access to Insight: Satipaṭṭhāna Sutta (MN 10), Frames of Reference, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/mn/mn.010.than.html"
+  ],
+  "sc-mn10": [
+   "SuttaCentral: Satipaṭṭhāna Sutta (MN 10), translated by Bhikkhu Sujato",
+   "https://suttacentral.net/mn10/en/sujato"
+  ],
+  "ati-phena": [
+   "Access to Insight: Pheṇa Sutta (SN 22.95), Foam, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.095.than.html"
+  ],
+  "szc-fukan": [
+   "Soto Zen: Fukanzazengi (Universal Recommendation for Zazen), by Dōgen",
+   "https://www.sotozen.com/eng/practice/sutra/pdf/01/02.pdf"
+  ],
+  "wp-tenzo": [
+   "Wikipedia: Tenzo Kyōkun (general reference)",
+   "https://en.wikipedia.org/wiki/Tenzo_Ky%C5%8Dkun"
+  ],
+  "wp-baizhang": [
+   "Wikipedia: Baizhang Huaihai (general reference)",
+   "https://en.wikipedia.org/wiki/Baizhang_Huaihai"
+  ],
+  "wp-samu": [
+   "Wikipedia: Samu (Zen) (general reference)",
+   "https://en.wikipedia.org/wiki/Samu_(Zen)"
+  ],
+  "wp-tea": [
+   "Wikipedia: Japanese tea ceremony (general reference)",
+   "https://en.wikipedia.org/wiki/Japanese_tea_ceremony"
+  ],
+  "wp-haiku": [
+   "Wikipedia: Haiku (general reference)",
+   "https://en.wikipedia.org/wiki/Haiku"
+  ],
+  "zs-cup": [
+   "101 Zen Stories, no. 1: A Cup of Tea (modern retelling collection)",
+   "https://www.101zenstories.info/p/1-cup-of-tea.html"
+  ]
+ },
+ "groups": [
+  {
+   "id": "food",
+   "img": "food",
+   "en": "Food and Tea",
+   "zh": "飲食與茶",
+   "blurb": "Eating, tea and cooking, done with full attention.",
+   "items": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "id": "nature",
+   "img": "garden",
+   "en": "Walking and Nature",
+   "zh": "行走與自然",
+   "blurb": "Moving through the day, and caring for growing things.",
+   "items": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "work",
+   "img": "work",
+   "en": "Work and People",
+   "zh": "工作與人際",
+   "blurb": "Ordinary tasks, listening, and a simpler way of living.",
+   "items": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "art",
+   "img": "art",
+   "en": "Art and Creativity",
+   "zh": "藝術與創造",
+   "blurb": "Brush, ink and a few words.",
+   "items": [
+    9
+   ]
+  },
+  {
+   "id": "quiet",
+   "img": "quiet",
+   "en": "Change, Quiet and the Present",
+   "zh": "變化、寂靜與當下",
+   "blurb": "Meeting change, enjoying quiet, and living where you are.",
+   "items": [
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "kind": "checklist",
+   "en": "Mindful Eating",
+   "zh": "正念飲食",
+   "terms": "Eating · Chinese 飲食",
+   "hook": "When did you last taste the first bite of a meal?",
+   "intro": "Most meals are eaten while doing something else: reading, scrolling, talking, planning. Eating with attention is one of the simplest ways to bring practice into an ordinary day, because it happens several times every day.",
+   "activityTitle": "One mindful meal",
+   "steps": [
+    "Before you begin, pause for one breath and look at the food: colours, shapes, steam.",
+    "Notice the smell before the first bite.",
+    "Put down the spoon or chopsticks between bites.",
+    "Chew slowly and notice texture and taste as they change.",
+    "When your mind wanders to the next task, notice it and return to the food.",
+    "At the end, notice the feeling of having eaten, and thank whoever grew or prepared the food."
+   ],
+   "reflect": "Which sense — sight, smell, taste, texture — did you usually miss?",
+   "context": [
+    "In Zen monasteries, meals are traditionally eaten in silence and with formal attention, as part of practice rather than apart from it.",
+    "The phrase “mindful eating” is widely used in modern mindfulness teaching. The underlying idea, knowing clearly what one is doing while doing it, is found in early Buddhist instructions on mindfulness, such as the Satipaṭṭhāna Sutta."
+   ],
+   "connections": [
+    [
+     "../z07/story-01.html",
+     "Z.07, story 1: The Empty Cup",
+     "Receiving with an open mind."
+    ],
+    [
+     "../z04/lab-03.html",
+     "Z.04, exercise 3: Sensory Awareness",
+     "Noticing the senses directly."
+    ],
+    [
+     "../z02/teaching-12.html",
+     "Z.02, teaching 12: Ordinary Mind and Everyday Awareness",
+     "Awareness in ordinary activity."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen",
+    "ati-sati"
+   ]
+  },
+  {
+   "kind": "checklist",
+   "en": "The Art of Tea",
+   "zh": "茶道",
+   "terms": "Tea · Japanese chadō / sadō 茶道 · Chinese 茶道",
+   "hook": "A cup of tea takes only a few minutes. What if those minutes were entirely yours?",
+   "intro": "Preparing and drinking tea has long been linked with Zen in Japan. The gestures are simple — heating water, measuring leaves, pouring, holding the cup — and that simplicity makes tea a good place to practise attention.",
+   "activityTitle": "Make one cup of tea with attention",
+   "steps": [
+    "Choose any tea you like. Put away your phone.",
+    "Watch the water as it heats, and listen to it.",
+    "Measure the tea and notice its colour and smell.",
+    "Pour slowly. Watch the colour spread through the water.",
+    "Hold the cup in both hands and feel its warmth.",
+    "Drink in three or four sips, pausing between them.",
+    "When you finish, rinse the cup and put things back in order."
+   ],
+   "reflect": "Was there a moment when you were only making tea, and nothing else?",
+   "context": [
+    "The Japanese tea ceremony developed in close connection with Zen, and its ideals of simplicity, quiet and respect are often described in Zen terms.",
+    "The well-known story “A Cup of Tea”, in which a professor’s cup is already full, is a modern retelling. It is retold in Z.07, story 1, The Empty Cup."
+   ],
+   "connections": [
+    [
+     "../z07/story-01.html",
+     "Z.07, story 1: The Empty Cup",
+     "The full cup that cannot receive more."
+    ],
+    [
+     "../z07/story-25.html",
+     "Z.07, story 25: The Tea Master and the Warrior",
+     "Tea and composure."
+    ],
+    [
+     "topic-01.html",
+     "Topic 1: Mindful Eating",
+     "Attention to taste and smell."
+    ]
+   ],
+   "refs": [
+    "wp-tea",
+    "zs-cup",
+    "sep-aesth"
+   ]
+  },
+  {
+   "kind": "checklist",
+   "en": "Mindful Walking",
+   "zh": "正念行走",
+   "terms": "Walking · Chinese 行走 · 經行 kinhin",
+   "hook": "You probably walk thousands of steps a day. How many of them do you notice?",
+   "intro": "Walking to the bus, to the kitchen or around the block can become a short practice. Unlike formal walking meditation, everyday walking happens anyway; the only change is to bring attention to it.",
+   "activityTitle": "A ten-minute walk",
+   "steps": [
+    "Choose a short route you know well.",
+    "Begin by standing still and feeling your feet on the ground.",
+    "Walk at a natural pace. Feel the lifting, moving and placing of each foot.",
+    "Notice three things you see, three sounds, and the air on your skin.",
+    "If you hurry or drift into planning, slow down for a few steps.",
+    "At the end, stand still again for one breath."
+   ],
+   "reflect": "What did you notice on a route you thought you knew completely?",
+   "context": [
+    "Formal walking meditation in Zen, kinhin, is practised slowly between periods of sitting, often with the hands held in front of the chest. Z.05 describes it.",
+    "Early Buddhist mindfulness instructions also include knowing, while walking, that one is walking. Everyday mindful walking is a modern adaptation of these practices for ordinary life."
+   ],
+   "connections": [
+    [
+     "../z05/page-05.html",
+     "Z.05, practice 5: Walking Meditation — Kinhin",
+     "The formal Zen walking practice."
+    ],
+    [
+     "../z04/lab-03.html",
+     "Z.04, exercise 3: Sensory Awareness",
+     "Noticing the feet and the senses."
+    ],
+    [
+     "../z02/teaching-12.html",
+     "Z.02, teaching 12: Ordinary Mind and Everyday Awareness",
+     "Practice within ordinary movement."
+    ]
+   ],
+   "refs": [
+    "sc-mn10",
+    "ati-sati",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "kind": "checklist",
+   "en": "Gardening and Nature",
+   "zh": "園藝與自然",
+   "terms": "Nature · Chinese 自然 · 園藝 gardening",
+   "hook": "A single plant on a windowsill can teach patience.",
+   "intro": "Gardening asks us to work with conditions we do not control: weather, seasons, soil. Even without a garden, caring for one plant, or simply spending time outdoors, brings attention to growth and change.",
+   "activityTitle": "Ten minutes with a plant",
+   "steps": [
+    "Choose a plant, a tree, or a patch of sky and ground near you.",
+    "Look closely: leaves, stems, soil, insects, signs of new growth or decay.",
+    "If you are caring for it, water or tend it slowly, noticing what your hands do.",
+    "Notice what the plant needs that you cannot provide by force.",
+    "Before leaving, look once more, as if seeing it for the first time."
+   ],
+   "reflect": "What changed in the plant, or in you, while you were paying attention?",
+   "context": [
+    "Chan and Zen monasteries traditionally included work in the fields and gardens, and Zen arts such as garden design reflect close attention to natural forms.",
+    "Daoist thought, which influenced Chan, values naturalness and acting in accord with the way things are. These are related traditions, not the same teaching."
+   ],
+   "connections": [
+    [
+     "../z07/story-26.html",
+     "Z.07, story 26: The Flower Sermon",
+     "A flower as a direct teaching."
+    ],
+    [
+     "topic-10.html",
+     "Topic 10: Acceptance and Impermanence",
+     "Growth and decay."
+    ],
+    [
+     "../../reason-revelation-experience.html#wu-wei",
+     "Wu wei: a practical example (essay 3)",
+     "Acting in accord with things, in this book."
+    ]
+   ],
+   "refs": [
+    "sep-chan",
+    "sep-dao",
+    "sep-aesth"
+   ]
+  },
+  {
+   "kind": "checklist",
+   "en": "Cooking as Practice",
+   "zh": "烹飪即修行",
+   "terms": "Tenzo · Japanese 典座 · Chinese 典座 cooking practice",
+   "hook": "Chopping vegetables can be as much a practice as sitting on a cushion.",
+   "intro": "In Zen monasteries the head cook, the tenzo, holds an important office. Dōgen’s Tenzo Kyōkun, Instructions for the Cook, treats preparing food for the community as a practice of care and attention.",
+   "activityTitle": "Cook one simple dish attentively",
+   "steps": [
+    "Choose a simple dish you know well.",
+    "Before starting, gather the ingredients and tools and look at them.",
+    "Wash and chop slowly. Notice sounds, colours and smells.",
+    "Do one thing at a time: chopping, stirring, waiting.",
+    "Taste and adjust, rather than following the recipe blindly.",
+    "Serve with care, and clean as you go."
+   ],
+   "reflect": "Where in cooking do you usually rush, and what happens when you don’t?",
+   "context": [
+    "Dōgen wrote Tenzo Kyōkun in 1237 as instructions for the monastery cook. It presents cooking as a wholehearted practice, not a lesser task.",
+    "The details of monastic cooking belong to that tradition. At home, the same spirit can be tried in any simple meal."
+   ],
+   "connections": [
+    [
+     "topic-01.html",
+     "Topic 1: Mindful Eating",
+     "From preparing food to eating it."
+    ],
+    [
+     "../z07/story-27.html",
+     "Z.07, story 27: The Rice Mill",
+     "Daily work in the life of a Zen master."
+    ],
+    [
+     "../z02/teaching-14.html",
+     "Z.02, teaching 14: The Relationship between Practice and Realization",
+     "Practice in activity, associated with Dōgen."
+    ]
+   ],
+   "refs": [
+    "wp-tenzo",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "kind": "checklist",
+   "en": "Work as Meditation",
+   "zh": "工作即禪修",
+   "terms": "Samu · Japanese 作務 · Chinese 作務 work practice",
+   "hook": "Washing dishes, answering email, sweeping the floor: most of life is work.",
+   "intro": "If practice happened only on a cushion, it would fill a small part of the day. Zen monasteries have long treated daily work, called samu, as practice. The same attitude can be brought to ordinary jobs and chores.",
+   "activityTitle": "One task, done completely",
+   "steps": [
+    "Choose one ordinary task: washing dishes, folding clothes, tidying a desk.",
+    "Decide to do only this task until it is finished.",
+    "Notice the movements of your hands and the feel of the objects.",
+    "When you want to hurry to the next thing, notice the urge.",
+    "Finish the task, including putting things away.",
+    "Pause for one breath before starting the next task."
+   ],
+   "reflect": "What changed when the task was not just something to get out of the way?",
+   "context": [
+    "Baizhang, a Tang-dynasty Chan master, is traditionally associated with monastic rules that gave work a central place in community life. A saying attributed to him links a day without work to a day without eating.",
+    "In Pirsig’s writing on motorcycle maintenance, “gumption” is the enthusiasm that carries a person through a difficult task. It is an editorial comparison with wholehearted work, not a Zen teaching."
+   ],
+   "connections": [
+    [
+     "../z07/story-27.html",
+     "Z.07, story 27: The Rice Mill",
+     "Huineng’s work in the monastery."
+    ],
+    [
+     "../z01/milestone-06.html",
+     "Z.01, milestone 6",
+     "Chan monastic life and its development."
+    ],
+    [
+     "../../robert-pirsig.html#gumption",
+     "Gumption (Pirsig essay)",
+     "Wholehearted work, an editorial comparison."
+    ]
+   ],
+   "refs": [
+    "wp-baizhang",
+    "wp-samu",
+    "sep-chan"
+   ]
+  },
+  {
+   "kind": "listen",
+   "en": "Listening and Relationships",
+   "zh": "聆聽與人際關係",
+   "terms": "Listening · Chinese 聆聽 · 傾聽",
+   "hook": "How often do we listen while already preparing our reply?",
+   "intro": "Listening well is a gift to the other person, and a practice for ourselves. It means letting someone finish, noticing our urge to judge or advise, and responding to what was actually said.",
+   "activityTitle": "Three minutes of listening",
+   "steps": [
+    "In your next conversation, decide to listen for three minutes without interrupting. You can start the three-minute timer below, or simply keep it in mind.",
+    "Give the speaker your attention: face them, and put down the phone.",
+    "When you notice yourself planning a reply, let the plan go and return to listening.",
+    "Notice the tone and feeling behind the words, not only the words.",
+    "Before answering, pause for one breath.",
+    "If helpful, say back briefly what you heard, and ask if you understood."
+   ],
+   "reflect": "What did you hear that you might have missed while preparing your answer?",
+   "context": [
+    "Zen stories often show teachers responding directly to the person in front of them, rather than to a prepared idea.",
+    "Modern advice on “deep listening” or “active listening” comes largely from contemporary communication and counselling practice. It is compatible with Zen attention, but it is not a classical Zen teaching."
+   ],
+   "connections": [
+    [
+     "../z04/lab-01.html",
+     "Z.04, exercise 1: Attentive Listening",
+     "Listening to sounds as sounds."
+    ],
+    [
+     "../z07/story-03.html",
+     "Z.07, story 3: Is That So?",
+     "Receiving what is said without reacting."
+    ],
+    [
+     "../z02/teaching-13.html",
+     "Z.02, teaching 13: Compassion and Wisdom",
+     "Care for others in practice."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen",
+    "ati-sati"
+   ]
+  },
+  {
+   "kind": "checklist",
+   "en": "Simplicity and Nonattachment",
+   "zh": "簡樸與無執",
+   "terms": "Nonattachment · Chinese 無執 · 簡樸 simplicity",
+   "hook": "Look around the room. How many things do you own, and how many own a piece of your attention?",
+   "intro": "Simplicity is not about owning nothing. It is about noticing how we hold on to possessions, habits and expectations, and choosing what really matters.",
+   "activityTitle": "One drawer, one shelf",
+   "steps": [
+    "Choose one small space: a drawer, a shelf, a folder on your computer.",
+    "Take everything out and look at each item.",
+    "For each item, notice whether you use it, value it, or simply keep it.",
+    "Notice any feeling of reluctance to let something go.",
+    "Return what you need, neatly. Pass on or recycle what you do not.",
+    "Notice how the space feels afterwards."
+   ],
+   "reflect": "What were you holding on to, and what did it represent?",
+   "context": [
+    "Nonattachment in Buddhism means not clinging to things, views or experiences as if they were permanent and could secure lasting satisfaction. It does not mean indifference.",
+    "Zen stories often value a simple life and freedom from possessions, as in the stories of monks who owned very little."
+   ],
+   "connections": [
+    [
+     "../z02/teaching-07.html",
+     "Z.02, teaching 7: Nonattachment",
+     "The teaching of nonattachment."
+    ],
+    [
+     "../z07/story-02.html",
+     "Z.07, story 2: The Moon Cannot Be Stolen",
+     "A thief finds nothing to take."
+    ],
+    [
+     "../z07/story-24.html",
+     "Z.07, story 24: Living Among the Poor",
+     "Simplicity in daily life."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen",
+    "ati-phena"
+   ]
+  },
+  {
+   "kind": "art",
+   "en": "Zen Art and Creativity",
+   "zh": "禪藝與創造",
+   "terms": "Ink painting · Japanese sumi-e 墨絵 · haiku 俳句",
+   "hook": "One brushstroke is enough to show where your attention is.",
+   "intro": "Ink painting, calligraphy and short poems have long been practised alongside Zen. They value simplicity, spontaneity and leaving space. You do not need skill to try: a single stroke, made with full attention, is a complete practice.",
+   "activityTitle": "One stroke, and a small poem",
+   "steps": [
+    "Draw one stroke on the canvas below, slowly, in a single movement. Or use a real brush and paper.",
+    "Look at the stroke: its beginning, its weight, its end.",
+    "Clear the canvas and try again, without trying to improve it.",
+    "Then write a short poem of three lines about something you noticed today. Like a haiku, let it be brief and concrete; it does not need to follow a syllable count.",
+    "Read it once, aloud if you can."
+   ],
+   "reflect": "Did you draw what you planned, or what your hand did?",
+   "context": [
+    "Japanese ink painting and haiku are associated with aesthetic ideals such as simplicity and suggestion, and some of their masters were influenced by Zen.",
+    "These arts have their own histories. Calling them “Zen art” is common, but it is a broad label rather than a precise description."
+   ],
+   "connections": [
+    [
+     "../z07/story-09.html",
+     "Z.07, story 9: The Last Poem",
+     "A poem at the end of life."
+    ],
+    [
+     "../z07/story-23.html",
+     "Z.07, story 23: The Stingy Artist",
+     "Art and generosity."
+    ],
+    [
+     "../z02/teaching-01.html",
+     "Z.02, teaching 1: Direct Experience beyond Conceptual Knowledge",
+     "Expression before explanation."
+    ]
+   ],
+   "refs": [
+    "sep-aesth",
+    "wp-haiku",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "kind": "checklist",
+   "en": "Acceptance and Impermanence",
+   "zh": "接受與無常",
+   "terms": "Impermanence · Sanskrit anitya · Chinese 無常 · 接受 acceptance",
+   "hook": "Everything you see around you is changing, including you.",
+   "intro": "Impermanence is easy to agree with and hard to live with. Acceptance does not mean approving of everything; it means seeing clearly what is happening, including what we cannot change, before reacting.",
+   "activityTitle": "Noticing change in one day",
+   "steps": [
+    "In the morning, look out of a window and notice the light, the weather and the season.",
+    "During the day, notice one thing that changed: a mood, a plan, the weather, someone’s face.",
+    "In the evening, look out of the same window again.",
+    "Think of one thing today that did not go as you wished. Notice how you responded.",
+    "Ask: what part of this can I change, and what part can I only accept?"
+   ],
+   "reflect": "Where did you resist a change today, and what did that resistance feel like?",
+   "context": [
+    "Impermanence is a foundational Buddhist teaching: conditioned things arise, change and pass away.",
+    "Acceptance in this sense is not passivity. It is a clear seeing that allows a fitting response."
+   ],
+   "connections": [
+    [
+     "../z02/teaching-04.html",
+     "Z.02, teaching 4: Impermanence — Anitya",
+     "The teaching of impermanence."
+    ],
+    [
+     "../z04/lab-06.html",
+     "Z.04, exercise 6: Awareness of Change and Impermanence",
+     "Observing change directly."
+    ],
+    [
+     "../z07/story-18.html",
+     "Z.07, story 18: The Strawberry",
+     "A parable of a passing moment."
+    ]
+   ],
+   "refs": [
+    "ati-phena",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "kind": "silence",
+   "en": "Silence and Solitude",
+   "zh": "寂靜與獨處",
+   "terms": "Silence · Chinese 寂靜 · 獨處 solitude",
+   "hook": "When were you last alone, with nothing playing and nothing to do?",
+   "intro": "Silence can feel uncomfortable at first, because it leaves us with our own thoughts. A few quiet minutes each day can become a place to rest and to notice what is usually drowned out.",
+   "activityTitle": "Five quiet minutes",
+   "steps": [
+    "Choose a time and place where you will not be interrupted, if possible.",
+    "Turn off sounds from devices.",
+    "Sit comfortably and let the quiet be as it is.",
+    "Notice sounds that arise within the silence, and thoughts that arise too.",
+    "When the five minutes end, notice how you feel before picking anything up."
+   ],
+   "reflect": "What did you notice in the quiet that you usually do not hear?",
+   "context": [
+    "Silence has a special place in Zen, in meditation, in monastic routine, and in stories where a teacher’s silence is itself a response.",
+    "Solitude in this sense is not loneliness. It is time without distraction, which can support attention and kindness toward others."
+   ],
+   "connections": [
+    [
+     "../z04/lab-05.html",
+     "Z.04, exercise 5: Experiencing Silence",
+     "A one-minute exercise in silence."
+    ],
+    [
+     "../z07/story-21.html",
+     "Z.07, story 21: The Silent Temple",
+     "Silence and the commenting mind."
+    ],
+    [
+     "../z05/page-04.html",
+     "Z.05, practice 4: Shikantaza — Just Sitting",
+     "Silent sitting."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen",
+    "szc-fukan"
+   ]
+  },
+  {
+   "kind": "day",
+   "en": "Living in the Present",
+   "zh": "活在當下",
+   "terms": "Present moment · Chinese 當下 · 活在當下",
+   "hook": "The present moment is the only place where life is actually lived.",
+   "intro": "All the topics in this section point to the same thing: being fully in whatever you are doing. Living in the present does not mean ignoring the past or the future. It means not being lost in them while the present passes.",
+   "activityTitle": "Three moments today",
+   "steps": [
+    "Choose three ordinary moments: for example, waking up, opening a door, and washing your hands.",
+    "At each moment, pause for one breath.",
+    "Notice where you are, what you are doing, and what you sense.",
+    "Then continue the activity with that attention for a little while.",
+    "At the end of the day, recall the three moments."
+   ],
+   "reflect": "Which moment was easiest to remember, and which did you forget?",
+   "context": [
+    "Zen teaching often stresses the present activity: when walking, walking; when eating, eating. Dōgen’s writings on practice likewise treat practice and everyday activity as inseparable.",
+    "“Living in the present” is also a common phrase in modern self-help writing. Here it is used in the sense of attentive presence in daily activity."
+   ],
+   "connections": [
+    [
+     "../z07/story-15.html",
+     "Z.07, story 15: The Present Moment",
+     "A story about this very moment."
+    ],
+    [
+     "../z02/teaching-12.html",
+     "Z.02, teaching 12: Ordinary Mind and Everyday Awareness",
+     "Ordinary activity as practice."
+    ],
+    [
+     "../../robert-pirsig.html#zen-taoism",
+     "Pirsig’s Zen Buddhism and Taoism (Pirsig essay)",
+     "Zen and everyday life, in this book."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen",
+    "sep-chan",
+    "szc-fukan"
+   ]
+  }
+ ]
+}
