@@ -2433,6 +2433,19 @@
     "直接經驗",
     "Experiential laboratory"
    ]
+  },
+  {
+   "id": "z05-practice",
+   "label": "Z.05 — Meditation and Zazen: daily practice environment",
+   "anchor": "zen/z05/index.html",
+   "term": "Meditation and Zazen",
+   "people": [],
+   "text": "The daily practice environment in Zen node Z.05: sitting postures including a chair alternative, guided zazen, natural breathing awareness, shikantaza, walking meditation (kinhin), and an adjustable timer with optional opening and closing bells and a silent practice mode. Each page separates traditional practice from scientifically established findings. Editorial content.",
+   "sub": "Zen interactive experience",
+   "aliases": [
+    "禪修與坐禪",
+    "Zazen practice"
+   ]
   }
  ],
  "relations": [
@@ -4872,6 +4885,53 @@
    "why": "Sensory awareness and observing change include noticing the breath.",
    "ref": "zen/z04/lab-03.html",
    "l": "includes"
+  },
+  {
+   "s": "c:z05-practice",
+   "t": "c:z-05",
+   "k": "part",
+   "why": "The daily practice environment is the interactive experience of Zen node Z.05 — Meditation and Zazen, reached from the node's Interactive experiences part.",
+   "ref": "zen.html#z-05-interactive-slot"
+  },
+  {
+   "s": "c:z05-practice",
+   "t": "c:z04-lab",
+   "k": "relates",
+   "why": "The practice environment follows the Z.04 laboratory of direct experience: listening, silence and observing the breath lead into sitting practice.",
+   "ref": "zen/z05/page-03.html",
+   "l": "continues"
+  },
+  {
+   "s": "c:z05-practice",
+   "t": "c:z03-lab",
+   "k": "relates",
+   "why": "Observing spontaneous thoughts in the Z.03 laboratory is practised in zazen, where thoughts are noticed and allowed to pass.",
+   "ref": "zen/z05/page-02.html",
+   "l": "practised in"
+  },
+  {
+   "s": "c:z05-practice",
+   "t": "c:breath-attention",
+   "k": "relates",
+   "why": "Natural breathing awareness rests attention on the breath without forcing it.",
+   "ref": "zen/z05/page-03.html",
+   "l": "practises"
+  },
+  {
+   "s": "c:z05-practice",
+   "t": "c:z02-teachings",
+   "k": "relates",
+   "why": "The practice pages link to Z.02 teachings such as ordinary mind and everyday awareness, and practice and realization.",
+   "ref": "zen/z05/page-02.html",
+   "l": "draws on"
+  },
+  {
+   "s": "c:z05-practice",
+   "t": "c:z07-stories",
+   "k": "relates",
+   "why": "The posture page links to the Z.07 story of Bodhidharma’s steady sitting.",
+   "ref": "zen/z05/page-01.html",
+   "l": "linked to"
   }
  ]
 }

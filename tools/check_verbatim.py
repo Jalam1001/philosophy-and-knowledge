@@ -16,7 +16,7 @@ img/zen/zen-poster.png (same bytes) on the page. Editorial additions inside the 
 out of the comparison; the page's own CSS must be the manuscript's CSS, scoped to .zen-page.
 
 Also checks that the Z.06 introduction (manuscripts/z06-koans.html) is published unchanged, byte for byte, as
-zen/z06-koans.html, and that the Z.06 experience (manuscripts/z06-koan-experience.html, the untouched original)
+zen/z06-koans.html, apart from the shared navigation bar added in v0.10, and that the Z.06 experience (manuscripts/z06-koan-experience.html, the untouched original)
 is published as zen/z06-koan-experience.html with exactly the v0.7.2 corrections listed in Z06_EXP_FIXES
 (cases 39, 4 and 20, and a visually hidden h1) and nothing else.
 """
@@ -166,10 +166,26 @@ Z06_EXP_FIXES = [
      ".visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}\n"
      '</style></head><body><main><h1 class="visually-hidden">Zen · 48 Koans</h1>'),
 ]
+# The shared Zen navigation (tools/add_zen_nav.py, v0.10) adds exactly one stylesheet link and one navigation bar
+# to the Z.06 introduction. Removing exactly that addition must give the supplied manuscript byte for byte.
+Z06_NAV_CSS = '<link rel="stylesheet" href="nav.css" data-zen-nav>'
+Z06_NAV_BAR = ('<!-- zen-nav:start -->\n'
+ '<nav class="zen-nav zen-nav-section" aria-label="Zen sections">\n'
+ '<a class="zen-nav-prev" href="z05/index.html" aria-label="Previous section: Z.05 Meditation and Zazen"><span aria-hidden="true">←</span> Z.05</a>\n'
+ '<a class="zen-nav-home" href="../zen.html" aria-label="Zen home">Zen home</a>\n'
+ '<a class="zen-nav-home" href="../index.html" aria-label="Home, the main page">Home</a>\n'
+ '<a class="zen-nav-next" href="z07/index.html" aria-label="Next section: Z.07 Zen Masters and Their Stories">Z.07 <span aria-hidden="true">→</span></a>\n'
+ '</nav>\n'
+ '<!-- zen-nav:end -->\n')
 ms_b = (ROOT / "manuscripts" / "z06-koans.html").read_bytes()
 pub = ROOT / "zen" / "z06-koans.html"
-if pub.exists() and pub.read_bytes() == ms_b:
-    print(f"OK  zen/z06-koans.html: identical bytes to manuscripts/z06-koans.html ({len(ms_b)} bytes)")
+pub_b = pub.read_bytes() if pub.exists() else None
+if pub_b is not None and pub_b != ms_b:
+    t = pub_b.decode("utf-8")
+    if t.count(Z06_NAV_CSS) == 1 and t.count(Z06_NAV_BAR) == 1:
+        pub_b = t.replace(Z06_NAV_CSS, "", 1).replace(Z06_NAV_BAR, "", 1).encode("utf-8")
+if pub_b is not None and pub_b == ms_b:
+    print(f"OK  zen/z06-koans.html: identical to manuscripts/z06-koans.html ({len(ms_b)} bytes), apart from the shared navigation bar")
 else:
     bad += 1
     print("DIFF zen/z06-koans.html vs manuscripts/z06-koans.html: " + ("published file missing" if not pub.exists() else "bytes differ"))
