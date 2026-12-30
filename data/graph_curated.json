@@ -2394,6 +2394,19 @@
     "Zen history",
     "Zen timeline"
    ]
+  },
+  {
+   "id": "z02-teachings",
+   "label": "Z.02 — Foundational Teachings: 14 illustrated teachings",
+   "anchor": "zen/z02/index.html",
+   "term": "Foundational Teachings",
+   "people": [],
+   "text": "The illustrated collection in Zen node Z.02: 14 teachings in five themes — seeing directly (direct experience, suchness, nonduality), change and conditions (impermanence, non-self, dependent origination, emptiness), Buddha-nature and letting go (Buddha-nature, nonattachment), everyday mind (beginner's mind, ordinary mind), and awakening, practice and compassion (sudden and gradual, practice and realization, compassion and wisdom). Each teaching begins with a short exercise, and is labelled as a foundational Buddhist teaching or as a concept especially associated with Chan and Zen. Editorial content.",
+   "sub": "Zen interactive experience",
+   "aliases": [
+    "禪宗基礎教義",
+    "Foundational teachings of Zen"
+   ]
   }
  ],
  "relations": [
@@ -4614,6 +4627,84 @@
    "k": "parallel",
    "why": "Editorial comparison: Chan presented itself as a direct transmission of awakening from teacher to disciple, set beside direct spiritual experience in this book.",
    "ref": "zen/z01/milestone-04.html"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:z-02",
+   "k": "part",
+   "why": "The illustrated collection of 14 teachings is the interactive experience of Zen node Z.02 — Foundational Teachings, reached from the node's Interactive experiences part.",
+   "ref": "zen.html#z-02-interactive-slot"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:z01-timeline",
+   "k": "relates",
+   "why": "The teachings grew within the history traced in Z.01, from the early Buddhist teachings of impermanence and non-self to Dōgen's teaching that practice and realization are one.",
+   "ref": "zen/z02/teaching-14.html",
+   "l": "historical setting in"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:z06-koans",
+   "k": "relates",
+   "why": "Several teachings link to koans of The Gateless Gate: Zhaozhou's dog on Buddha-nature, ordinary mind, and neither wind nor flag.",
+   "ref": "zen/z02/teaching-12.html",
+   "l": "illustrated by"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:z07-stories",
+   "k": "relates",
+   "why": "The teachings link to Z.07 stories such as The Empty Cup, The Two Monks and Studying the Self instead of retelling them.",
+   "ref": "zen/z02/teaching-07.html",
+   "l": "illustrated by"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:usefulness-of-emptiness",
+   "k": "parallel",
+   "why": "Editorial comparison: the emptiness of Buddhist teaching is set beside the usefulness of emptiness in chapter 11 of the Tao Te Ching; the two are not the same doctrine.",
+   "ref": "zen/z02/teaching-03.html"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:taoism",
+   "k": "relates",
+   "why": "Early Chinese translators sometimes used Daoist vocabulary for Buddhist ideas such as emptiness; presented as historical background, not shared doctrine.",
+   "ref": "zen/z02/teaching-03.html",
+   "l": "historical background"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:consciousness",
+   "k": "relates",
+   "why": "Non-self and ordinary mind examine the sense of self and awareness, questions also raised by the book's discussions of consciousness.",
+   "ref": "zen/z02/teaching-05.html",
+   "l": "examines"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:z-05",
+   "k": "relates",
+   "why": "Practice and realization and beginner's mind are approached through zazen, the sitting meditation of Z.05 — Meditation and Zazen.",
+   "ref": "zen/z02/teaching-14.html",
+   "l": "practised through"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:direct-experience",
+   "k": "relates",
+   "why": "Direct experience beyond conceptual knowledge is the first of the 14 teachings.",
+   "ref": "zen/z02/teaching-01.html",
+   "l": "opens with"
+  },
+  {
+   "s": "c:z02-teachings",
+   "t": "c:z-08",
+   "k": "relates",
+   "why": "Ordinary mind and everyday awareness connect the teachings with Z.08 — Zen in Everyday Life.",
+   "ref": "zen/z02/teaching-12.html",
+   "l": "everyday side of"
   }
  ]
 }
