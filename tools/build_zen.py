@@ -120,7 +120,8 @@ def slots(nid, code, title, prompt, links):
     L.append(f'<h3 id="{nid}-interactive-h"><span class="zen-slot-n">1</span> Interactive experiences</h3>')
     L.append(f'<div class="zen-interactive-container" data-interactive-slot="{code}" id="{nid}-interactive-slot">')
     if nid == "z-06":
-        L.append('<p class="zen-ph">Placeholder. The interactive experiences for Z.06 — Koans and Inquiry are planned as the next deliverable and will be placed in this container.</p>')
+        L.append('<p class="zen-exp-link"><a href="zen/z06-koans.html">Koans and Inquiry: the 48 cases of <i>The Gateless Gate</i> →</a></p>')
+        L.append('<p class="zen-why">Editorial link. Opens the introduction to the koan experience supplied for this node; from there, “Enter the 48 koans” opens the experience. Use the browser’s Back button to return.</p>')
     else:
         L.append('<p class="zen-ph">Placeholder. Interactive experiences for this node will be placed in this container when they are supplied.</p>')
     L.append('</div></div>')

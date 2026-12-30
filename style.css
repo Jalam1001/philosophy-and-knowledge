@@ -703,3 +703,6 @@ body.essay.profile.zen-body main > .zen-wrap,body.essay.profile.zen-body main > 
 @media (max-width:47.99rem){body.essay.profile.zen-body main > .zen-wrap{padding-left:0;padding-right:0}}
 .zen-wrap>aside.note,.zen-wrap>.zen-back{margin-left:clamp(12px,3vw,24px);margin-right:clamp(12px,3vw,24px)}
 @media (prefers-color-scheme: dark){.zen-page h1,.zen-page h2{color:#26362e}}
+.zen-page .zen-exp-link{font-size:1.1rem;font-weight:600}
+.zen-page .zen-exp-link a{display:inline-block;padding:10px 0}
+.zen-page .zen-exp-link i{white-space:nowrap}

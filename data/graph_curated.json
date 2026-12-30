@@ -2319,6 +2319,31 @@
    ]
   },
   {
+   "id": "z06-koans",
+   "label": "Z.06 — The 48 koans of The Gateless Gate",
+   "anchor": "zen/z06-koans.html",
+   "term": "Koans and Inquiry",
+   "people": [],
+   "text": "The interactive koan experience in Zen node Z.06: an introduction and all 48 cases of The Gateless Gate (無門關, Wumenguan), compiled by Wumen Huikai in 1228, as animated scenes with Chinese titles and selected phrases and concise English retellings. Supplied by Javed Alam.",
+   "sub": "Zen interactive experience",
+   "aliases": [
+    "Gateless Gate",
+    "Wumenguan",
+    "無門關",
+    "koan experience"
+   ],
+   "also": [
+    [
+     "zen/z06-koan-experience.html",
+     "Next koan"
+    ],
+    [
+     "zen.html#z-06-interactive-slot",
+     "Gateless Gate"
+    ]
+   ]
+  },
+  {
    "id": "z-07",
    "label": "Z.07 — Zen Masters and Their Stories",
    "anchor": "zen.html#z-07",
@@ -4389,6 +4414,64 @@
    "k": "parallel",
    "why": "Editorial comparison: wu wei as restraint rather than avoidance in an ordinary disagreement, set beside Zen in everyday activities.",
    "ref": "reason-revelation-experience.html#wu-wei"
+  },
+  {
+   "s": "c:z06-koans",
+   "t": "c:z-06",
+   "k": "part",
+   "why": "The koan experience is the interactive experience of Zen node Z.06 — Koans and Inquiry, reached from the node's Interactive experiences part.",
+   "ref": "zen.html#z-06-interactive-slot"
+  },
+  {
+   "s": "c:z06-koans",
+   "t": "c:teaching-story",
+   "k": "parallel",
+   "why": "Editorial comparison: Idries Shah's teaching stories, which work on the listener in ways explanation does not, set beside koans as encounters that invite inquiry rather than answers.",
+   "ref": "selfhood-myth-meaning.html#shah"
+  },
+  {
+   "s": "c:z06-koans",
+   "t": "c:hinting",
+   "k": "parallel",
+   "why": "Editorial comparison: essay 3 on what can be hinted at when experience outruns language, set beside koans, which point rather than explain.",
+   "ref": "reason-revelation-experience.html#hinting"
+  },
+  {
+   "s": "c:z06-koans",
+   "t": "c:tao-naming",
+   "k": "parallel",
+   "why": "Editorial comparison: the Tao that cannot be named, set beside the koan as a way of inquiry that does not rely on definition. Case 6 of the experience speaks of the teaching beyond words.",
+   "ref": "reason-revelation-experience.html#laozi-naming"
+  },
+  {
+   "s": "c:z06-koans",
+   "t": "c:direct-experience",
+   "k": "parallel",
+   "why": "Editorial comparison: direct spiritual experience, knowing by realization rather than by gathering information, set beside working with a koan directly.",
+   "ref": "nasr-essay.html#ne-sufism"
+  },
+  {
+   "s": "c:z06-koans",
+   "t": "c:z-04",
+   "k": "parallel",
+   "why": "Editorial comparison: Z.04 — Direct Experience asks about experiential understanding and the limits of language; the koans of Z.06 are one way Zen works with those limits.",
+   "ref": "zen.html#z-04"
+  },
+  {
+   "s": "c:z06-koans",
+   "t": "c:z-07",
+   "k": "relates",
+   "why": "The 48 cases are encounters with and stories of Zen masters such as Zhaozhou, Nanquan, Yunmen and Bodhidharma, the subject of Z.07 — Zen Masters and Their Stories.",
+   "ref": "zen.html#z-07",
+   "l": "stories of the masters of"
+  },
+  {
+   "s": "c:z06-koans",
+   "t": "essay:chinese-classics",
+   "k": "relates",
+   "why": "The Gateless Gate is a Chinese Chan collection; the Chinese classics map gathers the Chinese classics of this book beside which Chan developed.",
+   "ref": "zen.html#z-01-related",
+   "l": "Chinese background"
   }
  ]
 }

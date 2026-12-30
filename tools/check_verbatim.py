@@ -14,6 +14,9 @@ differences are the Z.07 heading change ordered by the Zen PRD ("Z.07 — Zen Ma
 "Z.07 — Zen Masters and Their Stories") and the poster, embedded as base64 in the manuscript and stored as
 img/zen/zen-poster.png (same bytes) on the page. Editorial additions inside the page (class "zen-ed") are left
 out of the comparison; the page's own CSS must be the manuscript's CSS, scoped to .zen-page.
+
+Also checks that the two Z.06 pages (manuscripts/z06-koans.html and manuscripts/z06-koan-experience.html) are
+published unchanged, byte for byte, as zen/z06-koans.html and zen/z06-koan-experience.html.
 """
 import re, sys, pathlib
 from bs4 import BeautifulSoup
@@ -144,4 +147,13 @@ if probs:
 else:
     words = sum(len(re.sub(r"<[^>]+>", " ", x).split()) for x in a)
     print(f"OK  zen.html: {len(a)} blocks, {words} words identical to manuscripts/zen-landing-page.html (allowed: Z.07 heading renamed to \"{Z_NEW}\", poster stored as a file with the same bytes); CSS identical")
+# ---- Z.06 Koans and Inquiry: the two supplied pages are published byte for byte ----
+for name in ("z06-koans.html", "z06-koan-experience.html"):
+    ms_b = (ROOT / "manuscripts" / name).read_bytes()
+    pub = ROOT / "zen" / name
+    if pub.exists() and pub.read_bytes() == ms_b:
+        print(f"OK  zen/{name}: identical bytes to manuscripts/{name} ({len(ms_b)} bytes)")
+    else:
+        bad += 1
+        print(f"DIFF zen/{name} vs manuscripts/{name}: " + ("published file missing" if not pub.exists() else "bytes differ"))
 sys.exit(1 if bad else 0)

@@ -2,6 +2,16 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.7.1 (December 29, 2026)
+
+### Z.06 Koans and Inquiry
+
+- **Two new pages**, supplied by Javed Alam and published unchanged, byte for byte: `zen/z06-koans.html`, the introduction "Z.06 — Koans and Inquiry", and `zen/z06-koan-experience.html`, "Zen · 48 Koans", the interactive experience of all 48 cases of *The Gateless Gate* (無門關). They sit together in the `zen/` folder, so the introduction's relative link to the experience works as supplied. The originals are saved as `manuscripts/z06-koans.html` and `manuscripts/z06-koan-experience.html`, and `tools/check_verbatim.py` now checks that the published files are identical to them.
+- **Z.06 card**: in the Interactive experiences part of Z.06 — Koans and Inquiry on `zen.html`, the placeholder is replaced by an editorial link, "Koans and Inquiry: the 48 cases of *The Gateless Gate* →", to the introduction. The other placeholders, the eight node numbers, URLs and navigation are unchanged, and the supplied landing-page text is unchanged.
+- **Knowledge graph**: 294 nodes and 1,096 connections (was 293 and 1,087). New node "Z.06 — The 48 koans of The Gateless Gate" (`c:z06-koans`), which opens the introduction, is part of Z.06 and is connected to the teaching story, hinting, the Tao and what cannot be named, direct experience, Z.04 and Z.07, and the Chinese classics map. Comparisons are marked as editorial parallels.
+- **Start with a question**: the Zen question "What is a koan, and how can a story or paradox be a form of inquiry?" now also leads to the introduction and the experience.
+- **PDF**: 305 pages, rebuilt; the PDF already showed only the Z.01 and Z.02 node cards of the Zen page, so the new Z.06 link does not appear in it.
+
 ## v0.7 (December 29, 2026)
 
 ### Zen landing page (Deliverable 01)
