@@ -2407,6 +2407,19 @@
     "禪宗基礎教義",
     "Foundational teachings of Zen"
    ]
+  },
+  {
+   "id": "z03-lab",
+   "label": "Z.03 — Mind and Consciousness: interactive laboratory",
+   "anchor": "zen/z03/index.html",
+   "term": "Mind and Consciousness",
+   "people": [],
+   "text": "The interactive laboratory in Zen node Z.03: six experiences — selective attention (a Stroop-style task), visual perception and optical illusions (Müller-Lyer, Necker cube, Kanizsa triangle), attention switching with timing, conceptual thinking and mental labeling, observation of spontaneous thoughts, and awareness and the sense of self. Each experience is followed by a short explanation that separates scientific findings from Zen and philosophical interpretation. Editorial content.",
+   "sub": "Zen interactive experience",
+   "aliases": [
+    "心與意識",
+    "Mind laboratory"
+   ]
   }
  ],
  "relations": [
@@ -4705,6 +4718,85 @@
    "why": "Ordinary mind and everyday awareness connect the teachings with Z.08 — Zen in Everyday Life.",
    "ref": "zen/z02/teaching-12.html",
    "l": "everyday side of"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:z-03",
+   "k": "part",
+   "why": "The interactive laboratory is the interactive experience of Zen node Z.03 — Mind and Consciousness, reached from the node's Interactive experiences part.",
+   "ref": "zen.html#z-03-interactive-slot"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:z02-teachings",
+   "k": "relates",
+   "why": "The laboratory links to Z.02 teachings such as non-self, suchness, direct experience and ordinary mind instead of repeating them.",
+   "ref": "zen/z03/lab-06.html",
+   "l": "draws on"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:consciousness",
+   "k": "relates",
+   "why": "Awareness and the sense of self, and perception, are explored through short exercises in the laboratory.",
+   "ref": "zen/z03/lab-06.html",
+   "l": "explores"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:three-forms",
+   "k": "relates",
+   "why": "The laboratory's exercises on awareness and thoughts connect with the book's discussion of forms of consciousness.",
+   "ref": "zen/z03/lab-05.html",
+   "l": "related discussion"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:breath-attention",
+   "k": "relates",
+   "why": "The observation of spontaneous thoughts asks the visitor to rest attention on breathing and notice when thoughts arise.",
+   "ref": "zen/z03/lab-05.html",
+   "l": "uses"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:habits-of-attention",
+   "k": "relates",
+   "why": "Selective attention and attention switching show how attention is directed and redirected, a theme of the book's discussion of habits of attention.",
+   "ref": "zen/z03/lab-01.html",
+   "l": "demonstrates"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:z-05",
+   "k": "relates",
+   "why": "Selective attention and observing thoughts are practised in sitting meditation, the subject of Z.05 — Meditation and Zazen.",
+   "ref": "zen/z03/lab-05.html",
+   "l": "practised in"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:z-04",
+   "k": "relates",
+   "why": "Labeling and direct experience: the labeling exercise shows how names guide what is noticed, a question taken up in Z.04 — Direct Experience.",
+   "ref": "zen/z03/lab-04.html",
+   "l": "leads to"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:z06-koans",
+   "k": "relates",
+   "why": "Koans often interrupt habitual thinking and ask who is aware; the laboratory links to them.",
+   "ref": "zen/z03/lab-06.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:z03-lab",
+   "t": "c:z07-stories",
+   "k": "relates",
+   "why": "The laboratory links to Z.07 stories such as The Two Monks, The Wall and Studying the Self.",
+   "ref": "zen/z03/lab-03.html",
+   "l": "linked to"
   }
  ]
 }
