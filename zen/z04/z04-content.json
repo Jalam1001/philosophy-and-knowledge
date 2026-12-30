@@ -1,0 +1,325 @@
+{
+ "references": {
+  "sep-perception": [
+   "Stanford Encyclopedia of Philosophy: The Problem of Perception",
+   "https://plato.stanford.edu/entries/perception-problem/"
+  ],
+  "sep-attention": [
+   "Stanford Encyclopedia of Philosophy: Attention",
+   "https://plato.stanford.edu/entries/attention/"
+  ],
+  "sep-concepts": [
+   "Stanford Encyclopedia of Philosophy: Concepts",
+   "https://plato.stanford.edu/entries/concepts/"
+  ],
+  "sep-consciousness": [
+   "Stanford Encyclopedia of Philosophy: Consciousness",
+   "https://plato.stanford.edu/entries/consciousness/"
+  ],
+  "sep-time": [
+   "Stanford Encyclopedia of Philosophy: Temporal Consciousness",
+   "https://plato.stanford.edu/entries/consciousness-temporal/"
+  ],
+  "iep-con": [
+   "Internet Encyclopedia of Philosophy: Consciousness",
+   "https://iep.utm.edu/consciousness/"
+  ],
+  "ati-bahiya": [
+   "Access to Insight: Bāhiya Sutta (Ud 1.10), translated by John D. Ireland",
+   "https://www.accesstoinsight.org/tipitaka/kn/ud/ud.1.10.irel.html"
+  ],
+  "ati-sati": [
+   "Access to Insight: Satipaṭṭhāna Sutta (MN 10), Frames of Reference, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/mn/mn.010.than.html"
+  ],
+  "ati-kalama": [
+   "Access to Insight: Kālāma Sutta (AN 3.65), translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.than.html"
+  ],
+  "sc-anatta": [
+   "SuttaCentral: Anattalakkhaṇa Sutta (SN 22.59), translated by Bhikkhu Sujato",
+   "https://suttacentral.net/sn22.59/en/sujato"
+  ],
+  "ati-phena": [
+   "Access to Insight: Pheṇa Sutta (SN 22.95), Foam, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.095.than.html"
+  ],
+  "sep-chan": [
+   "Stanford Encyclopedia of Philosophy: Chan Buddhism",
+   "https://plato.stanford.edu/entries/buddhism-chan/"
+  ],
+  "sep-jpzen": [
+   "Stanford Encyclopedia of Philosophy: Japanese Zen Buddhist Philosophy",
+   "https://plato.stanford.edu/entries/japanese-zen/"
+  ],
+  "sep-buddha": [
+   "Stanford Encyclopedia of Philosophy: Buddha",
+   "https://plato.stanford.edu/entries/buddha/"
+  ]
+ },
+ "groups": [
+  {
+   "id": "listen",
+   "img": "listen",
+   "en": "Listening",
+   "zh": "聆聽",
+   "blurb": "Hearing sounds as sounds, before naming them.",
+   "items": [
+    1
+   ]
+  },
+  {
+   "id": "seeing",
+   "img": "seeing",
+   "en": "Seeing and Sensing",
+   "zh": "觀看與感受",
+   "blurb": "Looking without labels, and noticing the senses.",
+   "items": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "silence",
+   "img": "silence",
+   "en": "Observation and Silence",
+   "zh": "觀察與寂靜",
+   "blurb": "Separating what is observed from what is added, and meeting silence.",
+   "items": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "change",
+   "img": "change",
+   "en": "Change",
+   "zh": "變化",
+   "blurb": "Noticing impermanence directly.",
+   "items": [
+    6
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "en": "Attentive Listening",
+   "zh": "專注聆聽",
+   "terms": "Listening · Chinese 聆聽",
+   "significance": [
+    "Listening carefully shows how quickly the mind names and judges what it hears. Zen practice often invites hearing a sound simply as sound, before the story about it begins.",
+    "This is a way of practice and reflection, not a scientific claim about hearing."
+   ],
+   "science": [
+    "Hearing involves both the sound itself and the attention and expectations brought to it. Research on attention shows that what we notice depends partly on what we attend to."
+   ],
+   "example": "A familiar sound, such as a refrigerator or traffic, can disappear from awareness until you deliberately listen for it.",
+   "reflect": "Which sound did you notice that you would normally ignore? Did you name it immediately?",
+   "connections": [
+    [
+     "../z03/lab-01.html",
+     "Z.03, experience 1: Selective Attention",
+     "Attention selects what is noticed."
+    ],
+    [
+     "../z02/teaching-01.html",
+     "Z.02, teaching 1: Direct Experience beyond Conceptual Knowledge",
+     "Experience before description."
+    ],
+    [
+     "../z07/story-08.html",
+     "Z.07, story 8: The Sound of One Hand",
+     "Listening as a koan."
+    ],
+    [
+     "lab-05.html",
+     "Experience 5: Experiencing Silence",
+     "Listening within silence."
+    ]
+   ],
+   "refs": [
+    "sep-attention",
+    "ati-bahiya"
+   ]
+  },
+  {
+   "en": "Visual Observation without Labeling",
+   "zh": "不帶標籤的觀看",
+   "terms": "Seeing · Chinese 觀 · 標籤 label",
+   "significance": [
+    "Zen teachings often distinguish seeing from naming. Looking without labeling does not reject words; it lets the seen thing appear before the label settles on it.",
+    "The exercise is a small practice of this distinction."
+   ],
+   "science": [
+    "Perception and conceptual classification are studied as related but distinguishable processes. Labels help recognition, but they also group things and leave out detail."
+   ],
+   "example": "Seeing a face in a cloud is a label laid over shapes of light and vapour.",
+   "reflect": "When you tried not to name what you saw, what happened to your attention?",
+   "connections": [
+    [
+     "../z03/lab-04.html",
+     "Z.03, experience 4: Conceptual Thinking and Mental Labeling",
+     "How labels guide noticing."
+    ],
+    [
+     "../z02/teaching-08.html",
+     "Z.02, teaching 8: Suchness — Tathatā",
+     "Things as they are."
+    ],
+    [
+     "../z02/teaching-01.html",
+     "Z.02, teaching 1: Direct Experience beyond Conceptual Knowledge",
+     "Direct contact before concepts."
+    ]
+   ],
+   "refs": [
+    "sep-perception",
+    "sep-concepts",
+    "sep-chan"
+   ]
+  },
+  {
+   "en": "Sensory Awareness",
+   "zh": "感官覺知",
+   "terms": "Sense experience · Chinese 感官",
+   "significance": [
+    "Buddhist mindfulness instructions include knowing the body and the senses as they are experienced. Sensory awareness brings attention back from planning and commentary to what is present.",
+    "Zen everyday practice likewise values full presence in ordinary sensations."
+   ],
+   "science": [
+    "The senses provide continuous information, much of which is not attended to. Attention can be directed to bodily sensations and sensory contact."
+   ],
+   "example": "While walking, the feeling of the feet touching the ground is usually unnoticed.",
+   "reflect": "Which sense was easiest to notice, and which was easiest to overlook?",
+   "connections": [
+    [
+     "../z02/teaching-12.html",
+     "Z.02, teaching 12: Ordinary Mind and Everyday Awareness",
+     "Awareness in ordinary activity."
+    ],
+    [
+     "lab-02.html",
+     "Experience 2: Visual Observation without Labeling",
+     "Seeing as one of the senses."
+    ],
+    [
+     "../../zen.html#z-05",
+     "Z.05 — Meditation and Zazen",
+     "Bodily awareness in sitting."
+    ]
+   ],
+   "refs": [
+    "ati-sati",
+    "sep-attention"
+   ]
+  },
+  {
+   "en": "Observation versus Interpretation",
+   "zh": "觀察與詮釋",
+   "terms": "Observation · interpretation · Chinese 觀察 · 詮釋",
+   "significance": [
+    "Observation reports what is seen or heard. Interpretation adds causes, motives, judgments and stories. Zen inquiry often asks the practitioner to notice the difference, without claiming that interpretation is useless.",
+    "The early Buddhist advice to examine teachings through experience points in a similar direction: looking carefully before settling on a view."
+   ],
+   "science": [
+    "Perception is not always distinguished sharply from judgment. Philosophers discuss how much of what we experience is shaped by concepts and expectations."
+   ],
+   "example": "Seeing someone frown is an observation; concluding that they are angry with you is an interpretation.",
+   "reflect": "Think of a recent moment when you treated an interpretation as if it were a plain observation.",
+   "connections": [
+    [
+     "../z03/lab-02.html",
+     "Z.03, experience 2: Visual Perception and Optical Illusions",
+     "Perception shaped by context."
+    ],
+    [
+     "../z02/teaching-01.html",
+     "Z.02, teaching 1: Direct Experience beyond Conceptual Knowledge",
+     "Experience and interpretation."
+    ],
+    [
+     "lab-02.html",
+     "Experience 2: Visual Observation without Labeling",
+     "Looking before naming."
+    ]
+   ],
+   "refs": [
+    "sep-perception",
+    "ati-kalama"
+   ]
+  },
+  {
+   "en": "Experiencing Silence",
+   "zh": "體驗寂靜",
+   "terms": "Silence · Chinese 寂靜 · 默",
+   "significance": [
+    "Silence in Zen is not only the absence of speech. It can be a way of meeting experience without adding commentary. Sounds that arise within silence are part of the experience, not interruptions of it.",
+    "This is a contemplative interpretation."
+   ],
+   "science": [
+    "Even in a quiet place, hearing continues, and attention may turn to faint sounds or to the body's own sounds. Silence is experienced relative to what surrounds it."
+   ],
+   "example": "After a conversation ends, the quiet of a room can become noticeable.",
+   "reflect": "What did you hear in the silence? Did the silence feel empty, or full of small sounds?",
+   "connections": [
+    [
+     "../z07/story-21.html",
+     "Z.07, story 21: The Silent Temple",
+     "Silence and the mind that comments on it."
+    ],
+    [
+     "lab-01.html",
+     "Experience 1: Attentive Listening",
+     "Listening to sound."
+    ],
+    [
+     "../../zen.html#z-05",
+     "Z.05 — Meditation and Zazen",
+     "Silent sitting."
+    ]
+   ],
+   "refs": [
+    "sep-consciousness",
+    "iep-con",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "en": "Awareness of Change and Impermanence",
+   "zh": "覺察變化與無常",
+   "terms": "Impermanence · Sanskrit anitya · Chinese 無常",
+   "significance": [
+    "Impermanence is a foundational Buddhist teaching: conditioned things arise and pass away. Watching change directly, in breath, sound or light, is different from only agreeing with the idea.",
+    "Zen practice brings this observation into the present moment."
+   ],
+   "science": [
+    "Experience unfolds in time, and attention can follow changes in sensation. The study of temporal consciousness examines how we experience succession and change."
+   ],
+   "example": "Watching steam rise from a cup, you can see it change from moment to moment.",
+   "reflect": "What changed during the exercise, outside you or in your own sensations?",
+   "connections": [
+    [
+     "../z02/teaching-04.html",
+     "Z.02, teaching 4: Impermanence — Anitya",
+     "The teaching of impermanence."
+    ],
+    [
+     "../z07/story-18.html",
+     "Z.07, story 18: The Strawberry",
+     "A parable of a passing moment."
+    ],
+    [
+     "../z01/milestone-01.html",
+     "Z.01, milestone 1: Indian Buddhist Origins",
+     "Impermanence in the early teaching."
+    ]
+   ],
+   "refs": [
+    "ati-phena",
+    "sc-anatta",
+    "sep-time",
+    "sep-buddha"
+   ]
+  }
+ ]
+}
