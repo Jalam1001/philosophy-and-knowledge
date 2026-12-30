@@ -1,0 +1,964 @@
+{
+ "references": {
+  "ati-bahiya": [
+   "Access to Insight: Bāhiya Sutta (Ud 1.10), translated by John D. Ireland",
+   "https://www.accesstoinsight.org/tipitaka/kn/ud/ud.1.10.irel.html"
+  ],
+  "ati-kalama": [
+   "Access to Insight: Kālāma Sutta (AN 3.65), translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.than.html"
+  ],
+  "ati-anatta": [
+   "Access to Insight: Anatta-lakkhana Sutta (SN 22.59), The Discourse on the Not-self Characteristic, translated by Ñanamoli Thera",
+   "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.059.nymo.html"
+  ],
+  "ati-phena": [
+   "Access to Insight: Pheṇa Sutta (SN 22.95), Foam, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.095.than.html"
+  ],
+  "ati-paticca": [
+   "Access to Insight: Paṭicca-samuppāda-vibhaṅga Sutta (SN 12.2), Analysis of Dependent Co-arising, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html"
+  ],
+  "ati-kaccayana": [
+   "Access to Insight: Kaccānagotta Sutta (SN 12.15), translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.015.than.html"
+  ],
+  "ati-snake": [
+   "Access to Insight: Alagaddūpama Sutta (MN 22), The Water-Snake Simile, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/mn/mn.022.than.html"
+  ],
+  "ati-metta": [
+   "SuttaCentral: Karaṇīyametta Sutta (Kp 9), the discourse on loving-kindness",
+   "https://suttacentral.net/kp9/en/sujato"
+  ],
+  "sc-anatta": [
+   "SuttaCentral: Anattalakkhaṇa Sutta (SN 22.59), translated by Bhikkhu Sujato",
+   "https://suttacentral.net/sn22.59/en/sujato"
+  ],
+  "sc-paticca": [
+   "SuttaCentral: Paṭiccasamuppāda Sutta (SN 12.1), translated by Bhikkhu Sujato",
+   "https://suttacentral.net/sn12.1/en/sujato"
+  ],
+  "sep-buddha": [
+   "Stanford Encyclopedia of Philosophy: Buddha",
+   "https://plato.stanford.edu/entries/buddha/"
+  ],
+  "sep-nagarjuna": [
+   "Stanford Encyclopedia of Philosophy: Nāgārjuna",
+   "https://plato.stanford.edu/entries/nagarjuna/"
+  ],
+  "sep-madhyamaka": [
+   "Stanford Encyclopedia of Philosophy: Madhyamaka",
+   "https://plato.stanford.edu/entries/madhyamaka/"
+  ],
+  "sep-chan": [
+   "Stanford Encyclopedia of Philosophy: Chan Buddhism",
+   "https://plato.stanford.edu/entries/buddhism-chan/"
+  ],
+  "sep-jpzen": [
+   "Stanford Encyclopedia of Philosophy: Japanese Zen Buddhist Philosophy",
+   "https://plato.stanford.edu/entries/japanese-zen/"
+  ],
+  "sep-ethics": [
+   "Stanford Encyclopedia of Philosophy: Ethics in Indian Buddhism",
+   "https://plato.stanford.edu/entries/ethics-indian-buddhism/"
+  ],
+  "ws-platform": [
+   "Wikisource (Chinese): 六祖壇經, the Platform Sutra of the Sixth Patriarch",
+   "https://zh.wikisource.org/wiki/六祖壇經"
+  ],
+  "ws-lamp": [
+   "Wikisource (Chinese): 景德傳燈錄, the Jingde Record of the Transmission of the Lamp",
+   "https://zh.wikisource.org/wiki/景德傳燈錄"
+  ],
+  "wp-suzuki": [
+   "Wikipedia: Shunryū Suzuki (general reference, for the book Zen Mind, Beginner’s Mind, 1970)",
+   "https://en.wikipedia.org/wiki/Shunry%C5%AB_Suzuki"
+  ],
+  "ati-wheel": [
+   "Access to Insight: Dhammacakkappavattana Sutta (SN 56.11), Setting the Wheel of Dhamma in Motion, translated by Thanissaro Bhikkhu",
+   "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"
+  ],
+  "iep-buddha": [
+   "Internet Encyclopedia of Philosophy: Buddha",
+   "https://iep.utm.edu/buddha/"
+  ]
+ },
+ "themes": [
+  {
+   "id": "seeing",
+   "img": "seeing",
+   "en": "Seeing Directly",
+   "zh": "直下見得",
+   "blurb": "Meeting things as they are, before and beyond our labels.",
+   "alt": "Ink sketch: a monk sits on a rock beside a mountain stream at dawn, looking at the water and the misty peaks, with a closed scroll beside him.",
+   "items": [
+    1,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "conditions",
+   "img": "conditions",
+   "en": "Change and Conditions",
+   "zh": "無常與緣起",
+   "blurb": "Nothing stands alone or stays the same.",
+   "alt": "Ink sketch: a lotus pond in autumn, with flowers in bloom and others fading, fallen petals, rain rings on the water, and roots visible below the surface.",
+   "items": [
+    4,
+    5,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "nature",
+   "img": "nature",
+   "en": "Buddha-nature and Letting Go",
+   "zh": "佛性與放下",
+   "blurb": "What is already present, and what loosens when we stop grasping.",
+   "alt": "Ink sketch: a monk stands at the bank of a still pond, looking at the reflection of the full moon as clouds drift away.",
+   "items": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "everyday",
+   "img": "everyday",
+   "en": "Everyday Mind",
+   "zh": "平常心",
+   "blurb": "Awake attention in ordinary activities.",
+   "alt": "Ink sketch: a monk sweeps a simple kitchen floor with a bamboo broom while steam rises from a pot and morning light comes through a paper window.",
+   "items": [
+    10,
+    12
+   ]
+  },
+  {
+   "id": "practice",
+   "img": "practice",
+   "en": "Awakening, Practice and Compassion",
+   "zh": "悟修與悲智",
+   "blurb": "How awakening, practice, wisdom and compassion belong together.",
+   "alt": "Ink sketch: a monk sits in meditation on a veranda while another monk offers a bowl to an old traveler at the temple gate, with a mountain path behind.",
+   "items": [
+    11,
+    14,
+    13
+   ]
+  }
+ ],
+ "teachings": [
+  {
+   "en": "Direct Experience beyond Conceptual Knowledge",
+   "zh": "超越概念的直接經驗",
+   "terms": "Sanskrit pratyakṣa (direct perception) · Zen 直指, directly pointing",
+   "kind": "zen",
+   "kindLabel": "A Buddhist concern, given special emphasis in Chan and Zen",
+   "ix": {
+    "type": "choice",
+    "prompt": "Look at something near you for a few seconds: a cup, a hand, a window. Then choose how you met it.",
+    "options": [
+     [
+      "I described it to myself",
+      "You noticed its name, its use, perhaps whether you like it. Description is useful, but it is made of concepts, and it can stand between you and the thing."
+     ],
+     [
+      "I simply looked, before naming it",
+      "For a moment there was just the seeing: colour, shape, light. Zen points to this direct contact, before and beneath our descriptions."
+     ]
+    ],
+    "note": "Neither way is wrong. The exercise only asks you to notice the difference."
+   },
+   "explain": [
+    "Buddhist texts distinguish knowing something through description and inference from knowing it by direct acquaintance. Chan and Zen made this distinction central. The tradition describes itself as a transmission outside the scriptures, pointing directly at the mind, and its stories and koans often interrupt explanation in order to bring attention back to what is happening now.",
+    "This does not mean that Zen rejects language or study. It means that words about something are not the same as encountering it."
+   ],
+   "example": "You can read everything written about the taste of tea, but the taste itself is known only by drinking.",
+   "reflect": "Think of something you know well from books or conversation but have never experienced directly. What would meeting it be like?",
+   "connections": [
+    [
+     "../../zen.html#z-04",
+     "Z.04 — Direct Experience",
+     "The Zen node devoted to experiential understanding and the limits of concepts."
+    ],
+    [
+     "../z07/story-26.html",
+     "Z.07, story 26: The Flower Sermon",
+     "The traditional image of a transmission beyond words."
+    ],
+    [
+     "../z07/story-14.html",
+     "Z.07, story 14: A Single Flute Note",
+     "Kakua answers a question about Zen with one note."
+    ],
+    [
+     "../z06-koan-experience.html",
+     "Z.06 — The 48 koans",
+     "Case 6, the Buddha raises a flower, turns on transmission beyond words."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Adirect-experience",
+     "Direct spiritual experience, in the knowledge graph",
+     "Realization through experience, compared across traditions in this book."
+    ]
+   ],
+   "refs": [
+    "ati-bahiya",
+    "ati-kalama",
+    "sep-chan"
+   ]
+  },
+  {
+   "en": "Buddha-nature",
+   "zh": "佛性",
+   "terms": "Sanskrit buddhadhātu, tathāgatagarbha · Japanese busshō · Chinese 佛性",
+   "kind": "mah",
+   "kindLabel": "A Mahāyāna teaching, central to Chan and Zen",
+   "ix": {
+    "type": "reveal",
+    "prompt": "Picture a bright moon behind clouds. The clouds come and go.",
+    "steps": [
+     [
+      "See the clouds",
+      "Clouds can stand for passing thoughts, habits and confusion. They are real enough, but they move."
+     ],
+     [
+      "Let the clouds pass",
+      "The moon was there all along. It was not made by clearing the sky; it was only hidden."
+     ]
+    ],
+    "done": "Buddha-nature is often described in this way: not something to be acquired, but something already present, to be recognized."
+   },
+   "explain": [
+    "Buddha-nature is the Mahāyāna teaching that all beings have the potential for awakening, and in some texts that this nature is already present. In East Asia it became a central idea, and Chan teachers often spoke of seeing one’s own nature.",
+    "Scholars note a tension that Buddhist thinkers discussed: if everything is empty of a fixed essence, what is this “nature”? Chan texts often answer by pointing to the mind itself rather than to a thing that could be possessed."
+   ],
+   "example": "A person who has forgotten a skill may feel they never had it; remembering it does not add anything new.",
+   "reflect": "When you feel discouraged about yourself, what are you assuming is missing? What might already be present?",
+   "connections": [
+    [
+     "../z01/milestone-02.html",
+     "Z.01, milestone 2: Dhyāna and the Development of Mahāyāna Buddhism",
+     "Buddha-nature among the Mahāyāna ideas that later Chan inherited."
+    ],
+    [
+     "../z06-koan-experience.html",
+     "Z.06 — The 48 koans",
+     "Case 1, Zhaozhou’s dog, asks whether a dog has Buddha-nature."
+    ],
+    [
+     "../z01/milestone-05.html",
+     "Z.01, milestone 5: Huineng and the Development of Chinese Chan",
+     "Seeing one’s own nature in the Platform Sutra."
+    ],
+    [
+     "../../zen.html#z-02",
+     "Z.02 on the Zen page",
+     "Back to the Foundational Teachings node."
+    ]
+   ],
+   "refs": [
+    "sep-chan",
+    "ws-platform"
+   ]
+  },
+  {
+   "en": "Emptiness — Śūnyatā",
+   "zh": "空",
+   "terms": "Sanskrit śūnyatā · Japanese kū · Chinese 空",
+   "kind": "mah",
+   "kindLabel": "A Mahāyāna teaching, rooted in early Buddhist analysis",
+   "ix": {
+    "type": "reveal",
+    "prompt": "Think of a wooden chair. Touch each condition to see what the chair depends on.",
+    "steps": [
+     [
+      "Wood",
+      "The chair is made of wood from a tree, which grew with soil, rain and sunlight."
+     ],
+     [
+      "A maker",
+      "Someone cut, shaped and joined the wood."
+     ],
+     [
+      "A name and a use",
+      "We call it a chair because people sit on it. Without that use it might be firewood or art."
+     ],
+     [
+      "The one who sees it",
+      "The chair as you know it is also shaped by your eyes, your language and your needs."
+     ]
+    ],
+    "done": "Looked at this way, the chair is not a thing standing on its own. It is empty of an independent essence, yet it is still there to sit on. Emptiness is not nothingness."
+   },
+   "explain": [
+    "Emptiness means that things have no independent, unchanging essence of their own. In the Madhyamaka philosophy of Nāgārjuna, emptiness follows from dependent origination: whatever arises depending on conditions does not exist by itself.",
+    "Chan inherited this Mahāyāna understanding and often expressed it directly, without philosophical argument."
+   ],
+   "example": "A wave is empty of being separate from the ocean, but it is still a wave.",
+   "reflect": "Choose an object you own. How many people, materials and conditions went into it being what it is for you?",
+   "connections": [
+    [
+     "../../knowledge-graph.html#n=c%3Ausefulness-of-emptiness",
+     "The usefulness of emptiness, in the knowledge graph",
+     "Chapter 11 of the Tao Te Ching speaks of the usefulness of empty space; a comparison, not the same doctrine."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Ataoism",
+     "Taoism, in the knowledge graph",
+     "Early Chinese translators sometimes used Daoist vocabulary for Buddhist ideas."
+    ],
+    [
+     "../z01/milestone-02.html",
+     "Z.01, milestone 2: Dhyāna and the Development of Mahāyāna Buddhism",
+     "Nāgārjuna and emptiness in the history of Zen."
+    ],
+    [
+     "../../zen.html#z-02",
+     "Z.02 on the Zen page",
+     "Back to the Foundational Teachings node."
+    ]
+   ],
+   "refs": [
+    "sep-nagarjuna",
+    "sep-madhyamaka",
+    "ati-kaccayana",
+    "sep-chan"
+   ]
+  },
+  {
+   "en": "Impermanence — Anitya",
+   "zh": "無常",
+   "terms": "Sanskrit anitya · Pali anicca · Japanese mujō · Chinese 無常",
+   "kind": "found",
+   "kindLabel": "A foundational teaching of early Buddhism",
+   "ix": {
+    "type": "reveal",
+    "prompt": "Follow a leaf through one year. Touch each stage.",
+    "steps": [
+     [
+      "Spring: a bud opens",
+      "Fresh and tender."
+     ],
+     [
+      "Summer: full green",
+      "At its strongest."
+     ],
+     [
+      "Autumn: yellow and red",
+      "The colour changes."
+     ],
+     [
+      "Winter: fallen",
+      "The leaf returns to the soil."
+     ]
+    ],
+    "done": "Every stage depends on the one before, and none of them lasts. Impermanence is not only loss: without change, the bud could never become a leaf."
+   },
+   "explain": [
+    "Impermanence is one of the basic marks of conditioned existence in early Buddhism, together with unsatisfactoriness and non-self. Everything that arises passes away: bodies, feelings, relationships, institutions.",
+    "Zen takes this teaching for granted and brings it into daily attention, where noticing change can loosen our demand that things stay as they are."
+   ],
+   "example": "A mood that seemed overwhelming in the morning has often changed by evening.",
+   "reflect": "What in your life has changed in the past year that you once thought would stay the same?",
+   "connections": [
+    [
+     "../z01/milestone-01.html",
+     "Z.01, milestone 1: Indian Buddhist Origins and Meditation Traditions",
+     "The early teachings in which impermanence is set out."
+    ],
+    [
+     "../z07/story-15.html",
+     "Z.07, story 15: The Present Moment",
+     "Tanzan faces his own death directly."
+    ],
+    [
+     "../z07/story-18.html",
+     "Z.07, story 18: The Strawberry",
+     "A parable of living fully within a passing moment."
+    ],
+    [
+     "teaching-05.html",
+     "Non-self — Anātman",
+     "Impermanence and non-self are taught together in the early discourses."
+    ]
+   ],
+   "refs": [
+    "ati-phena",
+    "sep-buddha",
+    "iep-buddha"
+   ]
+  },
+  {
+   "en": "Non-self — Anātman",
+   "zh": "無我",
+   "terms": "Sanskrit anātman · Pali anattā · Japanese muga · Chinese 無我",
+   "kind": "found",
+   "kindLabel": "A foundational teaching of early Buddhism",
+   "ix": {
+    "type": "reveal",
+    "prompt": "Ask yourself: where is the “I”? Touch each place you might look.",
+    "steps": [
+     [
+      "The body",
+      "The body changes from year to year. You cannot fully control it, so can it be a fixed self?"
+     ],
+     [
+      "Feelings",
+      "Pleasant and unpleasant feelings come and go on their own."
+     ],
+     [
+      "Thoughts",
+      "Thoughts arise without being asked, and pass away."
+     ],
+     [
+      "Memories and roles",
+      "Memories fade and change; the roles you play differ from one situation to another."
+     ]
+    ],
+    "done": "The early discourses examine each of these and find nothing that can be held as a permanent, independent self. This is not a claim that you do not exist, but that what you call “I” is a changing process."
+   },
+   "explain": [
+    "Non-self is the teaching that none of the constituents of a person — body, feeling, perception, mental formations and consciousness — is a permanent self or belongs to one. It is closely tied to impermanence.",
+    "In Zen, Dōgen described studying the self and then forgetting the self, a way of expressing the same insight in the language of practice."
+   ],
+   "example": "When you are absorbed in music or work, the sense of “I am doing this” can quietly drop away, and the activity continues.",
+   "reflect": "Which part of your idea of yourself has changed most over the years?",
+   "connections": [
+    [
+     "../z07/story-29.html",
+     "Z.07, story 29: Studying the Self",
+     "Dōgen on studying and forgetting the self."
+    ],
+    [
+     "../z01/milestone-01.html",
+     "Z.01, milestone 1: Indian Buddhist Origins and Meditation Traditions",
+     "The early Buddhist setting of the teaching."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Akhudi",
+     "Khudi (selfhood), in the knowledge graph",
+     "Iqbal’s idea of the self, a contrast with non-self."
+    ],
+    [
+     "teaching-04.html",
+     "Impermanence — Anitya",
+     "What changes cannot be a permanent self."
+    ]
+   ],
+   "refs": [
+    "ati-anatta",
+    "sc-anatta",
+    "sep-buddha"
+   ]
+  },
+  {
+   "en": "Dependent Origination",
+   "zh": "緣起",
+   "terms": "Sanskrit pratītyasamutpāda · Pali paṭiccasamuppāda · Japanese engi · Chinese 緣起",
+   "kind": "found",
+   "kindLabel": "A foundational teaching of early Buddhism",
+   "ix": {
+    "type": "reveal",
+    "prompt": "A candle flame is burning. Touch a condition to take it away.",
+    "steps": [
+     [
+      "Take away the wax",
+      "Without fuel, the flame goes out."
+     ],
+     [
+      "Take away the wick",
+      "Without a wick, the flame cannot hold."
+     ],
+     [
+      "Take away the air",
+      "Without oxygen, the flame goes out."
+     ],
+     [
+      "Take away the lighting",
+      "Without being lit, the flame never starts."
+     ]
+    ],
+    "done": "The flame is not a thing on its own. It exists while its conditions are present. Dependent origination says that this is how conditioned things arise and cease: when this exists, that comes to be; when this ceases, that ceases."
+   },
+   "explain": [
+    "Dependent origination is the teaching that phenomena arise in dependence on conditions. In its best-known form it is a chain of twelve links explaining the arising of suffering, from ignorance to ageing and death.",
+    "The early texts also connect it with the middle way between the views that things exist absolutely and that they do not exist at all. Mahāyāna philosophy developed this connection into the teaching of emptiness."
+   ],
+   "example": "Your morning depends on farmers, drivers, weather, electricity and countless others you never meet.",
+   "reflect": "Name three conditions that had to be present for you to be reading this page right now.",
+   "connections": [
+    [
+     "teaching-03.html",
+     "Emptiness — Śūnyatā",
+     "Emptiness follows from dependent origination."
+    ],
+    [
+     "teaching-04.html",
+     "Impermanence — Anitya",
+     "What depends on conditions changes when they change."
+    ],
+    [
+     "../z01/milestone-01.html",
+     "Z.01, milestone 1: Indian Buddhist Origins and Meditation Traditions",
+     "Dependent origination in the Buddha’s early teaching."
+    ],
+    [
+     "../../zen.html#z-02",
+     "Z.02 on the Zen page",
+     "Back to the Foundational Teachings node."
+    ]
+   ],
+   "refs": [
+    "ati-paticca",
+    "sc-paticca",
+    "ati-kaccayana",
+    "sep-buddha"
+   ]
+  },
+  {
+   "en": "Nonattachment",
+   "zh": "無執著",
+   "terms": "Sanskrit anupādāna (not clinging) · Chinese 無執著 · Japanese mushūjaku",
+   "kind": "found",
+   "kindLabel": "A foundational Buddhist teaching, often stressed in Chan and Zen",
+   "ix": {
+    "type": "choice",
+    "prompt": "Imagine holding a handful of sand. Choose how to hold it.",
+    "options": [
+     [
+      "Squeeze tightly",
+      "The harder the fist closes, the more sand slips out between the fingers."
+     ],
+     [
+      "Hold the hand open",
+      "The sand rests in the open palm and stays there."
+     ]
+    ],
+    "note": "Nonattachment is not indifference. It is holding without gripping."
+   },
+   "explain": [
+    "Early Buddhist texts describe clinging (upādāna) as a condition of suffering: we suffer not only because things change, but because we grasp at them and at the idea of a self. Letting go of clinging is part of the path.",
+    "Chan and Zen often speak of a mind that meets things without dwelling on them, responding fully and then moving on."
+   ],
+   "example": "After a conversation, replaying every word for hours is clinging; remembering it and letting it settle is not.",
+   "reflect": "What are you holding tightly at the moment? What would it be like to hold it more openly?",
+   "connections": [
+    [
+     "../z07/story-04.html",
+     "Z.07, story 4: The Two Monks",
+     "Tanzan has put the woman down, while Ekido still carries her in his mind."
+    ],
+    [
+     "../z07/story-07.html",
+     "Z.07, story 7: The Stone in the Mind",
+     "A burden carried in the mind."
+    ],
+    [
+     "../z01/milestone-01.html",
+     "Z.01, milestone 1: Indian Buddhist Origins and Meditation Traditions",
+     "Clinging and its ending in the early teaching."
+    ],
+    [
+     "teaching-04.html",
+     "Impermanence — Anitya",
+     "Clinging to what changes brings suffering."
+    ]
+   ],
+   "refs": [
+    "ati-snake",
+    "ati-wheel",
+    "sep-buddha"
+   ]
+  },
+  {
+   "en": "Suchness — Tathatā",
+   "zh": "真如",
+   "terms": "Sanskrit tathatā · Chinese 真如 · Japanese shinnyo",
+   "kind": "mah",
+   "kindLabel": "A Mahāyāna teaching, used in Chan and Zen",
+   "ix": {
+    "type": "choice",
+    "prompt": "Look at the sky, or at any plain surface. Then choose.",
+    "options": [
+     [
+      "Describe it",
+      "Blue, grey, cloudy, clear: each word picks out one feature and leaves others out."
+     ],
+     [
+      "Leave it as it is",
+      "Before the description, it is simply as it is. Suchness names this: things as they are, not as our concepts arrange them."
+     ]
+    ],
+    "note": "Words are not rejected; they are seen as labels laid over what is."
+   },
+   "explain": [
+    "Suchness, or thusness, is a Mahāyāna term for the way things are in themselves, prior to the distinctions imposed by conceptual thought. It is closely related to emptiness and Buddha-nature.",
+    "Chan texts, including the Platform Sutra, use the term for the true nature that is seen when the mind is not divided by likes and dislikes."
+   ],
+   "example": "A mountain is called beautiful or harsh by different people; as a mountain, it is simply as it is.",
+   "reflect": "Choose one thing you usually judge quickly. Can you look at it for a moment without calling it good or bad?",
+   "connections": [
+    [
+     "teaching-01.html",
+     "Direct Experience beyond Conceptual Knowledge",
+     "Suchness is met directly rather than through description."
+    ],
+    [
+     "teaching-03.html",
+     "Emptiness — Śūnyatā",
+     "Suchness and emptiness are closely related Mahāyāna ideas."
+    ],
+    [
+     "../z01/milestone-05.html",
+     "Z.01, milestone 5: Huineng and the Development of Chinese Chan",
+     "The Platform Sutra and seeing one’s nature."
+    ]
+   ],
+   "refs": [
+    "sep-chan",
+    "ws-platform",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "en": "Nonduality",
+   "zh": "不二",
+   "terms": "Sanskrit advaya · Chinese 不二 · Japanese funi",
+   "kind": "mah",
+   "kindLabel": "A Mahāyāna teaching, emphasized in Chan and Zen",
+   "ix": {
+    "type": "choice",
+    "prompt": "Think of a coin, or of the front and back of your hand. Choose a view.",
+    "options": [
+     [
+      "Look at one side",
+      "Each side seems separate, with its own features."
+     ],
+     [
+      "Look at the other side",
+      "The other side is different, and yet it belongs to the same coin."
+     ],
+     [
+      "See the whole coin",
+      "The two sides are distinguished but not separate. Nonduality points to this: opposites depend on each other and are not two independent things."
+     ]
+    ],
+    "note": "Nonduality does not deny differences; it questions treating them as separate realities."
+   },
+   "explain": [
+    "Nonduality is the Mahāyāna teaching that the oppositions of ordinary thinking — self and other, subject and object, sacred and ordinary — are not ultimately separate. It is developed in Mahāyāna scriptures and in Madhyamaka thought.",
+    "Chan and Zen often express nonduality by pointing to everyday activity, where the one who acts and the action are not experienced as two."
+   ],
+   "example": "You cannot have a front without a back, or an up without a down.",
+   "reflect": "Think of a pair of opposites you rely on, such as success and failure. How does each depend on the other?",
+   "connections": [
+    [
+     "../z07/story-05.html",
+     "Z.07, story 5: The Wind and the Flag",
+     "Huineng points from the moving flag to the mind."
+    ],
+    [
+     "../z06-koan-experience.html",
+     "Z.06 — The 48 koans",
+     "Case 29, neither wind nor flag, turns on the moving mind."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Aunity-of-being",
+     "Unity of Being, in the knowledge graph",
+     "A comparison with nonduality in Islamic philosophy."
+    ],
+    [
+     "../z01/milestone-02.html",
+     "Z.01, milestone 2: Dhyāna and the Development of Mahāyāna Buddhism",
+     "Nonduality among the Mahāyāna ideas behind Zen."
+    ]
+   ],
+   "refs": [
+    "sep-madhyamaka",
+    "sep-chan"
+   ]
+  },
+  {
+   "en": "Beginner’s Mind",
+   "zh": "初心",
+   "terms": "Japanese shoshin · Chinese 初心",
+   "kind": "zen",
+   "kindLabel": "A Zen expression, widely known through Shunryū Suzuki",
+   "ix": {
+    "type": "choice",
+    "prompt": "Think of a familiar daily task, such as making tea or walking to the door. Choose an attitude.",
+    "options": [
+     [
+      "I already know how",
+      "Habit takes over. The task is done, but hardly noticed."
+     ],
+     [
+      "Let me try it as if for the first time",
+      "Attention returns to the details: the weight, the warmth, the sound. There is room to notice something new."
+     ]
+    ],
+    "note": "Beginner’s mind is not ignorance; it is openness."
+   },
+   "explain": [
+    "The phrase “beginner’s mind” is especially associated with Shunryū Suzuki, the Sōtō teacher who founded the San Francisco Zen Center. His talks were published in 1970 as Zen Mind, Beginner’s Mind. The Japanese word shoshin, “beginner’s mind” or “initial aspiration”, is older in Buddhist usage.",
+    "The idea fits a wider Zen emphasis on fresh, direct attention, unclouded by assumptions."
+   ],
+   "example": "A child seeing snow for the first time notices things that adults, who know what snow is, pass by.",
+   "reflect": "What familiar thing could you look at today as if you had never seen it before?",
+   "connections": [
+    [
+     "../z07/story-01.html",
+     "Z.07, story 1: The Empty Cup",
+     "A mind full of its own opinions has no room for anything new."
+    ],
+    [
+     "../z01/milestone-12.html",
+     "Z.01, milestone 12: The Global Transmission of Zen in the Modern Era",
+     "Shunryū Suzuki and Zen in the modern world."
+    ],
+    [
+     "teaching-12.html",
+     "Ordinary Mind and Everyday Awareness",
+     "Fresh attention in ordinary activity."
+    ]
+   ],
+   "refs": [
+    "wp-suzuki",
+    "sep-jpzen"
+   ]
+  },
+  {
+   "en": "Sudden Awakening and Gradual Cultivation",
+   "zh": "頓悟與漸修",
+   "terms": "Chinese 頓悟 dùnwù, sudden awakening · 漸修 jiànxiū, gradual cultivation · Japanese tongo, zenshu",
+   "kind": "zen",
+   "kindLabel": "A debate especially associated with Chan",
+   "ix": {
+    "type": "choice",
+    "prompt": "How do you picture learning to see clearly? Choose one.",
+    "options": [
+     [
+      "All at once",
+      "Like a light switched on: a sudden change of view. This is the image of sudden awakening."
+     ],
+     [
+      "Step by step",
+      "Like dawn: a gradual clearing through practice. This is the image of gradual cultivation."
+     ],
+     [
+      "Both",
+      "A sudden insight may need long practice to become part of life, and long practice may prepare a sudden insight."
+     ]
+    ],
+    "note": "Chan tradition debated these views, and later teachers often combined them."
+   },
+   "explain": [
+    "In the Tang dynasty, the followers of Huineng presented his teaching as sudden awakening, in contrast to what they described as the gradual teaching of the northern school. The Platform Sutra became a key text of the sudden teaching.",
+    "Later Chan and Korean Sŏn teachers discussed how sudden awakening and gradual cultivation relate. The contrast is partly a matter of doctrine and partly of how different schools described themselves."
+   ],
+   "example": "You may suddenly understand a piece of music, yet playing it well still takes years of practice.",
+   "reflect": "Recall something you understood suddenly. What practice came before or after that moment?",
+   "connections": [
+    [
+     "../z01/milestone-05.html",
+     "Z.01, milestone 5: Huineng and the Development of Chinese Chan",
+     "Shenhui, Huineng and the sudden–gradual debate."
+    ],
+    [
+     "../z01/milestone-08.html",
+     "Z.01, milestone 8: Transmission to Korea and Vietnam",
+     "Jinul on awakening and cultivation in Korean Sŏn."
+    ],
+    [
+     "teaching-14.html",
+     "The Relationship between Practice and Realization",
+     "How practice and awakening belong together."
+    ],
+    [
+     "../../zen.html#z-02",
+     "Z.02 on the Zen page",
+     "Back to the Foundational Teachings node."
+    ]
+   ],
+   "refs": [
+    "sep-chan",
+    "ws-platform"
+   ]
+  },
+  {
+   "en": "Ordinary Mind and Everyday Awareness",
+   "zh": "平常心",
+   "terms": "Chinese 平常心是道, ordinary mind is the Way · Japanese byōjōshin",
+   "kind": "zen",
+   "kindLabel": "A teaching especially associated with Chan",
+   "ix": {
+    "type": "choice",
+    "prompt": "Choose one ordinary activity you will do today, and read how it can be done with full attention.",
+    "options": [
+     [
+      "Washing a bowl",
+      "Feel the water, the weight of the bowl, the movement of your hands. Just wash the bowl."
+     ],
+     [
+      "Walking",
+      "Notice each step, the contact with the ground, the sounds around you."
+     ],
+     [
+      "Drinking tea",
+      "Notice the warmth, the taste, and the moment of setting the cup down."
+     ]
+    ],
+    "note": "Nothing special is added. The ordinary act is done completely."
+   },
+   "explain": [
+    "“Ordinary mind is the Way” is a saying associated with the Tang master Nanquan, in reply to a question from Zhaozhou. It is recorded in Chan literature and appears as case 19 of The Gateless Gate.",
+    "The saying points away from seeking something extraordinary. Everyday activities, done with clear attention, are not separate from the path."
+   ],
+   "example": "Sweeping a floor can be done impatiently, thinking of the next task, or simply as sweeping.",
+   "reflect": "Which daily activity do you usually rush through? What would it be like to give it your full attention once?",
+   "connections": [
+    [
+     "../z06-koan-experience.html",
+     "Z.06 — The 48 koans",
+     "Case 19, ordinary mind, and case 7, wash your bowl."
+    ],
+    [
+     "../z07/story-27.html",
+     "Z.07, story 27: The Rice Mill",
+     "Huineng’s insight alongside ordinary labour."
+    ],
+    [
+     "../../zen.html#z-08",
+     "Z.08 — Zen in Everyday Life",
+     "Ordinary activities, work and daily life."
+    ],
+    [
+     "../z01/milestone-06.html",
+     "Z.01, milestone 6: The Flourishing of Chan in the Tang and Song Dynasties",
+     "Mazu, Nanquan and the Tang masters."
+    ]
+   ],
+   "refs": [
+    "ws-lamp",
+    "sep-chan"
+   ]
+  },
+  {
+   "en": "Compassion and Wisdom",
+   "zh": "慈悲與智慧",
+   "terms": "Sanskrit karuṇā and prajñā · Chinese 慈悲與智慧 · Japanese jihi, chie",
+   "kind": "found",
+   "kindLabel": "Foundational Mahāyāna teachings, joined in the bodhisattva ideal",
+   "ix": {
+    "type": "choice",
+    "prompt": "A friend is upset and tells you about a problem. How do you respond?",
+    "options": [
+     [
+      "Only try to fix it",
+      "Clear advice can help, but without warmth it may feel cold."
+     ],
+     [
+      "Only feel sorry",
+      "Sympathy alone may comfort, but it may not see what is really needed."
+     ],
+     [
+      "Listen, understand, and care",
+      "Seeing clearly and caring go together. This is the pairing of wisdom and compassion."
+     ]
+    ],
+    "note": "The exercise is a small picture of a larger ideal, not a rule."
+   },
+   "explain": [
+    "Compassion and wisdom are paired throughout Mahāyāna Buddhism. Wisdom sees things as they are, including impermanence and non-self; compassion responds to the suffering of others. The bodhisattva ideal joins them: awakening is sought for the sake of all beings.",
+    "Zen inherits this ideal, and its stories often show compassion in plain, practical acts."
+   ],
+   "example": "A good nurse needs both accurate knowledge and genuine care; either one alone is not enough.",
+   "reflect": "When did someone help you in a way that was both clear-sighted and kind?",
+   "connections": [
+    [
+     "../z07/story-02.html",
+     "Z.07, story 2: The Moon Cannot Be Stolen",
+     "Ryōkan’s generosity toward a thief."
+    ],
+    [
+     "../z07/story-17.html",
+     "Z.07, story 17: The Blind Man’s Lantern",
+     "Caring for others in a simple act."
+    ],
+    [
+     "../z01/milestone-02.html",
+     "Z.01, milestone 2: Dhyāna and the Development of Mahāyāna Buddhism",
+     "The bodhisattva ideal."
+    ],
+    [
+     "../../knowledge-graph.html#n=c%3Awisdom",
+     "Wisdom, in the knowledge graph",
+     "Wisdom as treated elsewhere in this book."
+    ]
+   ],
+   "refs": [
+    "sep-ethics",
+    "ati-metta",
+    "sep-chan"
+   ]
+  },
+  {
+   "en": "The Relationship between Practice and Realization",
+   "zh": "修證一如",
+   "terms": "Japanese shushō ittō, practice and realization are one · Chinese 修證",
+   "kind": "zen",
+   "kindLabel": "A question for all Buddhism, given a distinctive answer by Dōgen",
+   "ix": {
+    "type": "choice",
+    "prompt": "Is sitting in meditation a way to reach awakening, or is it awakening itself? Choose.",
+    "options": [
+     [
+      "Practice is a means to an end",
+      "A common view: practice is the road, and realization is the destination."
+     ],
+     [
+      "Practice is itself realization",
+      "Dōgen’s view: zazen is not a method for becoming a Buddha later, but the practice of awakening itself."
+     ]
+    ],
+    "note": "Both answers have been held in Buddhist traditions. The question is worth sitting with."
+   },
+   "explain": [
+    "Buddhist traditions generally present practice as the path to liberation. Dōgen, the founder of Sōtō Zen in Japan, taught that practice and realization are one: the practice of the beginner is already the full expression of awakening, not merely a means toward it.",
+    "This view shapes Sōtō emphasis on zazen, “just sitting”, as practice that is not aimed at gaining something."
+   ],
+   "example": "Playing music is not only preparation for a concert; the playing itself is the music.",
+   "reflect": "Is there something you do only for its result? What would it be like to value the doing itself?",
+   "connections": [
+    [
+     "../z01/milestone-10.html",
+     "Z.01, milestone 10: Eisai, Dōgen and the Development of Japanese Zen",
+     "Dōgen and zazen."
+    ],
+    [
+     "../z01/milestone-11.html",
+     "Z.01, milestone 11: The Rinzai, Sōtō and Ōbaku Traditions",
+     "Sōtō and just sitting."
+    ],
+    [
+     "../../zen.html#z-05",
+     "Z.05 — Meditation and Zazen",
+     "The practice of sitting."
+    ],
+    [
+     "teaching-11.html",
+     "Sudden Awakening and Gradual Cultivation",
+     "Another view of how practice and awakening relate."
+    ]
+   ],
+   "refs": [
+    "sep-jpzen"
+   ]
+  }
+ ]
+}

@@ -119,7 +119,10 @@ def slots(nid, code, title, prompt, links):
     L.append(f'<div role="group" class="zen-slot zen-slot-interactive" id="{nid}-interactive" aria-labelledby="{nid}-interactive-h">')
     L.append(f'<h3 id="{nid}-interactive-h"><span class="zen-slot-n">1</span> Interactive experiences</h3>')
     L.append(f'<div class="zen-interactive-container" data-interactive-slot="{code}" id="{nid}-interactive-slot">')
-    if nid == "z-01":
+    if nid == "z-02":
+        L.append('<p class="zen-exp-link"><a href="zen/z02/index.html">Foundational Teachings: 14 teachings in five illustrated themes →</a></p>')
+        L.append('<p class="zen-why">Editorial link. Opens the illustrated collection of foundational teachings written for this monograph; each teaching begins with a short exercise, and distinguishes foundational Buddhist teachings from concepts especially associated with Chan and Zen. Use the browser’s Back button to return.</p>')
+    elif nid == "z-01":
         L.append('<p class="zen-exp-link"><a href="zen/z01/index.html">Origins and Evolution: an illustrated timeline in 12 milestones →</a></p>')
         L.append('<p class="zen-why">Editorial link. Opens the illustrated historical timeline of Zen, from Indian Buddhist origins to the modern world, written for this monograph; each milestone has its own page with sources. Use the browser’s Back button to return.</p>')
     elif nid == "z-07":

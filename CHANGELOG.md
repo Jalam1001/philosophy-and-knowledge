@@ -2,6 +2,18 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.9 (December 30, 2026)
+
+### Z.02 Foundational Teachings
+
+- **New illustrated collection**, `zen/z02/`: an entrance page of 14 selectable teaching cards grouped into five themes, each theme with one ink-sketch illustration: Seeing Directly (direct experience, suchness, nonduality), Change and Conditions (impermanence, non-self, dependent origination, emptiness), Buddha-nature and Letting Go (Buddha-nature, nonattachment), Everyday Mind (beginner’s mind, ordinary mind), and Awakening, Practice and Compassion (sudden and gradual, practice and realization, compassion and wisdom). Five illustrations in all, in the style of Z.01 and Z.07; the cards themselves carry a number instead of a repeated thumbnail.
+- **Teaching pages** (`teaching-01.html` to `teaching-14.html`): English and traditional Chinese titles, Sanskrit, Pali, Chinese or Japanese terms where apt, a label saying whether the teaching is foundational to early Buddhism, a Mahāyāna teaching, or a concept or interpretation especially associated with Chan and Zen, then a short touch exercise first (“Try this first”: a choice that reveals a perspective, or tapping the conditions or stages behind something), followed by a concise explanation (22 px), an everyday example, a reflection question, knowledge-graph connections and references. Each page shows its theme’s illustration. “Return to Teachings” and the browser’s Back button return to the same place on the entrance page. No Previous, Next or Random buttons and no animation.
+- **References**: a consolidated reference index, `zen/z02/references.html`, with 21 sources: primary texts in translation (Access to Insight, SuttaCentral), Chinese primary texts (Wikisource), scholarly encyclopedias (Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy), and one general reference for Shunryū Suzuki’s *Zen Mind, Beginner’s Mind* (1970), to which “beginner’s mind” is attributed.
+- **Z.02 card**: in the Interactive experiences part of Z.02 on `zen.html`, the placeholder is replaced by an editorial link, “Foundational Teachings: 14 teachings in five illustrated themes →”, added through `tools/build_zen.py`. Other nodes, URLs and the supplied landing-page text are unchanged.
+- **Knowledge graph**: 297 nodes and 1,121 connections (was 296 and 1,111). New node “Z.02 — Foundational Teachings: 14 illustrated teachings” (`c:z02-teachings`), part of Z.02, with connections to the Z.01 timeline, the Z.06 koans, the Z.07 stories, the usefulness of emptiness (editorial comparison with the Tao Te Ching), Taoism (historical background), consciousness, Z.05 Meditation and Zazen, direct experience, and Z.08 Zen in Everyday Life.
+- The Chinese web font is a new subset, `zen/z02/fonts/noto-serif-tc-z02.woff2`, extending the Z.01 subset with the characters used in Z.02.
+- The PDF is unchanged (305 pages) and does not include the new pages.
+
 ## v0.8.1 (December 30, 2026)
 
 ### Z.01 Origins and Evolution
