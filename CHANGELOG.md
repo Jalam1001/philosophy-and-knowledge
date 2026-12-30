@@ -2,6 +2,17 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v1.2.2 (December 30, 2026)
+
+### The Art of War, AW.07 to AW.13
+
+- **New chapter pages**: `art-of-war/aw-07.html` to `aw-13.html` use the same layout as AW.01 to AW.06: masthead, breadcrumb, chapter title, one new illustration for each chapter, an abstract, the Chinese text and Lionel Giles’s 1910 translation, interpretation, modern applications, connections and references. The English translation is shown open on these pages. There are no laboratories on these pages yet; each page has a place where one can be added later.
+- **Landing page**: all thirteen chapter cards look the same and each opens its own page. The "Full text" tags and the sentence that distinguished AW.01 to AW.06 from AW.07 to AW.13 are removed.
+- **Navigation**: Previous and Next now run continuously from AW.01 to AW.13.
+- **Knowledge graph**: the nodes AW.07 to AW.13 open their new pages. All node IDs are kept.
+- **Font**: the Chinese font subset now includes the characters used in Chapters 7 to 13.
+- The full text, `art-of-war.html`, and its anchors are unchanged.
+
 ## v1.2.1 (December 30, 2026)
 
 ### The Art of War: one entry page

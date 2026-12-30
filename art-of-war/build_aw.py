@@ -7,6 +7,8 @@ D = json.loads((HERE / 'aw-content.json').read_text(encoding='utf-8'))
 CH = json.loads((ROOT.parent / 'chapters.json').read_text(encoding='utf-8')) if (ROOT.parent / 'chapters.json').exists() else json.loads(pathlib.Path('/workspace/aw/chapters.json').read_text(encoding='utf-8'))
 if '4' not in CH:
     CH.update(json.loads(pathlib.Path('/workspace/aw/chapters46.json').read_text(encoding='utf-8')))
+if '7' not in CH:
+    CH.update(json.loads((HERE / 'chapters713.json').read_text(encoding='utf-8')))
 LABS = {k: pathlib.Path(f'/workspace/aw/lab-{k}.html').read_text(encoding='utf-8') for k in ('planning', 'resources', 'negotiation', 'readiness', 'energy', 'weak')}
 e = html.escape
 ALL = D['all']
@@ -81,14 +83,9 @@ def paras(items):
 # ---------------- landing ----------------
 nodes = []
 for n, en, zh in ALL:
-    if n <= 6:
-        href = f'aw-{n:02d}.html'
-        cls = 'entry tc-card'
-        note = ''
-    else:
-        href = f'../art-of-war.html#ch-{n}'
-        cls = 'entry tc-card soon'
-        note = '<span class="aw-status">Full text</span>'
+    href = f'aw-{n:02d}.html'
+    cls = 'entry tc-card'
+    note = ''
     nodes.append(f'''<li id="aw-{n:02d}"><a class="{cls}" href="{href}"><span class="aw-code">AW.{n:02d}</span><span class="meta"><span class="t-en">{e(en)}</span>{note}</span><span class="t-zh" lang="zh-Hant">{e(zh)}</span><span class="chev" aria-hidden="true">›</span></a></li>''')
 
 landing = head(
@@ -114,7 +111,7 @@ landing = head(
 <p class="toc-intro">Thirteen chapters · touch a node to open it.<span class="zh" lang="zh-Hant">十三篇 · 輕觸任一節點即可開始。</span></p>
 </section>
 <section class="theme aw-chapters" id="chapters" aria-labelledby="chapters-h">
-<div class="theme-head"><h2 id="chapters-h">The thirteen chapters<span class="zh" lang="zh-Hant">十三篇</span></h2><p>AW.01 to AW.06 open their own pages with interactive laboratories. AW.07 to AW.13 open the same chapter in the full text.</p></div>
+<div class="theme-head"><h2 id="chapters-h">The thirteen chapters<span class="zh" lang="zh-Hant">十三篇</span></h2><p>Each chapter, AW.01 to AW.13, opens its own page.</p></div>
 <ol class="tc-list aw-nodes">
 {chr(10).join(nodes)}
 </ol>
@@ -141,6 +138,13 @@ landing = head(
 
 SECOND = {1: ('calculation', 'Counting before acting', '計算'), 3: ('negotiation', 'Talking before confronting', '談判'), 5: ('rolling', 'Round stones on a mountainside', '圓石')}
 HOOK = {
+ 7: "How do you reach the goal first without exhausting everyone on the way?",
+ 8: "When should a sound rule be set aside because the situation has changed?",
+ 9: "What do small signs tell you about what is really happening?",
+ 10: "How much does the ground decide, and how much does the leader?",
+ 11: "How does the situation people find themselves in change how they act?",
+ 12: "When is a powerful tool worth using, and what must be in place first?",
+ 13: "What is it worth to know the real situation before you act?",
  4: 'How ready are you, and is this the moment to act?',
  5: 'How can many people act as one, and when does momentum build?',
  6: 'Where does your effort make the most difference?',
@@ -148,10 +152,10 @@ HOOK = {
  2: 'How long can a plan keep spending before the cost outweighs the gain?',
  3: 'Can you reach your aim without a fight that damages everyone?',
 }
-ALT = {4: 'A prepared hilltop encampment at dawn, with soldiers checking stores and repairing the palisade while a commander surveys the valley', 5: 'Troops moving in formation while a drummer beats a large drum and a crossbowman takes aim', 6: 'A mountain stream flowing around boulders, with a scholar seated on the bank watching the water'}
+ALT = {7: 'An army column marching in good order along a mountain road at dawn, with a drummer, a standard bearer and a mounted commander', 8: 'A strategist in a pavilion studying a terrain map, with roads branching through hills and a river valley beyond', 9: 'An army halted beside a river, scouts reading tracks on the ground while birds rise over the trees on the far bank', 10: 'Officers standing on a ridge above a mountain pass, pointing out the winding paths through steep cliffs', 11: 'Soldiers seated around a small campfire at dusk in mountain country, listening to a commander', 12: 'A night camp lit by watch fires and signal beacons burning on the hilltops under a starry sky', 13: 'Two men in plain dress exchanging a bamboo message tube beside a stream, while a scout watches the road from a rock', 4: 'A prepared hilltop encampment at dawn, with soldiers checking stores and repairing the palisade while a commander surveys the valley', 5: 'Troops moving in formation while a drummer beats a large drum and a crossbowman takes aim', 6: 'A mountain stream flowing around boulders, with a scholar seated on the bank watching the water'}
 LABNAME = {1: 'strategic-planning laboratory', 2: 'resource laboratory', 3: 'negotiation laboratory'}
 
-for n in (1, 2, 3, 4, 5, 6):
+for n in range(1, 14):
     c = DEV[n]
     zh_html = '\n'.join(CH[str(n)]['zh'])
     en_html = '\n'.join(CH[str(n)]['en'])
@@ -164,7 +168,7 @@ for n in (1, 2, 3, 4, 5, 6):
           ('../zen/z08/topic-08.html', 'Z.08: Simplicity and Nonattachment', 'Not holding on to what has already been spent.')],
       3: [('../reason-revelation-experience.html#wu-wei', 'Wu wei', 'Acting without forcing, set beside winning without fighting.'),
           ('../zen.html', 'Zen', 'Awareness of oneself and of others.')],
-    }[n]
+    }.get(n, [])
     # avoid duplicates
     have = {h for h, _, _ in conns}
     for item in extra_conn:
@@ -189,8 +193,10 @@ for n in (1, 2, 3, 4, 5, 6):
         nxt = (f'aw-{n+1:02d}.html', f'AW.{n+1:02d} <span aria-hidden="true">→</span>', f'Next: AW.{n+1:02d}')
     elif n < 6:
         nxt = (f'aw-{n+1:02d}.html', f'AW.{n+1:02d} <span aria-hidden="true">→</span>', f'Next: AW.{n+1:02d}')
+    elif n < 13:
+        nxt = (f'aw-{n+1:02d}.html', f'AW.{n+1:02d} <span aria-hidden="true">→</span>', f'Next: AW.{n+1:02d}')
     else:
-        nxt = ('../art-of-war.html#ch-7', 'AW.07 <span aria-hidden="true">→</span>', 'Next: AW.07 Maneuvering, in the full text')
+        nxt = None
     page = head(
         f"AW.{n:02d} — {c['en']} · {c['zh']} — The Art of War",
         e(c['abstract']),
@@ -211,7 +217,7 @@ for n in (1, 2, 3, 4, 5, 6):
 <h3 id="abs-h" class="sec-h">Abstract<span class="zh" lang="zh-Hant">提要</span></h3>
 <div class="text ms-text"><p class="en">{e(c['abstract'])}</p></div>
 </section>
-{LABS[c['lab']]}
+{LABS[c['lab']] if c.get('lab') else '<!-- laboratory: none yet; a lab for this chapter can be added here later -->'}
 {second}
 <section class="texts" aria-labelledby="txt-h">
 <h3 id="txt-h" class="sec-h">The text<span class="zh" lang="zh-Hant">原文與譯文</span></h3>
@@ -221,7 +227,7 @@ for n in (1, 2, 3, 4, 5, 6):
 {zh_html}
 </div>
 </details>
-<details class="aw-text">
+<details class="aw-text"{" open" if n >= 7 else ""}>
 <summary>English translation · Lionel Giles, 1910</summary>
 <div class="text ms-text giles">
 {en_html}
@@ -265,7 +271,7 @@ for n in (1, 2, 3, 4, 5, 6):
 <div class="actions"><a class="btn to-toc" href="index.html#aw-{n:02d}">← Return to The Art of War <span class="zh" lang="zh-Hant">返回孫子兵法</span></a></div>
 </article>
 </div></main>
-''' + FOOT.format(nav=nav(prev, "Art of War", nxt), script=('<script src="lab.js"></script>' if n <= 3 else '<script src="lab2.js"></script>'))
+''' + FOOT.format(nav=nav(prev, "Art of War", nxt), script=('' if not c.get('lab') else ('<script src="lab.js"></script>' if n <= 3 else '<script src="lab2.js"></script>')))
     (HERE / f'aw-{n:02d}.html').write_text(page, encoding='utf-8')
 
-print('built landing + 6 chapters')
+print('built landing + 13 chapters')
