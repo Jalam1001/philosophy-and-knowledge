@@ -24,8 +24,8 @@
    "connections": [
     [
      "../art-of-war.html#ch-1",
-     "The existing Art of War chapter, Chapter 1",
-     "The same chapter in the earlier Art of War chapter of this monograph, with notes."
+     "The full text, Chapter 1",
+     "The same chapter in the full text, with notes."
     ],
     [
      "../art-of-war.html#five-factors",
@@ -79,8 +79,8 @@
    "connections": [
     [
      "../art-of-war.html#ch-2",
-     "The existing Art of War chapter, Chapter 2",
-     "The same chapter in the earlier Art of War chapter of this monograph."
+     "The full text, Chapter 2",
+     "The same chapter in the full text."
     ],
     [
      "aw-01.html",
@@ -129,8 +129,8 @@
    "connections": [
     [
      "../art-of-war.html#ch-3",
-     "The existing Art of War chapter, Chapter 3",
-     "The same chapter in the earlier Art of War chapter of this monograph."
+     "The full text, Chapter 3",
+     "The same chapter in the full text."
     ],
     [
      "../art-of-war.html#ideas",
@@ -180,8 +180,8 @@
    "connections": [
     [
      "../art-of-war.html#ch-4",
-     "The existing Art of War chapter, Chapter 4",
-     "The same chapter in the earlier Art of War chapter of this monograph."
+     "The full text, Chapter 4",
+     "The same chapter in the full text."
     ],
     [
      "aw-01.html",
@@ -244,13 +244,13 @@
    "connections": [
     [
      "../art-of-war.html#ch-5",
-     "The existing Art of War chapter, Chapter 5",
-     "The same chapter in the earlier Art of War chapter of this monograph."
+     "The full text, Chapter 5",
+     "The same chapter in the full text."
     ],
     [
      "../art-of-war.html#shi",
      "Shi: strategic advantage",
-     "The earlier chapter’s discussion of shi, the theme of Chapter 5."
+     "The discussion of shi in the full text, the theme of Chapter 5."
     ],
     [
      "aw-04.html",
@@ -309,18 +309,18 @@
    "connections": [
     [
      "../art-of-war.html#ch-6",
-     "The existing Art of War chapter, Chapter 6",
-     "The same chapter in the earlier Art of War chapter of this monograph."
+     "The full text, Chapter 6",
+     "The same chapter in the full text."
     ],
     [
      "../tao-te-ching.html#water",
      "Tao Te Ching: water and softness",
-     "Water as a model of the highest good, compared with this chapter in the earlier Art of War chapter."
+     "Water as a model of the highest good, compared with this chapter in the full text."
     ],
     [
      "../art-of-war.html#cmp-water-sunzi-laozi",
      "Water in The Art of War and the Tao Te Ching",
-     "The earlier chapter’s comparison."
+     "The comparison in the full text."
     ],
     [
      "aw-05.html",

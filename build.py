@@ -192,10 +192,14 @@ def nav(current):
     items = [f'<a href="index.html"{" aria-current=page" if current=="index" else ""}>Home</a>', "<hr>"]
     for slug, key, title, _ in ESSAYS:
         cur = " aria-current=page" if current==slug else ""
-        items.append(f'<a class="e-{key}" href="{slug}.html"{cur}>{icon(key)}{title}</a>')
+        href_ = "art-of-war/index.html" if slug == "art-of-war" else f"{slug}.html"
+        nav_title = "The Art of War" if slug == "art-of-war" else title
+        items.append(f'<a class="e-{key}" href="{href_}"{cur}>{icon(key)}{nav_title}</a>')
     for slug, key, title, _ in PROFILES:
         cur = " aria-current=page" if current==slug else ""
-        items.append(f'<a class="e-{key}" href="{slug}.html"{cur}>{icon(key)}{title}</a>')
+        href_ = "art-of-war/index.html" if slug == "art-of-war" else f"{slug}.html"
+        nav_title = "The Art of War" if slug == "art-of-war" else title
+        items.append(f'<a class="e-{key}" href="{href_}"{cur}>{icon(key)}{nav_title}</a>')
         for aslug, akey, atitle, _, parent in ARTICLES:
             if parent == slug:
                 cur = " aria-current=page" if current==aslug else ""
@@ -385,7 +389,9 @@ def main():
         (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body, f"essay e-{key}"))
         m = re.search(r'<!--READINGS-->(.*?)<!--/READINGS-->', body, re.S)
         if m:
-            readings_parts.append(f'<h2 id="r-{slug}"><a href="{slug}.html">{title}</a></h2>\n' + strip_ids(m.group(1)))
+            r_href = "art-of-war/index.html" if slug == "art-of-war" else f"{slug}.html"
+            r_title = "The Art of War" if slug == "art-of-war" else title
+            readings_parts.append(f'<h2 id="r-{slug}"><a href="{r_href}">{r_title}</a></h2>\n' + strip_ids(m.group(1)))
     for slug, key, title, desc in PROFILES + [a[:4] for a in ARTICLES]:
         body = (ROOT/"src"/f"{slug}.html").read_text()
         if slug != "zen":  # the Zen landing page keeps its own supplied heading and layout
@@ -395,7 +401,9 @@ def main():
         (ROOT/f"{slug}.html").write_text(page(slug, title, desc, body, f"essay e-{key} profile" + (" zen-body" if slug == "zen" else "")))
         m = re.search(r'<!--READINGS-->(.*?)<!--/READINGS-->', body, re.S)
         if m:
-            readings_parts.append(f'<h2 id="r-{slug}"><a href="{slug}.html">{title}</a></h2>\n' + strip_ids(m.group(1)))
+            r_href = "art-of-war/index.html" if slug == "art-of-war" else f"{slug}.html"
+            r_title = "The Art of War" if slug == "art-of-war" else title
+            readings_parts.append(f'<h2 id="r-{slug}"><a href="{r_href}">{r_title}</a></h2>\n' + strip_ids(m.group(1)))
     for slug, title in OTHER:
         if slug == "readings":
             intro = (ROOT/"src"/"readings.html").read_text()
