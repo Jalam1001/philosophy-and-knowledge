@@ -2,6 +2,23 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.9.2 (December 30, 2026)
+
+### Z.04 Direct Experience
+
+- **New experiential laboratory**, `zen/z04/`: an entrance page with six exercises in four groups, each group with one ink-sketch illustration in light natural colours: Listening (attentive listening), Seeing and Sensing (visual observation without labeling, sensory awareness), Observation and Silence (observation versus interpretation, experiencing silence), and Change (awareness of change and impermanence).
+- **Exercises** (`lab-01.html` to `lab-06.html`): each page has English and traditional Chinese titles, the group illustration, and the exercise first. The “Philosophical significance” and “Related scientific notes” appear only after the visitor has done the exercise, followed by an everyday example, a reflection question, connections and references.
+  - Attentive listening: one minute of listening, either to the room or to gentle sounds generated in the browser (a bell, a water drop, a breath of wind), with a tap for each sound noticed.
+  - Visual observation without labeling: 45 seconds of looking at one object without naming it.
+  - Sensory awareness: visiting seeing, hearing, touch, smell and taste, and the body.
+  - Observation versus interpretation: sorting four sentences, with feedback on each.
+  - Experiencing silence: one silent minute, with an optional tap for sounds noticed.
+  - Awareness of change and impermanence: observing one breath, a fading sound, changing light and sensations in the body.
+  - “Return to Laboratory” and the browser’s Back button return to the same place on the entrance page.
+- **References**: a consolidated index, `zen/z04/references.html`, with 14 sources, mainly the Stanford Encyclopedia of Philosophy, the Internet Encyclopedia of Philosophy, and Buddhist primary texts in translation.
+- **Z.04 card**: in the Interactive experiences part of Z.04 on `zen.html`, the placeholder is replaced by an editorial link, added through `tools/build_zen.py`.
+- **Knowledge graph**: 299 nodes and 1,139 connections (was 298 and 1,131). New node “Z.04 — Direct Experience: experiential laboratory” (`c:z04-lab`), part of Z.04, linked to the Z.03 laboratory, the Z.02 teachings, direct experience, knowledge by presence, Z.05, the Z.07 stories and attention between two breaths.
+
 ## v0.9.1 (December 30, 2026)
 
 ### Z.03 Mind and Consciousness

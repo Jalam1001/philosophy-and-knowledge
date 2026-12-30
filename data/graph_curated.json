@@ -2420,6 +2420,19 @@
     "心與意識",
     "Mind laboratory"
    ]
+  },
+  {
+   "id": "z04-lab",
+   "label": "Z.04 — Direct Experience: experiential laboratory",
+   "anchor": "zen/z04/index.html",
+   "term": "Direct Experience",
+   "people": [],
+   "text": "The experiential laboratory in Zen node Z.04: six exercises — attentive listening, visual observation without labeling, sensory awareness, observation versus interpretation, experiencing silence, and awareness of change and impermanence. The philosophical significance of each exercise is revealed only after the visitor has done it. Editorial content.",
+   "sub": "Zen interactive experience",
+   "aliases": [
+    "直接經驗",
+    "Experiential laboratory"
+   ]
   }
  ],
  "relations": [
@@ -4797,6 +4810,68 @@
    "why": "The laboratory links to Z.07 stories such as The Two Monks, The Wall and Studying the Self.",
    "ref": "zen/z03/lab-03.html",
    "l": "linked to"
+  },
+  {
+   "s": "c:z04-lab",
+   "t": "c:z-04",
+   "k": "part",
+   "why": "The experiential laboratory is the interactive experience of Zen node Z.04 — Direct Experience, reached from the node's Interactive experiences part.",
+   "ref": "zen.html#z-04-interactive-slot"
+  },
+  {
+   "s": "c:z04-lab",
+   "t": "c:z03-lab",
+   "k": "relates",
+   "why": "The laboratory continues the Z.03 laboratory: selective attention and labeling there, listening and looking without labels here.",
+   "ref": "zen/z04/lab-02.html",
+   "l": "continues"
+  },
+  {
+   "s": "c:z04-lab",
+   "t": "c:z02-teachings",
+   "k": "relates",
+   "why": "The exercises link to Z.02 teachings such as direct experience, suchness, ordinary mind and impermanence.",
+   "ref": "zen/z04/lab-06.html",
+   "l": "draws on"
+  },
+  {
+   "s": "c:z04-lab",
+   "t": "c:direct-experience",
+   "k": "relates",
+   "why": "Direct experience, as distinct from knowledge by description, is the theme of the laboratory.",
+   "ref": "zen/z04/index.html",
+   "l": "explores"
+  },
+  {
+   "s": "c:z04-lab",
+   "t": "c:knowledge-by-presence",
+   "k": "parallel",
+   "why": "Editorial comparison: knowing by direct presence, as discussed in the Suhrawardi essay, set beside direct experience in Zen.",
+   "ref": "zen/z04/index.html"
+  },
+  {
+   "s": "c:z04-lab",
+   "t": "c:z-05",
+   "k": "relates",
+   "why": "Listening, silence and observing change are practised in sitting meditation, the subject of Z.05 — Meditation and Zazen.",
+   "ref": "zen/z04/lab-05.html",
+   "l": "practised in"
+  },
+  {
+   "s": "c:z04-lab",
+   "t": "c:z07-stories",
+   "k": "relates",
+   "why": "The laboratory links to Z.07 stories such as The Sound of One Hand, The Silent Temple and The Strawberry.",
+   "ref": "zen/z04/lab-01.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:z04-lab",
+   "t": "c:breath-attention",
+   "k": "relates",
+   "why": "Sensory awareness and observing change include noticing the breath.",
+   "ref": "zen/z04/lab-03.html",
+   "l": "includes"
   }
  ]
 }
