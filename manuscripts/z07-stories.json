@@ -1,0 +1,509 @@
+{
+  "module": "Z.07",
+  "title": "Zen Masters and Their Stories",
+  "editorial_status": "Draft based on existing Z.07 content; source audit incomplete. Verify flagged entries before publication. All English narratives are retellings, not quotations.",
+  "stories": [
+    {
+      "title": "The Empty Cup",
+      "master": "Nan-in",
+      "ct": "空杯",
+      "en": "A professor visited Nan-in to ask about Zen. The master served tea, continuing to pour after the cup was full. Alarmed by the spilling tea, the professor asked him to stop. Nan-in explained that a mind filled with its own assumptions has no room to receive a new understanding.",
+      "zh": "一位教授拜訪南隱，請教禪的道理。南隱為他斟茶，杯已滿，仍繼續斟。教授見茶水溢出，急忙請他停手。南隱指出，若心中充滿自己的成見，又怎能容納新的理解？",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 1,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "narrative corroborated by retrieved source"
+      },
+      "id": "Z07-01",
+      "illustration_brief": "Meiji-era professor in Western clothing watches tea spill from a cup as Nan-in pours at a low table. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Moon Cannot Be Stolen",
+      "master": "Ryōkan",
+      "ct": "偷不走的月亮",
+      "en": "Returning to his mountain hut, Ryōkan encountered a thief who had found nothing worth taking. Rather than rebuke him, the monk gave him his own clothes. After the thief departed, Ryōkan sat beneath the moon, wishing that he could share its beauty with his visitor as well.",
+      "zh": "良寬回到山間草庵，遇見一名找不到財物的小偷。他沒有責罵對方，反而將自己的衣服送給他。小偷離去後，良寬坐在月光下，心想若也能與那人分享這片月色，該有多好。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 9,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "narrative corroborated by retrieved source"
+      },
+      "id": "Z07-02",
+      "illustration_brief": "Ryōkan sits outside a bare mountain hut beneath a full moon; departing thief carries a folded robe. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "Is That So?",
+      "master": "Hakuin",
+      "ct": "是這樣嗎",
+      "en": "A young woman accused Hakuin of fathering her child. Though his neighbors turned against him, he accepted the infant and cared for it. When the woman eventually revealed the true father, her parents apologized and asked for the child back. Hakuin returned the baby as calmly as he had received it.",
+      "zh": "一名女子誣稱白隱是孩子的父親。鄰人因此責難他，他卻接下嬰兒，悉心照料。後來女子說出真正的父親是誰，父母前來道歉，請求領回孩子。白隱平靜地將孩子交還，正如當初平靜地接納一般。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 3,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "narrative corroborated by retrieved source"
+      },
+      "id": "Z07-03",
+      "illustration_brief": "Hakuin cradles an infant as apologetic parents approach his modest dwelling. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Two Monks",
+      "master": "Tanzan and Ekido",
+      "ct": "兩僧與泥路",
+      "en": "Tanzan carried a woman across a muddy road. Hours later Ekido objected. Tanzan pointed out that he had already put her down, while Ekido was still carrying her in his mind.",
+      "zh": "坦山抱女子過泥路。同行僧久後責問。坦山說自己早已放下，而對方心中仍未放下。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 14,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "entry number identified; full narrative not independently checked"
+      },
+      "id": "Z07-04",
+      "illustration_brief": "Tanzan carries a woman in a kimono across a muddy road while Ekido watches. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Wind and the Flag",
+      "master": "Huineng",
+      "ct": "風幡",
+      "en": "Two monks argued whether wind or flag was moving. Huineng interrupted their dispute by directing attention to the moving mind.",
+      "zh": "二僧爭論風動或幡動。惠能指出，應觀察自己的心動。",
+      "source": {
+        "work_or_hint": "Platform Sutra, Huineng narrative",
+        "url": "https://www.bdkamerica.org/",
+        "verification": "bibliographic lead only; locate exact passage before publication"
+      },
+      "id": "Z07-05",
+      "illustration_brief": "Huineng stands between two arguing monks beneath a fluttering temple banner. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Emperor and the Monk",
+      "master": "Bodhidharma",
+      "ct": "帝王問禪",
+      "en": "Emperor Wu listed his religious works and asked about their merit. Bodhidharma denied that such accomplishments amounted to ultimate merit. The emperor did not understand him.",
+      "zh": "梁武帝列舉佛事而問功德。達摩指出此非究竟功德。帝未能領會。",
+      "source": {
+        "work_or_hint": "Blue Cliff Record, case 1",
+        "url": "https://www.bdkamerica.org/",
+        "verification": "bibliographic lead only; locate exact passage before publication"
+      },
+      "id": "Z07-06",
+      "illustration_brief": "Bodhidharma in plain robes faces Emperor Wu in an ornate Chinese audience hall. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Stone in the Mind",
+      "master": "Fayan (Hōgen)",
+      "ct": "心中之石",
+      "en": "Hōgen asked a traveling monk whether a stone lay inside or outside his mind. The monk answered that it was inside. Hōgen questioned why he carried such a heavy burden.",
+      "zh": "法眼問行腳僧石在心內或心外。僧答在心內。師問何必背負如此重物。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "Open Your Own Treasure House / related Fayan anecdote — exact source requires checking",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-07",
+      "illustration_brief": "Fayan gestures toward a large roadside stone beside a traveling monk. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Sound of One Hand",
+      "master": "Mokurai and Toyo",
+      "ct": "隻手之聲",
+      "en": "Young Toyo sought the sound of one hand. He repeatedly brought sounds to his teacher, who rejected them. Eventually he reached beyond the sounds he had been collecting.",
+      "zh": "童子求隻手之聲，屢以所聞呈師，皆不契。終不再執著於所收集的聲音。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 21,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "teacher corrected to Mokurai; check full entry"
+      },
+      "id": "Z07-08",
+      "illustration_brief": "Young novice Toyo meditates alone in a quiet Japanese temple at dusk. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Last Poem",
+      "master": "Shisui",
+      "ct": "臨終之圓",
+      "en": "Asked for a final poem, Shisui drew a circle, put down his brush and died. His final expression was an image rather than a verbal explanation.",
+      "zh": "紫翠臨終被請作偈，提筆畫圓，擱筆而逝。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "Shisui death-circle anecdote — exact source requires checking",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-09",
+      "illustration_brief": "Elderly Shisui holds a brush above a freshly drawn ink circle, attendants nearby. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The First Principle",
+      "master": "Kosen",
+      "ct": "第一義",
+      "en": "A pupil repeatedly criticized Kosen’s calligraphy. When the pupil stepped away, Kosen wrote without self-consciousness. The pupil returned and admired the result.",
+      "zh": "弟子屢評古仙書法。弟子暫離，師自在揮毫。弟子歸來，稱賞其作。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 19,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "entry number identified; full narrative not independently checked"
+      },
+      "id": "Z07-10",
+      "illustration_brief": "Kosen brushes large calligraphy on paper in a quiet temple room, inkstone beside him. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The True Path",
+      "master": "Gasan",
+      "ct": "真道",
+      "en": "A student read passages from the Bible to Gasan. The teacher recognized wisdom in them and encouraged the student to continue learning.",
+      "zh": "學生向峨山讀聖經。師見其中智慧，勉其繼續學習。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 16,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "entry number identified; full narrative not independently checked"
+      },
+      "id": "Z07-11",
+      "illustration_brief": "Gasan listens as a visitor reads from an open book in a temple. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Taste of Banzo’s Sword",
+      "master": "Banzo and Matajuro",
+      "ct": "劍道",
+      "en": "A student asked how quickly he could master swordsmanship. Banzo gave longer estimates whenever the student promised to work harder. The student eventually learned through ordinary chores and unexpected practice.",
+      "zh": "弟子問何時能成劍術。愈求速成，師所言年數愈長。後於日常勞作及突然練習中學習。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "The Taste of Banzo’s Sword",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-12",
+      "illustration_brief": "Banzo surprises his apprentice during ordinary kitchen chores with a wooden practice sword. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Tunnel",
+      "master": "Zenkai",
+      "ct": "鑿隧道",
+      "en": "After killing a man, Zenkai undertook to cut a tunnel through a dangerous mountain path. The victim’s son came seeking revenge, but helped finish the tunnel and ultimately abandoned vengeance.",
+      "zh": "禪海殺人後，誓鑿山路隧道。死者之子來復仇，後助其完工，終放下仇恨。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 86,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "entry number identified; full narrative not independently checked"
+      },
+      "id": "Z07-13",
+      "illustration_brief": "Two men labor with hand tools at a rough mountain tunnel entrance. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "A Single Flute Note",
+      "master": "Kakua",
+      "ct": "笛聲",
+      "en": "An emperor asked Kakua to explain Zen. Kakua played a single note on his flute and departed.",
+      "zh": "帝問覺阿禪旨。師吹笛一聲而去。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "The First Zen Teacher in Japan",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-14",
+      "illustration_brief": "Kakua plays a flute before a seated Japanese emperor and courtiers. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Present Moment",
+      "master": "Tanzan",
+      "ct": "此刻",
+      "en": "Tanzan wrote his final messages announcing his departure from this world. He then died, leaving an example of directness in facing mortality.",
+      "zh": "坦山臨終寫信告別世間，隨後去世，直面生死。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "A Letter to a Dying Man / Tanzan farewell anecdote — exact source requires checking",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-15",
+      "illustration_brief": "Tanzan writes farewell notes at a low desk beside an inkstone. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Thief and the Master",
+      "master": "Shichiri",
+      "ct": "盜與禪師",
+      "en": "A thief demanded money from Shichiri. The master told him where to find it and asked him to leave enough for taxes. Later the master refused to accuse him of theft, and the man became his student.",
+      "zh": "盜賊索財，七里告以所在，請留稅款。後師不以盜罪指控之，賊終從師學習。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "The Thief Who Became a Disciple",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-16",
+      "illustration_brief": "Shichiri calmly gestures toward a money drawer while an intruder stands nearby. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Blind Man’s Lantern",
+      "master": "Anonymous",
+      "ct": "盲人提燈",
+      "en": "A blind man carried a lantern so others would not collide with him. Someone bumped into him anyway: the lantern had gone out without his knowing.",
+      "zh": "盲人提燈，以免他人相撞。仍有人撞來，原來燈已熄而不自知。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "The Blind Man’s Lantern",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-17",
+      "illustration_brief": "A blind traveler holds an extinguished paper lantern on a dark village lane. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Strawberry",
+      "master": "Traditional parable",
+      "ct": "草莓",
+      "en": "A man fleeing a tiger hung from a vine above another tiger. Mice gnawed the vine. Seeing a strawberry within reach, he tasted it.",
+      "zh": "一人避虎攀藤，下亦有虎，鼠齧其藤。見旁有草莓，遂摘而食之。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 18,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "entry number identified; full narrative not independently checked"
+      },
+      "id": "Z07-18",
+      "illustration_brief": "A traveler clings to a vine on a cliff and reaches toward a wild strawberry, tigers above and below. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional Buddhist parable, not a master biography"
+    },
+    {
+      "title": "The Gates of Paradise",
+      "master": "Hakuin",
+      "ct": "天堂地獄",
+      "en": "A warrior asked about heaven and hell. Hakuin provoked him until he drew his sword, then pointed to the hell of anger. When the warrior calmed and bowed, Hakuin pointed to heaven.",
+      "zh": "武士問天堂地獄。白隱激其怒而拔劍，指出此即地獄。武士息怒行禮，師指出此即天堂。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry": 57,
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "entry number identified; full narrative not independently checked"
+      },
+      "id": "Z07-19",
+      "illustration_brief": "A samurai lowers his sword and bows before a composed Hakuin. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Giver Should Be Thankful",
+      "master": "Seisetsu",
+      "ct": "施者感恩",
+      "en": "A merchant donated money to build a larger temple and expected thanks. Seisetsu challenged his expectation, suggesting that the giver should be grateful for the opportunity to give.",
+      "zh": "商人捐資建寺，期待道謝。清拙指出，施者亦應感謝布施之機。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "The Giver Should Be Thankful",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-20",
+      "illustration_brief": "A wealthy merchant presents a bag of coins to Seisetsu in a temple hall. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Silent Temple",
+      "master": "Four monks",
+      "ct": "默坐",
+      "en": "Four monks agreed to meditate in silence. One spoke about the lamp, another corrected him, a third criticized both, and the fourth congratulated himself on remaining silent.",
+      "zh": "四僧約定默坐。一僧言燈，次僧責其言，第三僧又責二人，第四僧自誇未言。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "Learning to Be Silent",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-21",
+      "illustration_brief": "Four monks sit around an oil lamp in a dark meditation hall, one gesturing as he speaks. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Black-Nosed Buddha",
+      "master": "A nun",
+      "ct": "黑鼻佛",
+      "en": "A nun burned incense before her golden Buddha and tried to direct the smoke only toward her own statue. The concentrated smoke blackened its nose.",
+      "zh": "尼供金佛，欲使香煙只向己佛，煙聚而熏黑佛鼻。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "The Black-Nosed Buddha",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-22",
+      "illustration_brief": "A nun looks at the soot-darkened nose of a small golden Buddha beside burning incense. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Stingy Artist",
+      "master": "Gessen",
+      "ct": "畫師",
+      "en": "Gessen demanded high payment for his paintings. His apparent greed concealed charitable purposes, including helping people during famine.",
+      "zh": "月僊作畫索高價，貌似貪財，實以所得救濟饑民等。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "The Stingy Artist",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-23",
+      "illustration_brief": "Gessen paints at a desk while a wealthy patron offers payment; scrolls nearby. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "Living Among the Poor",
+      "master": "Tosui",
+      "ct": "與貧者同住",
+      "en": "Tosui lived among the poor. A former student sought him out, but found the hardships of his teacher’s life difficult to endure.",
+      "zh": "桃水與貧者同住。舊弟子尋師而來，卻難忍其生活之苦。",
+      "source": {
+        "work": "101 Zen Stories",
+        "entry_title_or_search_hint": "Zen in a Beggar’s Life",
+        "url": "https://www.101zenstories.info/p/table-of-contents.html",
+        "verification": "verify attribution and entry before publication"
+      },
+      "id": "Z07-24",
+      "illustration_brief": "Tosui and a former disciple sit among impoverished travelers in a humble shelter. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Tea Master and the Warrior",
+      "master": "Tea master",
+      "ct": "茶師與武士",
+      "en": "A tea master faced a duel. A sword teacher advised him to approach it with the same composure he brought to tea. His calm bearing persuaded his opponent to withdraw.",
+      "zh": "茶師將決鬥，劍師勸其如行茶道般安定。其從容使對手退去。",
+      "source": {
+        "work_or_hint": "Traditional Japanese tea-master legend; see D. T. Suzuki, Zen and Japanese Culture",
+        "url": "https://www.bdkamerica.org/",
+        "verification": "bibliographic lead only; locate exact passage before publication"
+      },
+      "id": "Z07-25",
+      "illustration_brief": "A tea master in formal robes stands calmly opposite a swordsman in an open courtyard. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Flower Sermon",
+      "master": "Mahākāśyapa",
+      "ct": "拈花微笑",
+      "en": "In a Chan transmission legend, the Buddha held up a flower. Mahākāśyapa smiled, and the gesture became an emblem of transmission beyond words.",
+      "zh": "禪宗傳說佛陀拈花，迦葉微笑，成為不立文字傳承之象徵。",
+      "source": {
+        "work_or_hint": "Chan transmission legend; Gateless Gate, case 6 (overlap with Z.06)",
+        "url": "https://www.bdkamerica.org/",
+        "verification": "bibliographic lead only; locate exact passage before publication"
+      },
+      "id": "Z07-26",
+      "illustration_brief": "The Buddha raises a flower before an assembly; Mahākāśyapa smiles. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "transmission legend; duplicates Z.06 case 6; cross-link or replace with verified nonduplicate story"
+    },
+    {
+      "title": "The Rice Mill",
+      "master": "Huineng",
+      "ct": "碓房",
+      "en": "Huineng worked pounding rice at the monastery. The account places his spiritual insight alongside ordinary labor rather than scholarly rank.",
+      "zh": "惠能於寺中舂米。故事將悟境與日常勞作相連，而不以學位論高下。",
+      "source": {
+        "work_or_hint": "Platform Sutra, Huineng narrative",
+        "url": "https://www.bdkamerica.org/",
+        "verification": "bibliographic lead only; locate exact passage before publication"
+      },
+      "id": "Z07-27",
+      "illustration_brief": "Huineng works a wooden rice-pounding apparatus in a monastery courtyard. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "The Wall",
+      "master": "Bodhidharma",
+      "ct": "面壁",
+      "en": "Tradition depicts Bodhidharma sitting facing a wall for years. The image became a symbol of steadfast meditation.",
+      "zh": "傳說達摩多年面壁而坐，成為堅定禪修之象徵。",
+      "source": {
+        "work_or_hint": "Bodhidharma tradition; see Anthology of the Patriarchal Hall",
+        "url": "https://www.bdkamerica.org/",
+        "verification": "bibliographic lead only; locate exact passage before publication"
+      },
+      "id": "Z07-28",
+      "illustration_brief": "Bodhidharma meditates facing a bare rock wall in a secluded cave. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "traditional anecdote; historicity not independently established"
+    },
+    {
+      "title": "Studying the Self",
+      "master": "Dōgen",
+      "ct": "學道",
+      "en": "Dōgen describes studying the self as a way toward forgetting the self. This is a teaching rather than a biographical encounter.",
+      "zh": "道元言學佛道即學自己，學自己即忘自己。此為教說，非生平逸事。",
+      "source": {
+        "work_or_hint": "Dōgen, Genjōkōan (teaching)",
+        "url": "https://www.bdkamerica.org/",
+        "verification": "bibliographic lead only; locate exact passage before publication"
+      },
+      "id": "Z07-29",
+      "illustration_brief": "Dōgen writes at a low desk beside a meditation cushion in a quiet monastery. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "teaching or biographical portrait, not a discrete story; replace if strict story count required"
+    },
+    {
+      "title": "The Begging Bowl",
+      "master": "Ryōkan",
+      "ct": "托鉢",
+      "en": "Ryōkan’s life as a mendicant poet is remembered for simplicity and affection for children. His bowl and games became enduring images of his way of life.",
+      "zh": "良寬以托鉢詩僧之簡樸生活及喜愛孩童著稱。鉢與童戲成其生活之象徵。",
+      "source": {
+        "work_or_hint": "Ryōkan biographical tradition; thematic portrait, not a specific anecdote",
+        "url": "https://www.bdkamerica.org/",
+        "verification": "bibliographic lead only; locate exact passage before publication"
+      },
+      "id": "Z07-30",
+      "illustration_brief": "Ryōkan plays with village children beside a simple begging bowl in a rural lane. Traditional monochrome East Asian ink drawing on warm paper; no lettering, borders or UI.",
+      "chinese_text_type": "modern Traditional Chinese rendering",
+      "historical_status": "teaching or biographical portrait, not a discrete story; replace if strict story count required"
+    }
+  ]
+}

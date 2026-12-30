@@ -484,12 +484,13 @@
     {
      "id": "zen-koans",
      "q": "What is a koan, and how can a story or paradox be a form of inquiry?",
-     "d": "Z.06 — Koans and Inquiry, with the interactive experience of all 48 cases of The Gateless Gate, and essay 1 on teaching stories.",
+     "d": "Z.06 — Koans and Inquiry, with the interactive experience of all 48 cases of The Gateless Gate, the 30 illustrated Zen stories of Z.07, and essay 1 on teaching stories.",
      "seeds": [
       "c:z-06",
       "c:z06-koans",
       "c:teaching-story",
-      "c:z-07"
+      "c:z-07",
+      "c:z07-stories"
      ],
      "sections": [
       [
@@ -507,6 +508,10 @@
       [
        "Idries Shah and the teaching story (essay 1)",
        "selfhood-myth-meaning.html#shah"
+      ],
+      [
+       "Z.07 — Zen Masters and Their Stories: 30 illustrated stories",
+       "zen/z07/index.html"
       ]
      ]
     }

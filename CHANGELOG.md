@@ -2,6 +2,17 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.8 (December 30, 2026)
+
+### Z.07 Zen Masters and Their Stories
+
+- **New illustrated collection**, `zen/z07/`: a table of contents and 30 story pages, in the design of the approved Z.07 mockup (parchment background, traditional serif type, dark red accents). Every entry in the table of contents, and every entry in the sidebar on wide screens, opens its own story page. Each story page shows the English and Chinese titles, the master, an ink-sketch illustration, the English narrative (22 px), the Chinese narrative (21 px, labelled as a modern Chinese rendering), the story's status, and historical context and references. “Return to Stories” and the browser's Back button return to the same place in the table of contents. Each story has its own address (`zen/z07/story-01.html` to `story-30.html`). There are no Previous, Next or Random buttons and no animation.
+- **Z.07 card**: in the Interactive experiences part of Z.07 on `zen.html`, the placeholder is replaced by an editorial link, “Zen Masters and Their Stories: 30 illustrated stories →”. The other placeholders, the eight node numbers, URLs and navigation are unchanged, and the supplied landing-page text is unchanged.
+- **Content verification**: the supplied JSON is saved unchanged as `manuscripts/z07-stories.json`; the checked edition is `manuscripts/z07-stories.verified.json`, with the record of changes in `manuscripts/VERIFICATION.md`. The narratives are unchanged. Source entries were identified or corrected (for example story 13 is 101 Zen Stories no. 60, not no. 86; story 7 is no. 76; story 15 is no. 7), dead or general links were replaced by direct links to the checked passages, each story is labelled as a traditional anecdote, legend, parable, teaching or portrait rather than documented history, and the Chinese texts are labelled as modern renderings. Stories 5 and 26, which are also cases 29 and 6 of The Gateless Gate, carry a cross-reference to the Z.06 experience.
+- **Knowledge graph**: 295 nodes and 1,103 connections (was 294 and 1,096). New node “Z.07 — Zen Masters and Their Stories: 30 illustrated stories” (`c:z07-stories`), part of Z.07, with connections to the teaching story (editorial parallel), the Z.06 koan experience, Z.06, Z.08 and Z.01.
+- **Start with a question**: “What is a koan, and how can a story or paradox be a form of inquiry?” now also leads to the Z.07 collection.
+- **Illustrations**: stories 1–27 have illustrations; story 3 was redrawn so that the parents are a mother and a father. The illustrations for stories 28–30 are not yet included.
+
 ## v0.7.2 (December 29, 2026)
 
 ### Z.06 koan corrections
