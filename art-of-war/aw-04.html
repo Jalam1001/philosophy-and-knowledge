@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AW.04 — Tactical Dispositions · 軍形 — The Art of War</title>
+<meta name="description" content="The fourth chapter is about making defeat impossible before seeking victory. The good fighters of old first secured themselves, and only then waited for an opportunity offered by the opponent. It describes victory won with ease through preparation, and sets out a chain from measurement to victory.">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="nav.css"></head>
+<body>
+<img class="deco deco-maple" src="img/deco-maple.webp" alt="" aria-hidden="true">
+<img class="deco deco-mountains" src="img/deco-mountains.webp" alt="" aria-hidden="true">
+<img class="deco deco-bamboo" src="img/deco-bamboo.webp" alt="" aria-hidden="true">
+<div class="page">
+<header class="mast">
+  <p class="crumb"><a href="../index.html">Home</a> · <a class="to-toc" href="index.html#aw-04">The Art of War</a> · AW.04</p>
+  <div class="mast-row"><img class="enso" src="img/deco-enso.webp" alt="" aria-hidden="true"><h1>The Art of War</h1></div>
+  <div class="zh-line"><p class="zh-title" lang="zh-Hant">孫子兵法</p><span class="seal" lang="zh-Hant" aria-hidden="true">兵</span></div>
+  <p class="subtitle">Strategy, decision-making and effective action.</p>
+</header>
+
+<main class="frame"><div class="panel">
+<article data-chapter="4">
+<p class="ms-kicker">AW.04 · Chapter 4 of 13</p>
+<div class="story-title"><h2>Tactical Dispositions</h2><span class="brush"><span class="ct" lang="zh-Hant">軍形</span></span></div>
+<p class="hook">How ready are you, and is this the moment to act?</p>
+<figure class="ms-figure">
+<img src="img/aw-dispositions.webp" width="1600" height="1200" alt="A prepared hilltop encampment at dawn, with soldiers checking stores and repairing the palisade while a commander surveys the valley">
+<figcaption>AW.04 · Tactical Dispositions <span class="zh" lang="zh-Hant">軍形</span></figcaption>
+</figure>
+<section aria-labelledby="abs-h">
+<h3 id="abs-h" class="sec-h">Abstract<span class="zh" lang="zh-Hant">提要</span></h3>
+<div class="text ms-text"><p class="en">The fourth chapter is about making defeat impossible before seeking victory. The good fighters of old first secured themselves, and only then waited for an opportunity offered by the opponent. It describes victory won with ease through preparation, and sets out a chain from measurement to victory.</p></div>
+</section>
+<section class="lab" data-lab="readiness" aria-labelledby="lab-h">
+<h3 id="lab-h" class="sec-h">Preparedness and resilience lab<span class="zh" lang="zh-Hant">準備與韌性實驗室</span> <span class="ed">(editorial, simplified model)</span></h3>
+<p class="ix-prompt">Try the experiments before reading the chapter. Check how ready a plan is, see the range of outcomes before you commit, and stress-test it against shocks.</p>
+
+<div class="box" id="readiness">
+<h4>1 · Readiness assessment</h4>
+<p class="ix-prompt">Rate how well your plan is prepared in each area, from 1 (not ready) to 5 (fully ready). Then say how urgent acting is.</p>
+<label class="aw-label">Plan <select class="rd-plan">
+<option value="launch">Launching a new product or service</option>
+<option value="move">Moving house or changing jobs</option>
+<option value="event">Organizing a community event</option>
+<option value="custom">My own plan</option>
+</select></label>
+<div class="rd-list"></div>
+<label class="aw-slider">How urgent is acting now? <span class="aw-scale">1 = it can wait · 5 = a delay is costly</span> <input type="range" class="rd-urgency" min="1" max="5" step="1" value="3"> <output class="rd-urgency-o">3</output></label>
+<div class="rd-bars" aria-hidden="true"></div>
+<div class="rd-out lab-result-line" aria-live="polite"></div>
+<p class="lab-note">The chapter says that the good fighters of old “first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.” Readiness is in your own hands; the right moment may not be. The ratings are your own judgments, and the advice is a simplified illustration, not a prediction.</p>
+</div>
+
+<div class="box" id="risk">
+<h4>2 · Risk and opportunity: 2,000 simulated outcomes</h4>
+<p class="ix-prompt">Before committing resources, look at the whole range of outcomes, not only the hoped-for one. Set the assumptions and compare acting now with preparing first.</p>
+<label class="aw-label">Situation <select class="mc-preset">
+<option value="venture">A small venture: moderate chance, good upside</option>
+<option value="safe">A cautious step: high chance, small upside</option>
+<option value="bold">A bold bet: low chance, large upside</option>
+</select></label>
+<label class="aw-slider">Chance of success if you act now (%) <input type="range" class="mc-p" min="5" max="95" step="5" value="55"> <output class="mc-p-o">55</output></label>
+<label class="aw-slider">Gain if it succeeds <input type="range" class="mc-gain" min="10" max="200" step="10" value="100"> <output class="mc-gain-o">100</output></label>
+<label class="aw-slider">Loss if it fails <input type="range" class="mc-loss" min="10" max="200" step="10" value="80"> <output class="mc-loss-o">80</output></label>
+<label class="aw-slider">Uncertainty in the size of gain or loss (%) <input type="range" class="mc-spread" min="0" max="60" step="5" value="25"> <output class="mc-spread-o">25</output></label>
+<label class="aw-slider">Preparation: cost <input type="range" class="mc-cost" min="0" max="40" step="2" value="10"> <output class="mc-cost-o">10</output></label>
+<label class="aw-slider">Preparation: adds to the chance of success (points) <input type="range" class="mc-boost" min="0" max="30" step="2" value="15"> <output class="mc-boost-o">15</output></label>
+<label class="aw-slider">Preparation: cuts the loss if it fails (%) <input type="range" class="mc-protect" min="0" max="80" step="5" value="30"> <output class="mc-protect-o">30</output></label>
+<div class="mc-chart"></div>
+<p class="mc-legend lab-note"><span class="lg lg-a"></span> Act now <span class="lg lg-b"></span> Prepare first</p>
+<div class="mc-out lab-result-line" aria-live="polite"></div>
+<button type="button" class="ix-btn mc-again">Run again with new random draws</button>
+<p class="lab-note">Each run draws 2,000 random outcomes for each option. Success or failure is decided by the chance you set, and the size of the gain or loss varies around your figures. This is a simplified Monte Carlo illustration for thinking about risk, not a forecast.</p>
+</div>
+
+<div class="box" id="stress">
+<h4>3 · Resilience stress test</h4>
+<p class="ix-prompt">A project meets a series of shocks: delays, lost staff, rising costs. Choose how to prepare, then run many simulated projects and see how many stay on track.</p>
+<label class="aw-slider">Number of shocks <input type="range" class="st-shocks" min="1" max="12" step="1" value="6"> <output class="st-shocks-o">6</output></label>
+<label class="aw-slider">Severity of shocks <input type="range" class="st-sev" min="1" max="5" step="1" value="3"> <output class="st-sev-o">3</output></label>
+<label class="aw-slider">Reserve buffer (spare time, money, people) <input type="range" class="st-buffer" min="0" max="60" step="5" value="20"> <output class="st-buffer-o">20</output></label>
+<label class="aw-slider">Redundancy (backup parts or skills, %) <input type="range" class="st-redund" min="0" max="80" step="5" value="20"> <output class="st-redund-o">20</output></label>
+<label class="aw-slider">Recovery speed after a shock <input type="range" class="st-recover" min="0" max="5" step="1" value="2"> <output class="st-recover-o">2</output></label>
+<div class="st-chart"></div>
+<p class="mc-legend lab-note"><span class="lg lg-a"></span> One sample project <span class="lg lg-c"></span> Range of most projects (10th to 90th percentile)</p>
+<div class="st-out lab-result-line" aria-live="polite"></div>
+<button type="button" class="ix-btn st-again">Run again</button>
+<p class="lab-note">Each simulated project starts at full health. A shock lowers its health; the reserve absorbs part of the blow, redundancy softens it, and recovery restores some health before the next shock. A project that falls below 30 is counted as off track. A simplified model of engineering reliability and resilience.</p>
+</div>
+
+<details class="aw-text theory">
+<summary>Optional: the ideas behind the experiments</summary>
+<div class="text ms-text">
+<p class="en"><b>Preparedness.</b> In reliability engineering, a system is dependable when it has been designed and tested to keep working under the conditions it will meet. Margin, redundancy and maintenance are ways of putting it “beyond the possibility of defeat” before it is used.</p>
+<p class="en" id="decision-science"><b>Decision science</b> studies how people and organizations choose under uncertainty. A common tool is to list possible outcomes, estimate how likely each is and how much it is worth, and compare options by their expected value and by the risk of a bad outcome. Expected value alone can mislead when one bad outcome would be hard to recover from.</p>
+<p class="en"><b>Resilience</b> is the ability to absorb shocks and recover. Stress testing asks how a plan behaves when assumptions go wrong, rather than only in the expected case.</p>
+<p class="en"><b>Acting and waiting.</b> Waiting has a cost, but acting before you are ready can cost more. The assessment above weighs readiness against urgency; it does not replace judgment about the particular case.</p>
+</div>
+</details>
+</section>
+
+
+<section class="texts" aria-labelledby="txt-h">
+<h3 id="txt-h" class="sec-h">The text<span class="zh" lang="zh-Hant">原文與譯文</span></h3>
+<details class="aw-text">
+<summary>Chinese text · <span lang="zh-Hant">中文原文</span></summary>
+<div class="zh-block" lang="zh-Hant">
+<p lang="zh-Hant">孫子曰：昔之善戰者，先為不可勝，以待敵之可勝。不可勝在己，可勝在敵。故善戰者，能為不可勝，不能使敵之必可勝。故曰：勝可知，而不可為。</p>
+<p lang="zh-Hant">不可勝者，守也；可勝者，攻也。守則不足，攻則有餘。善守者，藏於九地之下；善攻者，動於九天之上，故能自保而全勝也。</p>
+<p lang="zh-Hant">見勝不過衆人之所知，非善之善者也；戰勝而天下曰善，非善之善者也。故舉秋毫不為多力，見日月不為明目，聞雷霆不為聰耳。</p>
+<p lang="zh-Hant">古之所謂善戰者，勝於易勝者也。故善戰者之勝也，無智名，無勇功。故其戰勝不忒。不忒者，其所措必勝，勝已敗者也。故善戰者，立於不敗之地，而不失敵之敗也。是故勝兵先勝而後求戰，敗兵先戰而後求勝。善用兵者，修道而保法，故能為勝敗之政。</p>
+<p lang="zh-Hant">兵法：一曰度，二曰量，三曰數，四曰稱，五曰勝。地生度，度生量，量生數，數生稱，稱生勝。故勝兵若以鎰稱銖，敗兵若以銖稱鎰。勝者之戰民也，若決積水於千仞之溪者，形也。</p>
+</div>
+</details>
+<details class="aw-text">
+<summary>English translation · Lionel Giles, 1910</summary>
+<div class="text ms-text giles">
+<p>1. Sun Tzŭ said: The good fighters of old first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.</p>
+<p>2. To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.</p>
+<p>3. Thus the good fighter is able to secure himself against defeat,</p>
+<p>but cannot make certain of defeating the enemy.</p>
+<p>4. Hence the saying: One may <em>know</em> how to conquer without being able to <em>do</em> it.</p>
+<p>5. Security against defeat implies defensive tactics; ability to defeat the enemy means taking the offensive.</p>
+<p>6. Standing on the defensive indicates insufficient strength; attacking, a superabundance of strength.</p>
+<p>7. The general who is skilled in defence hides in the most secret recesses of the earth;</p>
+<p>he who is skilled in attack flashes forth from the topmost heights of heaven.</p>
+<p>Thus on the one hand we have ability to protect ourselves; on the other, a victory that is complete.</p>
+<p>8. To see victory only when it is within the ken of the common herd is not the acme of excellence.</p>
+<p>9. Neither is it the acme of excellence if you fight and conquer and the whole Empire says, "Well done!"</p>
+<p>10. To lift an autumn hair is no sign of great strength;</p>
+<p>to see sun and moon is no sign of sharp sight; to hear the noise of thunder is no sign of a quick ear.</p>
+<p>11. What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.</p>
+<p>12. Hence his victories bring him neither reputation for wisdom nor credit for courage.</p>
+<p>13. He wins his battles by making no mistakes.</p>
+<p>Making no mistakes is what establishes the certainty of victory, for it means conquering an enemy that is already defeated.</p>
+<p>14. Hence the skilful fighter puts himself into a position which makes defeat impossible, and does not miss the moment for defeating the enemy.</p>
+<p>15. Thus it is that in war the victorious strategist only seeks battle after the victory has been won, whereas he who is destined to defeat first fights and afterwards looks for victory.</p>
+<p>16. The consummate leader cultivates the moral law, and strictly adheres to method and discipline; thus it is in his power to control success.</p>
+<p>17. In respect of military method, we have, firstly, Measurement; secondly, Estimation of quantity; thirdly, Calculation; fourthly, Balancing of chances; fifthly, Victory.</p>
+<p>18. Measurement owes its existence to Earth; Estimation of quantity to Measurement; Calculation to Estimation of quantity; Balancing of chances to Calculation; and Victory to Balancing of chances.</p>
+<p>19. A victorious army opposed to a routed one, is as a pound’s weight placed in the scale against a single grain.</p>
+<p>20. The onrush of a conquering force is like the bursting of pent-up waters into a chasm a thousand fathoms deep. So much for tactical dispositions.</p>
+</div>
+</details>
+<p class="lab-note">The Chinese text is from Wikisource. The English is Lionel Giles’s translation of 1910, public domain. Both are the same texts used in the <a href="../art-of-war.html#ch-4">earlier Art of War chapter</a>.</p>
+</section>
+<section class="explain" aria-labelledby="int-h">
+<h3 id="int-h" class="sec-h">Interpretation<span class="zh" lang="zh-Hant">解讀</span></h3>
+<div class="two-reads">
+<div class="read military">
+<h4>Original military context</h4>
+<p class="en">The chapter opens with the good fighters of old, who “first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.” Security against defeat lies in one’s own hands; the opportunity to defeat the enemy is provided by the enemy.</p>
+<p class="en">It praises the fighter who wins with ease, whose victories bring “neither reputation for wisdom nor credit for courage,” because he makes no mistakes and conquers an enemy that is already defeated. It then lists measurement, estimation of quantity, calculation, balancing of chances and victory, and compares a conquering force with pent-up waters bursting into a deep chasm.</p>
+</div>
+<div class="read civilian">
+<h4>Modern civilian reading <span class="ed">(editorial)</span></h4>
+<p class="en">In civilian life, the chapter is often read as advice on preparedness and resilience: put your own position in order before committing, judge risks before acting, and act when conditions are favourable rather than forcing a result.</p>
+<p class="en">Reliability engineering, stress testing and decision science are modern tools. They are used here to illustrate preparedness and risk, not as ideas found in the classical text.</p>
+</div>
+</div>
+</section>
+<section class="box" aria-labelledby="app-h">
+<h3 id="app-h">Modern applications<span class="zh" lang="zh-Hant">現代應用</span> <span class="ed">(editorial)</span></h3>
+<ul class="apps">
+<li>Before a launch, a move or an event, check which parts are in your own hands and which depend on others.</li>
+<li>Look at the range of possible outcomes, including a bad case, before committing resources.</li>
+<li>Keep a reserve of time, money or people, and a fallback plan, so that a shock does not put the whole plan off track.</li>
+<li>If you are not ready, use the time to prepare rather than forcing the moment.</li>
+</ul>
+</section>
+<div class="lower">
+<section class="box" aria-labelledby="con">
+<h3 id="con">Connections<span class="zh" lang="zh-Hant">相關連結</span> <span class="ed">(editorial)</span></h3>
+<ul class="conns">
+<li><a href="../art-of-war.html#ch-4">The existing Art of War chapter, Chapter 4</a><span class="why">The same chapter in the earlier Art of War chapter of this monograph.</span></li>
+<li><a href="aw-01.html">AW.01 — Laying Plans</a><span class="why">Assessment and calculation before action.</span></li>
+<li><a href="aw-05.html">AW.05 — Energy</a><span class="why">From secure dispositions to momentum.</span></li>
+<li><a href="../tao-te-ching.html#knowing-stop">Tao Te Ching: knowing when to stop</a><span class="why">Restraint before commitment.</span></li>
+<li><a href="https://jalam1001.github.io/i-ching-living-oracle/" rel="noopener">I Ching Living Oracle</a><span class="why">Change and uncertainty before a decision. External app.</span></li>
+<li><a href="../zen/z05/index.html">Z.05 — Meditation and Zazen</a><span class="why">Disciplined, steady practice as a form of preparation.</span></li>
+</ul>
+</section>
+<section class="box" aria-labelledby="ref">
+<h3 id="ref">References<span class="zh" lang="zh-Hant">參考文獻</span></h3>
+<ul class="refs">
+<li><a href="https://zh.wikisource.org/wiki/孫子兵法" rel="noopener">Chinese Wikisource: 孫子兵法, the received Chinese text</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/17405" rel="noopener">Project Gutenberg: Sun Tzu on the Art of War, translated by Lionel Giles (1910), eBook #17405</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/66706" rel="noopener">Project Gutenberg: Sun Tzu on the Art of War, Giles translation with commentary, eBook #66706</a></li>
+<li><a href="http://www.chinaknowledge.de/Literature/Diverse/sunzibingfa.html" rel="noopener">ChinaKnowledge.de: Sunzi bingfa 孫子兵法, by Ulrich Theobald</a></li>
+<li><a href="https://plato.stanford.edu/entries/decision-theory/" rel="noopener">Stanford Encyclopedia of Philosophy: Decision Theory</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reliability_engineering" rel="noopener">Wikipedia: Reliability engineering (general source)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Resilience_(engineering_and_construction)" rel="noopener">Wikipedia: Resilience (engineering and construction) (general source)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Monte_Carlo_method" rel="noopener">Wikipedia: Monte Carlo method (general source)</a></li>
+</ul>
+</section>
+</div>
+<div class="actions"><a class="btn to-toc" href="index.html#aw-04">← Return to The Art of War <span class="zh" lang="zh-Hant">返回孫子兵法</span></a></div>
+</article>
+</div></main>
+<footer>The Art of War · <span lang="zh-Hant" class="zh">孫子兵法</span> · <a href="../art-of-war.html">The earlier Art of War chapter</a> · <a href="../chinese-classics.html">Chinese classics</a> · <a href="../index.html">Home</a></footer>
+<!-- aw-nav:start -->
+<nav class="zen-nav zen-nav-item" aria-label="Pages in this section">
+<a class="zen-nav-prev" href="aw-03.html" aria-label="Previous: AW.03"><span aria-hidden="true">←</span> AW.03</a>
+<a class="zen-nav-home" href="index.html">Art of War</a>
+<a class="zen-nav-home" href="../index.html" aria-label="Home, the main page">Home</a>
+<a class="zen-nav-next" href="aw-05.html" aria-label="Next: AW.05">AW.05 <span aria-hidden="true">→</span></a>
+</nav>
+<!-- aw-nav:end -->
+</div>
+<script src="lab2.js"></script>
+</body></html>
