@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AW.06 — Weak Points and Strong · 虛實 — The Art of War</title>
+<meta name="description" content="The sixth chapter is about initiative, concentration and adaptation. The clever combatant arrives first, makes the opponent come to him, and strikes where the opponent is weak. It compares military tactics with water, which flows away from high places and takes its shape from the ground.">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="nav.css"></head>
+<body>
+<img class="deco deco-maple" src="img/deco-maple.webp" alt="" aria-hidden="true">
+<img class="deco deco-mountains" src="img/deco-mountains.webp" alt="" aria-hidden="true">
+<img class="deco deco-bamboo" src="img/deco-bamboo.webp" alt="" aria-hidden="true">
+<div class="page">
+<header class="mast">
+  <p class="crumb"><a href="../index.html">Home</a> · <a class="to-toc" href="index.html#aw-06">The Art of War</a> · AW.06</p>
+  <div class="mast-row"><img class="enso" src="img/deco-enso.webp" alt="" aria-hidden="true"><h1>The Art of War</h1></div>
+  <div class="zh-line"><p class="zh-title" lang="zh-Hant">孫子兵法</p><span class="seal" lang="zh-Hant" aria-hidden="true">兵</span></div>
+  <p class="subtitle">Strategy, decision-making and effective action.</p>
+</header>
+
+<main class="frame"><div class="panel">
+<article data-chapter="6">
+<p class="ms-kicker">AW.06 · Chapter 6 of 13</p>
+<div class="story-title"><h2>Weak Points and Strong</h2><span class="brush"><span class="ct" lang="zh-Hant">虛實</span></span></div>
+<p class="hook">Where does your effort make the most difference?</p>
+<figure class="ms-figure">
+<img src="img/aw-water.webp" width="1600" height="1200" alt="A mountain stream flowing around boulders, with a scholar seated on the bank watching the water">
+<figcaption>AW.06 · Weak Points and Strong <span class="zh" lang="zh-Hant">虛實</span></figcaption>
+</figure>
+<section aria-labelledby="abs-h">
+<h3 id="abs-h" class="sec-h">Abstract<span class="zh" lang="zh-Hant">提要</span></h3>
+<div class="text ms-text"><p class="en">The sixth chapter is about initiative, concentration and adaptation. The clever combatant arrives first, makes the opponent come to him, and strikes where the opponent is weak. It compares military tactics with water, which flows away from high places and takes its shape from the ground.</p></div>
+</section>
+<section class="lab" data-lab="weak" aria-labelledby="lab-h">
+<h3 id="lab-h" class="sec-h">Strengths, bottlenecks and adaptation lab<span class="zh" lang="zh-Hant">虛實與適應實驗室</span> <span class="ed">(editorial, simplified model)</span></h3>
+<p class="ix-prompt">Try the experiments before reading the chapter. Find the step that limits a process, compare strengths to decide who does what, and watch water find its way around obstacles.</p>
+
+<div class="box" id="bottleneck">
+<h4>1 · Bottleneck pipeline</h4>
+<p class="ix-prompt">Work passes through four steps. The slowest step sets the pace of the whole process. Change the capacity of each step, or add demand, and see where the queue builds up.</p>
+<label class="aw-label">Process <select class="bn-preset">
+<option value="bakery">A small bakery: mix, shape, bake, pack</option>
+<option value="support">Customer support: receive, diagnose, fix, confirm</option>
+<option value="clinic">A clinic visit: check in, examine, treat, check out</option>
+</select></label>
+<div class="bn-list"></div>
+<label class="aw-slider">Arrivals per hour <input type="range" class="bn-demand" min="5" max="60" step="1" value="25"> <output class="bn-demand-o">25</output></label>
+<canvas class="bn-canvas" width="640" height="300" role="img" aria-label="Animation of work moving through four steps"></canvas>
+<div class="ix-btns">
+<button type="button" class="ix-btn bn-toggle">Pause</button>
+<button type="button" class="ix-btn bn-improve">Improve the bottleneck</button>
+<button type="button" class="ix-btn bn-other">Improve a step that is not the bottleneck</button>
+</div>
+<div class="bn-out lab-result-line" aria-live="polite"></div>
+<p class="lab-note">Improving a step that is not the bottleneck does not raise the output of the whole process. A simplified model of throughput; real processes also vary from hour to hour.</p>
+</div>
+
+<div class="box" id="advantage">
+<h4>2 · Comparative advantage: who should do what?</h4>
+<p class="ix-prompt">Two people or teams can each do two kinds of work, but at different speeds. Set how many hours each needs for one unit of each kind of work, and see whether specializing and trading time helps both.</p>
+<div class="pl-table-wrap"><table class="ca2-table">
+<thead><tr><th scope="col">Hours needed per unit</th><th scope="col" class="ca2-x">Bread</th><th scope="col" class="ca2-y">Cloth</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ana</th><td><input type="number" class="ca2-in" data-k="ax" min="1" max="20" step="1" value="2" aria-label="Ana, hours per unit of the first good"></td><td><input type="number" class="ca2-in" data-k="ay" min="1" max="20" step="1" value="4" aria-label="Ana, hours per unit of the second good"></td></tr>
+<tr><th scope="row">Ben</th><td><input type="number" class="ca2-in" data-k="bx" min="1" max="20" step="1" value="4" aria-label="Ben, hours per unit of the first good"></td><td><input type="number" class="ca2-in" data-k="by" min="1" max="20" step="1" value="12" aria-label="Ben, hours per unit of the second good"></td></tr>
+</tbody></table></div>
+<label class="aw-label">Kind of work <select class="ca2-kind"><option value="bakery">Bread and cloth (two workshops)</option><option value="team">Writing and design (two colleagues)</option></select></label>
+<label class="aw-slider">Hours each person has <input type="range" class="ca2-hours" min="8" max="80" step="4" value="40"> <output class="ca2-hours-o">40</output></label>
+<div class="ca2-chart"></div>
+<div class="ca2-out lab-result-line" aria-live="polite"></div>
+<p class="lab-note">Comparative advantage depends on opportunity cost: what you give up to do one thing rather than another. Even someone slower at both tasks can have a comparative advantage in one of them. A simplified two-person model.</p>
+</div>
+
+<div class="box" id="water">
+<h4>3 · Water finds its way</h4>
+<p class="ix-prompt">Water does not fight the ground; it flows around what is high and gathers where it is low. Draw ridges or hollows on the slope, or raise the water, and watch the stream adapt.</p>
+<div class="ix-btns wt-tools">
+<button type="button" class="ix-btn wt-tool" data-t="ridge" aria-pressed="true">Draw a ridge</button>
+<button type="button" class="ix-btn wt-tool" data-t="hollow" aria-pressed="false">Dig a hollow</button>
+<button type="button" class="ix-btn wt-tool" data-t="erase" aria-pressed="false">Level the ground</button>
+</div>
+<label class="aw-slider">Amount of water <input type="range" class="wt-flow" min="1" max="10" step="1" value="4"> <output class="wt-flow-o">4</output></label>
+<canvas class="wt-canvas" width="480" height="560" role="img" aria-label="Water flowing down a slope around ridges and into hollows. Use the buttons below to change the ground without drawing."></canvas>
+<div class="ix-btns">
+<button type="button" class="ix-btn wt-wall">Put a ridge across the middle</button>
+<button type="button" class="ix-btn wt-channel">Dig a channel on the left</button>
+<button type="button" class="ix-btn wt-clear">Clear the ground</button>
+<button type="button" class="ix-btn wt-toggle">Pause</button>
+</div>
+<div class="wt-out lab-result-line" aria-live="polite"></div>
+<p class="lab-note">The chapter says: “Water shapes its course according to the nature of the ground over which it flows,” and the Tao Te Ching says that the highest good is like water. The simulation moves water downhill toward lower ground and around higher ground. A simplified model.</p>
+</div>
+
+<details class="aw-text theory">
+<summary>Optional: the ideas behind the experiments</summary>
+<div class="text ms-text">
+<p class="en"><b>Weak points and strong.</b> The chapter advises attacking where the opponent is unprepared and avoiding where he is strong, and compares military tactics with water. In civilian terms, this becomes a question of where effort makes the most difference: the unmet need, the limiting step, the strength that others lack.</p>
+<p class="en"><b>Bottlenecks.</b> In a chain of steps, the throughput of the whole is limited by its slowest step. Finding and relieving that step is usually more effective than improving every step a little.</p>
+<p class="en"><b>Comparative advantage</b> is an idea from economics: people, teams or countries gain by specializing in the work where their opportunity cost is lowest, even if one of them is better at everything.</p>
+<p class="en"><b>Game theory</b> studies decisions whose results depend on what others do. Choosing where to compete, and where to cooperate or avoid a contest, is one of its questions.</p>
+<p class="en"><b>Adaptation.</b> The chapter ends by noting that conditions change like the seasons and the moon. Adapting to circumstances, rather than repeating a past success, connects this chapter with the I Ching’s theme of change.</p>
+</div>
+</details>
+</section>
+
+
+<section class="texts" aria-labelledby="txt-h">
+<h3 id="txt-h" class="sec-h">The text<span class="zh" lang="zh-Hant">原文與譯文</span></h3>
+<details class="aw-text">
+<summary>Chinese text · <span lang="zh-Hant">中文原文</span></summary>
+<div class="zh-block" lang="zh-Hant">
+<p lang="zh-Hant">孫子曰：凡先處戰地而待敵者佚，後處戰地而趨戰者勞。故善戰者，致人而不致於人。</p>
+<p lang="zh-Hant">能使敵自至者，利之也；能使敵不得至者，害之也。故敵佚能勞之，飽能饑之，安能動之。出其所不趨，趨其所不意。</p>
+<p lang="zh-Hant">行千里而不勞者，行於無人之地也。攻而必取者，攻其所不守也；守而必固者，守其所不攻也。故善攻者，敵不知其所守；善守者，敵不知其所攻。微乎微乎！至于無形；神乎神乎！至于無聲，故能為敵之司命。</p>
+<p lang="zh-Hant">進而不可禦者，沖其虛也；退而不可追者，速而不可及也。故我欲戰，敵雖高壘深溝，不得不與我戰者，攻其所必救也；我不欲戰，雖畫地而守之，敵不得與我戰者，乖其所之也。</p>
+<p lang="zh-Hant">故形人而我無形，則我專而敵分。我專為一，敵分為十，是以十攻其一也，則我衆而敵寡。能以衆擊寡者，則吾之所與戰者，約矣。吾所與戰之地不可知，不可知，則敵所備者多，敵所備者多，則吾之所與戰者寡矣。故備前則後寡，備後則前寡，備左則右寡，備右則左寡，無所不備，則無所不寡。寡者，備人者也；衆者，使人備己者也。</p>
+<p lang="zh-Hant">故知戰之地，知戰之日，則可千里而會戰；不知戰之地，不知戰之日，則左不能救右，右不能救左，前不能救後，後不能救前，而況遠者數十里，近者數里乎！以吾度之，越人之兵雖多，亦奚益於勝敗哉！故曰：勝可擅也。敵雖衆，可使無鬥。</p>
+<p lang="zh-Hant">故策之而知得失之計，作之而知動靜之理，形之而知死生之地，角之而知有餘不足之處。故形兵之極，至於無形。無形，則深間不能窺，智者不能謀。因形而措勝於衆，衆不能知。人皆知我所以勝之形，而莫知吾所以制勝之形。故其戰勝不復，而應形於無窮。</p>
+<p lang="zh-Hant">夫兵形象水，水之行，避高而趨下；兵之勝，避實而擊虛。水因地而制行，兵因敵而制勝。故兵無成勢，無恒形，能因敵變化而取勝者，謂之神。故五行無常勝，四時無常位，日有短長，月有死生。</p>
+</div>
+</details>
+<details class="aw-text">
+<summary>English translation · Lionel Giles, 1910</summary>
+<div class="text ms-text giles">
+<p>1. Sun Tzŭ said: Whoever is first in the field and awaits the coming of the enemy, will be fresh for the fight; whoever is second in the field and has to hasten to battle, will arrive exhausted.</p>
+<p>2. Therefore the clever combatant imposes his will on the enemy, but does not allow the enemy’s will to be imposed on him.</p>
+<p>3. By holding out advantages to him, he can cause the enemy to approach of his own accord; or, by inflicting damage, he can make it impossible for the enemy to draw near.</p>
+<p>4. If the enemy is taking his ease, he can harass him;</p>
+<p>if well supplied with food, he can starve him out; if quietly encamped, he can force him to move.</p>
+<p>5. Appear at points which the enemy must hasten to defend; march swiftly to places where you are not expected.</p>
+<p>6. An army may march great distances without distress, if it marches through country where the enemy is not.</p>
+<p>7. You can be sure of succeeding in your attacks if you only attack places which are undefended.</p>
+<p>You can ensure the safety of your defence if you only hold positions that cannot be attacked.</p>
+<p>8. Hence that general is skilful in attack whose opponent does not know what to defend; and he is skilful in defence whose opponent does not know what to attack.</p>
+<p>9. O divine art of subtlety and secrecy! Through you we learn to be invisible, through you inaudible;</p>
+<p>and hence we can hold the enemy’s fate in our hands.</p>
+<p>10. You may advance and be absolutely irresistible, if you make for the enemy’s weak points; you may retire and be safe from pursuit if your movements are more rapid than those of the enemy.</p>
+<p>11. If we wish to fight, the enemy can be forced to an engagement even though he be sheltered behind a high rampart and a deep ditch. All we need do is attack some other place that he will be obliged to relieve.</p>
+<p>12. If we do not wish to fight, we can prevent the enemy from engaging us even though the lines of our encampment be merely traced out on the ground. All we need do is to throw something odd and unaccountable in his way.</p>
+<p>13. By discovering the enemy’s dispositions and remaining invisible ourselves, we can keep our forces concentrated, while the enemy’s must be divided.</p>
+<p>14. We can form a single united body, while the enemy must split up into fractions. Hence there will be a whole pitted against separate parts of a whole, which means that we shall be many to the enemy’s few.</p>
+<p>15. And if we are able thus to attack an inferior force with a superior one, our opponents will be in dire straits.</p>
+<p>16. The spot where we intend to fight must not be made known; for then the enemy will have to prepare against a possible attack at several different points;</p>
+<p>and his forces being thus distributed in many directions, the numbers we shall have to face at any given point will be proportionately few.</p>
+<p>17. For should the enemy strengthen his van, he will weaken his rear; should he strengthen his rear, he will weaken his van; should he strengthen his left, he will weaken his right; should he strengthen his right, he will weaken his left. If he sends reinforcements everywhere, he will everywhere be weak.</p>
+<p>18. Numerical weakness comes from having to prepare against possible attacks; numerical strength, from compelling our adversary to make these preparations against us.</p>
+<p>19. Knowing the place and the time of the coming battle, we may concentrate from the greatest distances in order to fight.</p>
+<p>20. But if neither time nor place be known, then the left wing will be impotent to succour the right, the right equally impotent to succour the left, the van unable to relieve the rear, or the rear to support the van. How much more so if the furthest portions of the army are anything under a hundred <em>li</em> apart, and even the nearest are separated by several <em>li</em>!</p>
+<p>21. Though according to my estimate the soldiers of Yüeh exceed our own in number, that shall advantage them nothing in the matter of victory. I say then that victory can be achieved.</p>
+<p>22. Though the enemy be stronger in numbers, we may prevent him from fighting. Scheme so as to discover his plans and the likelihood of their success.</p>
+<p>23. Rouse him, and learn the principle of his activity or inactivity.</p>
+<p>Force him to reveal himself, so as to find out his vulnerable spots.</p>
+<p>24. Carefully compare the opposing army with your own, so that you may know where strength is superabundant and where it is deficient.</p>
+<p>25. In making tactical dispositions, the highest pitch you can attain is to conceal them;</p>
+<p>conceal your dispositions, and you will be safe from the prying of the subtlest spies, from the machinations of the wisest brains.</p>
+<p>26. How victory may be produced for them out of the enemy’s own tactics—that is what the multitude cannot comprehend.</p>
+<p>27. All men can see the tactics whereby I conquer, but what none can see is the strategy out of which victory is evolved.</p>
+<p>28. Do not repeat the tactics which have gained you one victory, but let your methods be regulated by the infinite variety of circumstances.</p>
+<p>29. Military tactics are like unto water; for water in its natural course runs away from high places and hastens downwards.</p>
+<p>30. So in war, the way is to avoid what is strong and to strike at what is weak.</p>
+<p>31. Water shapes its course according to the nature of the ground over which it flows; the soldier works out his victory in relation to the foe whom he is facing.</p>
+<p>32. Therefore, just as water retains no constant shape, so in warfare there are no constant conditions.</p>
+<p>33. He who can modify his tactics in relation to his opponent and thereby succeed in winning, may be called a heaven-born captain.</p>
+<p>34. The five elements (water, fire, wood, metal, earth) are not always equally predominant;</p>
+<p>the four seasons make way for each other in turn.</p>
+<p>There are short days and long; the moon has its periods of waning and waxing.</p>
+</div>
+</details>
+<p class="lab-note">The Chinese text is from Wikisource. The English is Lionel Giles’s translation of 1910, public domain. Both are the same texts used in the <a href="../art-of-war.html#ch-6">earlier Art of War chapter</a>.</p>
+</section>
+<section class="explain" aria-labelledby="int-h">
+<h3 id="int-h" class="sec-h">Interpretation<span class="zh" lang="zh-Hant">解讀</span></h3>
+<div class="two-reads">
+<div class="read military">
+<h4>Original military context</h4>
+<p class="en">The chapter says that whoever is first in the field and awaits the enemy is fresh, while whoever arrives later and has to hasten is exhausted. It advises appearing where the enemy must hurry to defend, attacking where he is unprepared, and comparing the two sides to know where strength is abundant and where it is deficient.</p>
+<p class="en">It says that military tactics are like water, which runs away from high places, and that water shapes its course according to the ground, just as the soldier works out victory in relation to the opponent. It closes by noting that conditions change like the seasons, the days and the moon.</p>
+</div>
+<div class="read civilian">
+<h4>Modern civilian reading <span class="ed">(editorial)</span></h4>
+<p class="en">In civilian life, the chapter is often read as advice on finding where effort matters most: unmet needs, limiting steps and complementary strengths, and on adapting to changing conditions rather than repeating a past success.</p>
+<p class="en">Bottleneck analysis, comparative advantage and game theory are modern tools. They are used here to illustrate strengths, limits and adaptation, not as ideas found in the classical text.</p>
+</div>
+</div>
+</section>
+<section class="box" aria-labelledby="app-h">
+<h3 id="app-h">Modern applications<span class="zh" lang="zh-Hant">現代應用</span> <span class="ed">(editorial)</span></h3>
+<ul class="apps">
+<li>Find the step that limits a process before trying to improve every step.</li>
+<li>Compare opportunity costs to decide who should do which work, and cooperate where strengths complement each other.</li>
+<li>Look for needs that others have left unmet rather than competing where others are strongest.</li>
+<li>Adapt your approach as conditions change, as water follows the ground.</li>
+</ul>
+</section>
+<div class="lower">
+<section class="box" aria-labelledby="con">
+<h3 id="con">Connections<span class="zh" lang="zh-Hant">相關連結</span> <span class="ed">(editorial)</span></h3>
+<ul class="conns">
+<li><a href="../art-of-war.html#ch-6">The existing Art of War chapter, Chapter 6</a><span class="why">The same chapter in the earlier Art of War chapter of this monograph.</span></li>
+<li><a href="../tao-te-ching.html#water">Tao Te Ching: water and softness</a><span class="why">Water as a model of the highest good, compared with this chapter in the earlier Art of War chapter.</span></li>
+<li><a href="../art-of-war.html#cmp-water-sunzi-laozi">Water in The Art of War and the Tao Te Ching</a><span class="why">The earlier chapter’s comparison.</span></li>
+<li><a href="aw-05.html">AW.05 — Energy</a><span class="why">Combined energy directed at weak points.</span></li>
+<li><a href="aw-03.html">AW.03 — Attack by Stratagem</a><span class="why">Cooperation, competition and game theory.</span></li>
+<li><a href="https://jalam1001.github.io/i-ching-living-oracle/" rel="noopener">I Ching Living Oracle</a><span class="why">Adapting to change. External app.</span></li>
+<li><a href="../reason-revelation-experience.html#wu-wei">Wu wei</a><span class="why">Acting in accord with conditions rather than forcing.</span></li>
+</ul>
+</section>
+<section class="box" aria-labelledby="ref">
+<h3 id="ref">References<span class="zh" lang="zh-Hant">參考文獻</span></h3>
+<ul class="refs">
+<li><a href="https://zh.wikisource.org/wiki/孫子兵法" rel="noopener">Chinese Wikisource: 孫子兵法, the received Chinese text</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/17405" rel="noopener">Project Gutenberg: Sun Tzu on the Art of War, translated by Lionel Giles (1910), eBook #17405</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/66706" rel="noopener">Project Gutenberg: Sun Tzu on the Art of War, Giles translation with commentary, eBook #66706</a></li>
+<li><a href="http://www.chinaknowledge.de/Literature/Diverse/sunzibingfa.html" rel="noopener">ChinaKnowledge.de: Sunzi bingfa 孫子兵法, by Ulrich Theobald</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Theory_of_constraints" rel="noopener">Wikipedia: Theory of constraints (general source)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Comparative_advantage" rel="noopener">Wikipedia: Comparative advantage (general source)</a></li>
+<li><a href="https://plato.stanford.edu/entries/game-theory/" rel="noopener">Stanford Encyclopedia of Philosophy: Game Theory</a></li>
+</ul>
+</section>
+</div>
+<div class="actions"><a class="btn to-toc" href="index.html#aw-06">← Return to The Art of War <span class="zh" lang="zh-Hant">返回孫子兵法</span></a></div>
+</article>
+</div></main>
+<footer>The Art of War · <span lang="zh-Hant" class="zh">孫子兵法</span> · <a href="../art-of-war.html">The earlier Art of War chapter</a> · <a href="../chinese-classics.html">Chinese classics</a> · <a href="../index.html">Home</a></footer>
+<!-- aw-nav:start -->
+<nav class="zen-nav zen-nav-item" aria-label="Pages in this section">
+<a class="zen-nav-prev" href="aw-05.html" aria-label="Previous: AW.05"><span aria-hidden="true">←</span> AW.05</a>
+<a class="zen-nav-home" href="index.html">Art of War</a>
+<a class="zen-nav-home" href="../index.html" aria-label="Home, the main page">Home</a>
+<a class="zen-nav-next" href="../art-of-war.html#ch-7" aria-label="Next: AW.07 Maneuvering, in the earlier chapter">AW.07 <span aria-hidden="true">→</span></a>
+</nav>
+<!-- aw-nav:end -->
+</div>
+<script src="lab2.js"></script>
+</body></html>

@@ -155,6 +155,203 @@
     "sep-gt",
     "ck"
    ]
+  },
+  {
+   "n": 4,
+   "en": "Tactical Dispositions",
+   "zh": "軍形",
+   "img": "dispositions",
+   "lab": "readiness",
+   "abstract": "The fourth chapter is about making defeat impossible before seeking victory. The good fighters of old first secured themselves, and only then waited for an opportunity offered by the opponent. It describes victory won with ease through preparation, and sets out a chain from measurement to victory.",
+   "military": [
+    "The chapter opens with the good fighters of old, who “first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.” Security against defeat lies in one’s own hands; the opportunity to defeat the enemy is provided by the enemy.",
+    "It praises the fighter who wins with ease, whose victories bring “neither reputation for wisdom nor credit for courage,” because he makes no mistakes and conquers an enemy that is already defeated. It then lists measurement, estimation of quantity, calculation, balancing of chances and victory, and compares a conquering force with pent-up waters bursting into a deep chasm."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice on preparedness and resilience: put your own position in order before committing, judge risks before acting, and act when conditions are favourable rather than forcing a result.",
+    "Reliability engineering, stress testing and decision science are modern tools. They are used here to illustrate preparedness and risk, not as ideas found in the classical text."
+   ],
+   "applications": [
+    "Before a launch, a move or an event, check which parts are in your own hands and which depend on others.",
+    "Look at the range of possible outcomes, including a bad case, before committing resources.",
+    "Keep a reserve of time, money or people, and a fallback plan, so that a shock does not put the whole plan off track.",
+    "If you are not ready, use the time to prepare rather than forcing the moment."
+   ],
+   "connections": [
+    [
+     "../art-of-war.html#ch-4",
+     "The existing Art of War chapter, Chapter 4",
+     "The same chapter in the earlier Art of War chapter of this monograph."
+    ],
+    [
+     "aw-01.html",
+     "AW.01 — Laying Plans",
+     "Assessment and calculation before action."
+    ],
+    [
+     "aw-05.html",
+     "AW.05 — Energy",
+     "From secure dispositions to momentum."
+    ],
+    [
+     "../tao-te-ching.html#knowing-stop",
+     "Tao Te Ching: knowing when to stop",
+     "Restraint before commitment."
+    ],
+    [
+     "https://jalam1001.github.io/i-ching-living-oracle/",
+     "I Ching Living Oracle",
+     "Change and uncertainty before a decision. External app."
+    ],
+    [
+     "../zen/z05/index.html",
+     "Z.05 — Meditation and Zazen",
+     "Disciplined, steady practice as a form of preparation."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck",
+    "sep-dt",
+    "wp-rel",
+    "wp-res",
+    "wp-mc"
+   ]
+  },
+  {
+   "n": 5,
+   "en": "Energy",
+   "zh": "兵勢",
+   "img": "energy",
+   "lab": "energy",
+   "abstract": "The fifth chapter is about organizing many people so that they act as one, and about the energy stored in a position. It explains how division, signs and signals let a large force be controlled like a small one, distinguishes direct and indirect methods, and compares strategic energy with a drawn crossbow and with round stones rolling down a mountain.",
+   "military": [
+    "The chapter says that controlling a large force is the same principle as controlling a few men: it is a question of dividing up their numbers, and of signs and signals. It distinguishes the direct method, used for joining battle, from indirect methods, needed to secure victory, and says the two lead on to each other in turn.",
+    "It compares energy with the bending of a crossbow and decision with releasing the trigger, and says that the clever combatant “looks to the effect of combined energy, and does not require too much from individuals.” Its closing image is the momentum of a round stone rolled down a mountain. The Chinese title uses the word shi (勢), strategic advantage or configuration."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice on coordination, timing and momentum: arrange people, roles and signals so that the group achieves more than its members could separately, and choose the moment to act.",
+    "Complex systems, emergence, feedback and systems engineering are modern fields. They are used here to illustrate coordination and momentum, not as ideas found in the classical text."
+   ],
+   "applications": [
+    "Divide large work into clear parts, and agree on simple signals so that everyone knows when to act.",
+    "Look for coordination: teams that choose alone may crowd the same task and leave others undone.",
+    "Notice feedback: success can support further success, but delayed feedback can cause overshoot.",
+    "Consider an indirect approach when a direct one meets resistance."
+   ],
+   "connections": [
+    [
+     "../art-of-war.html#ch-5",
+     "The existing Art of War chapter, Chapter 5",
+     "The same chapter in the earlier Art of War chapter of this monograph."
+    ],
+    [
+     "../art-of-war.html#shi",
+     "Shi: strategic advantage",
+     "The earlier chapter’s discussion of shi, the theme of Chapter 5."
+    ],
+    [
+     "aw-04.html",
+     "AW.04 — Tactical Dispositions",
+     "Secure dispositions as the basis of energy."
+    ],
+    [
+     "aw-06.html",
+     "AW.06 — Weak Points and Strong",
+     "Directing combined strength toward weak points."
+    ],
+    [
+     "../pattern-form-wholeness.html#centers",
+     "Pattern, Form, and Wholeness: centers and wholeness",
+     "How parts form a whole, in another essay of this monograph."
+    ],
+    [
+     "../zen/z05/index.html",
+     "Z.05 — Meditation and Zazen",
+     "Disciplined attention and timing in practice."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck",
+    "wp-boids",
+    "wp-em",
+    "wp-cs",
+    "wp-fb",
+    "wp-se"
+   ]
+  },
+  {
+   "n": 6,
+   "en": "Weak Points and Strong",
+   "zh": "虛實",
+   "img": "water",
+   "lab": "weak",
+   "abstract": "The sixth chapter is about initiative, concentration and adaptation. The clever combatant arrives first, makes the opponent come to him, and strikes where the opponent is weak. It compares military tactics with water, which flows away from high places and takes its shape from the ground.",
+   "military": [
+    "The chapter says that whoever is first in the field and awaits the enemy is fresh, while whoever arrives later and has to hasten is exhausted. It advises appearing where the enemy must hurry to defend, attacking where he is unprepared, and comparing the two sides to know where strength is abundant and where it is deficient.",
+    "It says that military tactics are like water, which runs away from high places, and that water shapes its course according to the ground, just as the soldier works out victory in relation to the opponent. It closes by noting that conditions change like the seasons, the days and the moon."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice on finding where effort matters most: unmet needs, limiting steps and complementary strengths, and on adapting to changing conditions rather than repeating a past success.",
+    "Bottleneck analysis, comparative advantage and game theory are modern tools. They are used here to illustrate strengths, limits and adaptation, not as ideas found in the classical text."
+   ],
+   "applications": [
+    "Find the step that limits a process before trying to improve every step.",
+    "Compare opportunity costs to decide who should do which work, and cooperate where strengths complement each other.",
+    "Look for needs that others have left unmet rather than competing where others are strongest.",
+    "Adapt your approach as conditions change, as water follows the ground."
+   ],
+   "connections": [
+    [
+     "../art-of-war.html#ch-6",
+     "The existing Art of War chapter, Chapter 6",
+     "The same chapter in the earlier Art of War chapter of this monograph."
+    ],
+    [
+     "../tao-te-ching.html#water",
+     "Tao Te Ching: water and softness",
+     "Water as a model of the highest good, compared with this chapter in the earlier Art of War chapter."
+    ],
+    [
+     "../art-of-war.html#cmp-water-sunzi-laozi",
+     "Water in The Art of War and the Tao Te Ching",
+     "The earlier chapter’s comparison."
+    ],
+    [
+     "aw-05.html",
+     "AW.05 — Energy",
+     "Combined energy directed at weak points."
+    ],
+    [
+     "aw-03.html",
+     "AW.03 — Attack by Stratagem",
+     "Cooperation, competition and game theory."
+    ],
+    [
+     "https://jalam1001.github.io/i-ching-living-oracle/",
+     "I Ching Living Oracle",
+     "Adapting to change. External app."
+    ],
+    [
+     "../reason-revelation-experience.html#wu-wei",
+     "Wu wei",
+     "Acting in accord with conditions rather than forcing."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck",
+    "wp-toc",
+    "wp-ca",
+    "sep-gt"
+   ]
   }
  ],
  "all": [
@@ -244,6 +441,50 @@
   "sep-gt": [
    "Stanford Encyclopedia of Philosophy: Game Theory",
    "https://plato.stanford.edu/entries/game-theory/"
+  ],
+  "sep-dt": [
+   "Stanford Encyclopedia of Philosophy: Decision Theory",
+   "https://plato.stanford.edu/entries/decision-theory/"
+  ],
+  "wp-rel": [
+   "Wikipedia: Reliability engineering (general source)",
+   "https://en.wikipedia.org/wiki/Reliability_engineering"
+  ],
+  "wp-mc": [
+   "Wikipedia: Monte Carlo method (general source)",
+   "https://en.wikipedia.org/wiki/Monte_Carlo_method"
+  ],
+  "wp-res": [
+   "Wikipedia: Resilience (engineering and construction) (general source)",
+   "https://en.wikipedia.org/wiki/Resilience_(engineering_and_construction)"
+  ],
+  "wp-boids": [
+   "Wikipedia: Boids, Craig Reynolds’s model of flocking (general source)",
+   "https://en.wikipedia.org/wiki/Boids"
+  ],
+  "wp-em": [
+   "Wikipedia: Emergence (general source)",
+   "https://en.wikipedia.org/wiki/Emergence"
+  ],
+  "wp-cs": [
+   "Wikipedia: Complex system (general source)",
+   "https://en.wikipedia.org/wiki/Complex_system"
+  ],
+  "wp-fb": [
+   "Wikipedia: Feedback (general source)",
+   "https://en.wikipedia.org/wiki/Feedback"
+  ],
+  "wp-se": [
+   "Wikipedia: Systems engineering (general source)",
+   "https://en.wikipedia.org/wiki/Systems_engineering"
+  ],
+  "wp-toc": [
+   "Wikipedia: Theory of constraints (general source)",
+   "https://en.wikipedia.org/wiki/Theory_of_constraints"
+  ],
+  "wp-ca": [
+   "Wikipedia: Comparative advantage (general source)",
+   "https://en.wikipedia.org/wiki/Comparative_advantage"
   ]
  }
 }

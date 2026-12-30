@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AW.05 — Energy · 兵勢 — The Art of War</title>
+<meta name="description" content="The fifth chapter is about organizing many people so that they act as one, and about the energy stored in a position. It explains how division, signs and signals let a large force be controlled like a small one, distinguishes direct and indirect methods, and compares strategic energy with a drawn crossbow and with round stones rolling down a mountain.">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="nav.css"></head>
+<body>
+<img class="deco deco-maple" src="img/deco-maple.webp" alt="" aria-hidden="true">
+<img class="deco deco-mountains" src="img/deco-mountains.webp" alt="" aria-hidden="true">
+<img class="deco deco-bamboo" src="img/deco-bamboo.webp" alt="" aria-hidden="true">
+<div class="page">
+<header class="mast">
+  <p class="crumb"><a href="../index.html">Home</a> · <a class="to-toc" href="index.html#aw-05">The Art of War</a> · AW.05</p>
+  <div class="mast-row"><img class="enso" src="img/deco-enso.webp" alt="" aria-hidden="true"><h1>The Art of War</h1></div>
+  <div class="zh-line"><p class="zh-title" lang="zh-Hant">孫子兵法</p><span class="seal" lang="zh-Hant" aria-hidden="true">兵</span></div>
+  <p class="subtitle">Strategy, decision-making and effective action.</p>
+</header>
+
+<main class="frame"><div class="panel">
+<article data-chapter="5">
+<p class="ms-kicker">AW.05 · Chapter 5 of 13</p>
+<div class="story-title"><h2>Energy</h2><span class="brush"><span class="ct" lang="zh-Hant">兵勢</span></span></div>
+<p class="hook">How can many people act as one, and when does momentum build?</p>
+<figure class="ms-figure">
+<img src="img/aw-energy.webp" width="1600" height="1200" alt="Troops moving in formation while a drummer beats a large drum and a crossbowman takes aim">
+<figcaption>AW.05 · Energy <span class="zh" lang="zh-Hant">兵勢</span></figcaption>
+</figure>
+<section aria-labelledby="abs-h">
+<h3 id="abs-h" class="sec-h">Abstract<span class="zh" lang="zh-Hant">提要</span></h3>
+<div class="text ms-text"><p class="en">The fifth chapter is about organizing many people so that they act as one, and about the energy stored in a position. It explains how division, signs and signals let a large force be controlled like a small one, distinguishes direct and indirect methods, and compares strategic energy with a drawn crossbow and with round stones rolling down a mountain.</p></div>
+</section>
+<section class="lab" data-lab="energy" aria-labelledby="lab-h">
+<h3 id="lab-h" class="sec-h">Coordination and momentum lab<span class="zh" lang="zh-Hant">協調與動能實驗室</span> <span class="ed">(editorial, simplified model)</span></h3>
+<p class="ix-prompt">Try the experiments before reading the chapter. Watch order emerge from simple local rules, compare coordinated and independent work, and see how feedback builds or checks momentum.</p>
+
+<div class="box" id="flock">
+<h4>1 · Collective behavior: order from local rules</h4>
+<p class="ix-prompt">Each mover follows three simple rules toward its neighbors: keep apart, line up, and stay close. No mover leads the whole group. Change the rules and watch what the group does. Tap or click inside the area to send the movers toward that point.</p>
+<label class="aw-slider">Keep apart (separation) <input type="range" class="bd-sep" min="0" max="3" step="0.1" value="1.5"> <output class="bd-sep-o">1.5</output></label>
+<label class="aw-slider">Line up with neighbors (alignment) <input type="range" class="bd-ali" min="0" max="3" step="0.1" value="1.6"> <output class="bd-ali-o">1.6</output></label>
+<label class="aw-slider">Stay close to neighbors (cohesion) <input type="range" class="bd-coh" min="0" max="3" step="0.1" value="1"> <output class="bd-coh-o">1.0</output></label>
+<label class="aw-slider">Number of movers <input type="range" class="bd-n" min="10" max="120" step="5" value="60"> <output class="bd-n-o">60</output></label>
+<canvas class="bd-canvas" width="640" height="400" role="img" aria-label="Simulation of movers that follow local rules"></canvas>
+<div class="ix-btns bd-btns">
+<button type="button" class="ix-btn bd-toggle">Pause</button>
+<button type="button" class="ix-btn bd-scatter">Scatter</button>
+<button type="button" class="ix-btn bd-preset" data-p="flock">Flock</button>
+<button type="button" class="ix-btn bd-preset" data-p="swarm">Loose swarm</button>
+<button type="button" class="ix-btn bd-preset" data-p="alone">Independent</button>
+</div>
+<div class="bd-out lab-result-line" aria-live="polite"></div>
+<p class="lab-note">Alignment is the share of movers heading in roughly the same direction as the group; grouping shows how tightly they cluster. This is a boids-style model of emergent behavior, simplified for illustration.</p>
+</div>
+
+<div class="box" id="alloc">
+<h4>2 · Coordinated versus independent allocation</h4>
+<p class="ix-prompt">Several teams share a pool of work. If each team chooses on its own, popular tasks get crowded and others are missed. If the teams coordinate, the work can be spread to fit each team’s strengths. Move effort between tasks and compare.</p>
+<label class="aw-label">Situation <select class="al-preset">
+<option value="office">Four teams in an office</option>
+<option value="clinic">A clinic sharing staff time</option>
+<option value="farm">A farm cooperative sharing equipment</option>
+</select></label>
+<div class="al-grid"></div>
+<div class="ix-btns">
+<button type="button" class="ix-btn al-ind">Let each team choose alone</button>
+<button type="button" class="ix-btn al-coord">Coordinate the teams</button>
+</div>
+<div class="al-chart"></div>
+<div class="al-out lab-result-line" aria-live="polite"></div>
+<p class="lab-note">Each task has a capacity: effort beyond it adds less and less. Output is shown in arbitrary units. The coordinated result is the best split found by a simple search. A simplified model of organizational coordination.</p>
+</div>
+
+<div class="box" id="momentum">
+<h4>3 · Feedback loops and momentum</h4>
+<p class="ix-prompt">When results feed back into what produces them, small differences grow. Choose the kind of feedback and see how the result develops over time.</p>
+<label class="aw-label">Feedback <select class="fb-kind">
+<option value="reinforcing">Reinforcing: success brings more success</option>
+<option value="balancing">Balancing: growth slows near a limit</option>
+<option value="runaway">Reinforcing with delay: overshoot and swings</option>
+</select></label>
+<label class="aw-slider">Strength of feedback <input type="range" class="fb-gain" min="0" max="100" step="5" value="40"> <output class="fb-gain-o">40</output></label>
+<label class="aw-slider">Starting push <input type="range" class="fb-start" min="1" max="20" step="1" value="5"> <output class="fb-start-o">5</output></label>
+<div class="fb-chart"></div>
+<div class="fb-out lab-result-line" aria-live="polite"></div>
+<p class="lab-note">The chapter compares strategic energy with “the momentum of a round stone rolled down a mountain thousands of feet in height”: once the position is right, little extra effort is needed. Feedback is a modern way of describing how momentum builds. A simplified model.</p>
+</div>
+
+<details class="aw-text theory">
+<summary>Optional: the ideas behind the experiments</summary>
+<div class="text ms-text">
+<p class="en"><b>Shi (勢).</b> Chapter 5 is about shi, the advantage stored in a position or arrangement, which Giles translates “Energy.” The earlier Art of War chapter discusses shi.</p>
+<p class="en" id="emergence"><b>Complex systems and emergence.</b> A complex system is made of many interacting parts. Emergence means that the whole shows patterns that none of the parts has on its own, such as a flock moving as one. Simple local rules can produce organized collective behavior.</p>
+<p class="en"><b>Nonlinear dynamics.</b> In a nonlinear system the effect is not simply proportional to the cause: feedback can amplify small changes, and delays can cause overshoot.</p>
+<p class="en"><b>Direct and indirect.</b> The chapter distinguishes the direct (正, zheng) and the indirect or extraordinary (奇, qi), and says that in battle one engages with the direct and wins with the indirect. In civilian terms, a direct approach tackles a problem head-on, while an indirect one changes the conditions around it.</p>
+<p class="en"><b>Systems engineering and organizational coordination</b> study how parts, people and information are arranged so that the whole works better than the parts acting separately.</p>
+</div>
+</details>
+</section>
+
+<figure class="ms-figure">
+<img src="img/aw-rolling.webp" width="1600" height="1200" alt="Round stones on a mountainside" loading="lazy">
+<figcaption>Round stones on a mountainside <span class="zh" lang="zh-Hant">圓石</span></figcaption>
+</figure>
+<section class="texts" aria-labelledby="txt-h">
+<h3 id="txt-h" class="sec-h">The text<span class="zh" lang="zh-Hant">原文與譯文</span></h3>
+<details class="aw-text">
+<summary>Chinese text · <span lang="zh-Hant">中文原文</span></summary>
+<div class="zh-block" lang="zh-Hant">
+<p lang="zh-Hant">孫子曰：凡治衆如治寡，分數是也；鬥衆如鬥寡，形名是也；三軍之衆，可使必受敵而無敗者，奇正是也；兵之所加，如以碫投卵者，虛實是也。</p>
+<p lang="zh-Hant">凡戰者，以正合，以奇勝。故善出奇者，無窮如天地，不竭如江海。終而復始，日月是也。死而復生，四時是也。聲不過五，五聲之變，不可勝聽也；色不過五，五色之變，不可勝觀也；味不過五，五味之變，不可勝嘗也；戰勢不過奇正，奇正之變，不可勝窮也。奇正相生，如循環之無端，孰能窮之哉？</p>
+<p lang="zh-Hant">激水之疾，至於漂石者，勢也；鷙鳥之疾，至於毀折者，節也。故善戰者，其勢險，其節短。勢如彍弩，節如發機。</p>
+<p lang="zh-Hant">紛紛紜紜，鬥亂而不可亂也；渾渾沌沌，形圓而不可敗也。亂生於治，怯生於勇，弱生於強。治亂，數也；勇怯，勢也；強弱，形也。</p>
+<p lang="zh-Hant">故善動敵者，形之，敵必從之；予之，敵必取之。以利動之，以卒待之。</p>
+<p lang="zh-Hant">故善戰者，求之於勢，不責於人，故能擇人而任勢。任勢者，其戰人也，如轉木石。木石之性，安則靜，危則動，方則止，圓則行。故善戰人之勢，如轉圓石於千仞之山者，勢也。</p>
+</div>
+</details>
+<details class="aw-text">
+<summary>English translation · Lionel Giles, 1910</summary>
+<div class="text ms-text giles">
+<p>1. Sun Tzŭ said: The control of a large force is the same principle as the control of a few men: it is merely a question of dividing up their numbers.</p>
+<p>2. Fighting with a large army under your command is nowise different from fighting with a small one: it is merely a question of instituting signs and signals.</p>
+<p>3. To ensure that your whole host may withstand the brunt of the enemy’s attack and remain unshaken—this is effected by manœuvers direct and indirect.</p>
+<p>4. That the impact of your army may be like a grindstone dashed against an egg—this is effected by the science of weak points and strong.</p>
+<p>5. In all fighting, the direct method may be used for joining battle, but indirect methods will be needed in order to secure victory.</p>
+<p>6. Indirect tactics, efficiently applied, are inexhausible as Heaven and Earth, unending as the flow of rivers and streams; like the sun and moon, they end but to begin anew; like the four seasons, they pass away but to return once more.</p>
+<p>7. There are not more than five musical notes, yet the combinations of these five give rise to more melodies than can ever be heard.</p>
+<p>8. There are not more than five primary colours (blue, yellow, red, white, and black), yet in combination they produce more hues than can ever be seen.</p>
+<p>9 There are not more than five cardinal tastes (sour, acrid, salt, sweet, bitter), yet combinations of them yield more flavours than can ever be tasted.</p>
+<p>10. In battle, there are not more than two methods of attack—the direct and the indirect; yet these two in combination give rise to an endless series of manœuvers.</p>
+<p>11. The direct and the indirect lead on to each other in turn. It is like moving in a circle—you never come to an end. Who can exhaust the possibilities of their combination?</p>
+<p>12. The onset of troops is like the rush of a torrent which will even roll stones along in its course.</p>
+<p>13. The quality of decision is like the well-timed swoop of a falcon which enables it to strike and destroy its victim.</p>
+<p>14. Therefore the good fighter will be terrible in his onset, and prompt in his decision.</p>
+<p>15. Energy may be likened to the bending of a crossbow; decision, to the releasing of the trigger.</p>
+<p>16. Amid the turmoil and tumult of battle, there may be seeming disorder and yet no real disorder at all; amid confusion and chaos, your array may be without head or tail, yet it will be proof against defeat.</p>
+<p>17. Simulated disorder postulates perfect discipline; simulated fear postulates courage; simulated weakness postulates strength.</p>
+<p>18. Hiding order beneath the cloak of disorder is simply a question of subdivision;</p>
+<p>concealing courage under a show of timidity presupposes a fund of latent energy;</p>
+<p>masking strength with weakness is to be effected by tactical dispositions.</p>
+<p>19. Thus one who is skilful at keeping the enemy on the move maintains deceitful appearances, according to which the enemy will act.</p>
+<p>He sacrifices something, that the enemy may snatch at it.</p>
+<p>20. By holding out baits, he keeps him on the march; then with a body of picked men he lies in wait for him.</p>
+<p>21. The clever combatant looks to the effect of combined energy, and does not require too much from individuals.</p>
+<p>Hence his ability to pick out the right men and utilise combined energy.</p>
+<p>22. When he utilises combined energy, his fighting men become as it were like unto rolling logs or stones. For it is the nature of a log or stone to remain motionless on level ground, and to move when on a slope; if four-cornered, to come to a standstill, but if round-shaped, to go rolling down.</p>
+<p>23. Thus the energy developed by good fighting men is as the momentum of a round stone rolled down a mountain thousands of feet in height. So much on the subject of energy.</p>
+</div>
+</details>
+<p class="lab-note">The Chinese text is from Wikisource. The English is Lionel Giles’s translation of 1910, public domain. Both are the same texts used in the <a href="../art-of-war.html#ch-5">earlier Art of War chapter</a>.</p>
+</section>
+<section class="explain" aria-labelledby="int-h">
+<h3 id="int-h" class="sec-h">Interpretation<span class="zh" lang="zh-Hant">解讀</span></h3>
+<div class="two-reads">
+<div class="read military">
+<h4>Original military context</h4>
+<p class="en">The chapter says that controlling a large force is the same principle as controlling a few men: it is a question of dividing up their numbers, and of signs and signals. It distinguishes the direct method, used for joining battle, from indirect methods, needed to secure victory, and says the two lead on to each other in turn.</p>
+<p class="en">It compares energy with the bending of a crossbow and decision with releasing the trigger, and says that the clever combatant “looks to the effect of combined energy, and does not require too much from individuals.” Its closing image is the momentum of a round stone rolled down a mountain. The Chinese title uses the word shi (勢), strategic advantage or configuration.</p>
+</div>
+<div class="read civilian">
+<h4>Modern civilian reading <span class="ed">(editorial)</span></h4>
+<p class="en">In civilian life, the chapter is often read as advice on coordination, timing and momentum: arrange people, roles and signals so that the group achieves more than its members could separately, and choose the moment to act.</p>
+<p class="en">Complex systems, emergence, feedback and systems engineering are modern fields. They are used here to illustrate coordination and momentum, not as ideas found in the classical text.</p>
+</div>
+</div>
+</section>
+<section class="box" aria-labelledby="app-h">
+<h3 id="app-h">Modern applications<span class="zh" lang="zh-Hant">現代應用</span> <span class="ed">(editorial)</span></h3>
+<ul class="apps">
+<li>Divide large work into clear parts, and agree on simple signals so that everyone knows when to act.</li>
+<li>Look for coordination: teams that choose alone may crowd the same task and leave others undone.</li>
+<li>Notice feedback: success can support further success, but delayed feedback can cause overshoot.</li>
+<li>Consider an indirect approach when a direct one meets resistance.</li>
+</ul>
+</section>
+<div class="lower">
+<section class="box" aria-labelledby="con">
+<h3 id="con">Connections<span class="zh" lang="zh-Hant">相關連結</span> <span class="ed">(editorial)</span></h3>
+<ul class="conns">
+<li><a href="../art-of-war.html#ch-5">The existing Art of War chapter, Chapter 5</a><span class="why">The same chapter in the earlier Art of War chapter of this monograph.</span></li>
+<li><a href="../art-of-war.html#shi">Shi: strategic advantage</a><span class="why">The earlier chapter’s discussion of shi, the theme of Chapter 5.</span></li>
+<li><a href="aw-04.html">AW.04 — Tactical Dispositions</a><span class="why">Secure dispositions as the basis of energy.</span></li>
+<li><a href="aw-06.html">AW.06 — Weak Points and Strong</a><span class="why">Directing combined strength toward weak points.</span></li>
+<li><a href="../pattern-form-wholeness.html#centers">Pattern, Form, and Wholeness: centers and wholeness</a><span class="why">How parts form a whole, in another essay of this monograph.</span></li>
+<li><a href="../zen/z05/index.html">Z.05 — Meditation and Zazen</a><span class="why">Disciplined attention and timing in practice.</span></li>
+</ul>
+</section>
+<section class="box" aria-labelledby="ref">
+<h3 id="ref">References<span class="zh" lang="zh-Hant">參考文獻</span></h3>
+<ul class="refs">
+<li><a href="https://zh.wikisource.org/wiki/孫子兵法" rel="noopener">Chinese Wikisource: 孫子兵法, the received Chinese text</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/17405" rel="noopener">Project Gutenberg: Sun Tzu on the Art of War, translated by Lionel Giles (1910), eBook #17405</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/66706" rel="noopener">Project Gutenberg: Sun Tzu on the Art of War, Giles translation with commentary, eBook #66706</a></li>
+<li><a href="http://www.chinaknowledge.de/Literature/Diverse/sunzibingfa.html" rel="noopener">ChinaKnowledge.de: Sunzi bingfa 孫子兵法, by Ulrich Theobald</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Boids" rel="noopener">Wikipedia: Boids, Craig Reynolds’s model of flocking (general source)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emergence" rel="noopener">Wikipedia: Emergence (general source)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Complex_system" rel="noopener">Wikipedia: Complex system (general source)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Feedback" rel="noopener">Wikipedia: Feedback (general source)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Systems_engineering" rel="noopener">Wikipedia: Systems engineering (general source)</a></li>
+</ul>
+</section>
+</div>
+<div class="actions"><a class="btn to-toc" href="index.html#aw-05">← Return to The Art of War <span class="zh" lang="zh-Hant">返回孫子兵法</span></a></div>
+</article>
+</div></main>
+<footer>The Art of War · <span lang="zh-Hant" class="zh">孫子兵法</span> · <a href="../art-of-war.html">The earlier Art of War chapter</a> · <a href="../chinese-classics.html">Chinese classics</a> · <a href="../index.html">Home</a></footer>
+<!-- aw-nav:start -->
+<nav class="zen-nav zen-nav-item" aria-label="Pages in this section">
+<a class="zen-nav-prev" href="aw-04.html" aria-label="Previous: AW.04"><span aria-hidden="true">←</span> AW.04</a>
+<a class="zen-nav-home" href="index.html">Art of War</a>
+<a class="zen-nav-home" href="../index.html" aria-label="Home, the main page">Home</a>
+<a class="zen-nav-next" href="aw-06.html" aria-label="Next: AW.06">AW.06 <span aria-hidden="true">→</span></a>
+</nav>
+<!-- aw-nav:end -->
+</div>
+<script src="lab2.js"></script>
+</body></html>

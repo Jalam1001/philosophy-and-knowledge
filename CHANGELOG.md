@@ -2,6 +2,19 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v1.2 (December 30, 2026)
+
+### The Art of War, AW.04 to AW.06
+
+- **Landing page**: the chapter list now uses the full width, with no empty column beside it. The chapter cards are compact and touch-friendly, the repeated circle numbers are removed, and the development-stage notes are removed from the public page.
+- **AW.04 Tactical Dispositions**: a preparedness and resilience laboratory with a readiness assessment, a Monte Carlo comparison of 2,000 simulated outcomes for acting now and preparing first, and a stress test of a project under repeated shocks.
+- **AW.05 Energy**: a coordination and momentum laboratory with a boids-style simulation of collective behavior, coordinated versus independent allocation of effort among teams, and feedback loops and momentum.
+- **AW.06 Weak Points and Strong**: a laboratory with a bottleneck pipeline animation, a comparative advantage calculator, and an interactive water-flow simulation in which water flows around ridges and into hollows.
+- Each new chapter gives an abstract, the laboratory first, the Chinese text and Lionel Giles’s 1910 translation, an interpretation that separates the original military context from a modern civilian reading, modern applications, optional explanations, connections and references. Four new illustrations.
+- **Navigation**: Previous and Next now run from AW.01 to AW.06; AW.03 continues to AW.04, and AW.06 continues to Chapter 7 in the earlier `art-of-war.html`.
+- **Links**: the earlier Art of War chapter links to the laboratories for Chapters 4 to 6, and the Tao Te Ching connections mention the AW.06 water simulation.
+- **Knowledge graph**: 322 nodes and 1,199 connections (was 315 and 1,181). AW.04 to AW.06 point to their new pages. New concept nodes: decision science, reliability and resilience, complex systems and emergence, organizational coordination, comparative advantage, bottlenecks and constraints, and game theory.
+
 ## v1.1 (December 30, 2026)
 
 ### The Art of War, Phase 1
