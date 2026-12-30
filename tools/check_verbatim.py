@@ -15,8 +15,10 @@ differences are the Z.07 heading change ordered by the Zen PRD ("Z.07 — Zen Ma
 img/zen/zen-poster.png (same bytes) on the page. Editorial additions inside the page (class "zen-ed") are left
 out of the comparison; the page's own CSS must be the manuscript's CSS, scoped to .zen-page.
 
-Also checks that the two Z.06 pages (manuscripts/z06-koans.html and manuscripts/z06-koan-experience.html) are
-published unchanged, byte for byte, as zen/z06-koans.html and zen/z06-koan-experience.html.
+Also checks that the Z.06 introduction (manuscripts/z06-koans.html) is published unchanged, byte for byte, as
+zen/z06-koans.html, and that the Z.06 experience (manuscripts/z06-koan-experience.html, the untouched original)
+is published as zen/z06-koan-experience.html with exactly the v0.7.2 corrections listed in Z06_EXP_FIXES
+(cases 39, 4 and 20, and a visually hidden h1) and nothing else.
 """
 import re, sys, pathlib
 from bs4 import BeautifulSoup
@@ -147,13 +149,46 @@ if probs:
 else:
     words = sum(len(re.sub(r"<[^>]+>", " ", x).split()) for x in a)
     print(f"OK  zen.html: {len(a)} blocks, {words} words identical to manuscripts/zen-landing-page.html (allowed: Z.07 heading renamed to \"{Z_NEW}\", poster stored as a file with the same bytes); CSS identical")
-# ---- Z.06 Koans and Inquiry: the two supplied pages are published byte for byte ----
-for name in ("z06-koans.html", "z06-koan-experience.html"):
-    ms_b = (ROOT / "manuscripts" / name).read_bytes()
-    pub = ROOT / "zen" / name
-    if pub.exists() and pub.read_bytes() == ms_b:
-        print(f"OK  zen/{name}: identical bytes to manuscripts/{name} ({len(ms_b)} bytes)")
-    else:
-        bad += 1
-        print(f"DIFF zen/{name} vs manuscripts/{name}: " + ("published file missing" if not pub.exists() else "bytes differ"))
+# ---- Z.06 Koans and Inquiry ----
+# zen/z06-koans.html is published byte for byte as supplied (manuscripts/z06-koans.html).
+# zen/z06-koan-experience.html: the supplied original (manuscripts/z06-koan-experience.html) stays untouched.
+# v0.7.2 corrected it, at Javed Alam's request, with exactly these editorial changes, checked against the
+# Chinese text of 無門關 on Wikisource; the published file must equal the original with exactly these changes.
+Z06_EXP_FIXES = [
+    ("case 39", '["雲門話墮", "A monk asks Yunmen what happens when not a single thought arises."',
+     '["光明寂照遍河沙", "A monk begins reciting: The radiance silently illumines the whole universe. Before he finishes, Yunmen asks: Aren’t those the words of Zhang Zhuo?"'),
+    ("case 39", '["須彌山", "Yunmen replies: Mount Sumeru."',
+     '["話墮也", "The monk says yes. Yunmen says: You have fallen into words. Later Sixin asks where the monk fell into words."'),
+    ("case 4", "Why does the bearded foreigner have no beard?", "Why does the Western barbarian have no beard?"),
+    ("case 20", "Why does the tongue not move when speaking?", "Opening the mouth does not depend on the tongue."),
+    ("accessibility", "</style></head><body><main>",
+     "/* Visually hidden, for assistive technology only. */\n"
+     ".visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}\n"
+     '</style></head><body><main><h1 class="visually-hidden">Zen · 48 Koans</h1>'),
+]
+ms_b = (ROOT / "manuscripts" / "z06-koans.html").read_bytes()
+pub = ROOT / "zen" / "z06-koans.html"
+if pub.exists() and pub.read_bytes() == ms_b:
+    print(f"OK  zen/z06-koans.html: identical bytes to manuscripts/z06-koans.html ({len(ms_b)} bytes)")
+else:
+    bad += 1
+    print("DIFF zen/z06-koans.html vs manuscripts/z06-koans.html: " + ("published file missing" if not pub.exists() else "bytes differ"))
+ms = (ROOT / "manuscripts" / "z06-koan-experience.html").read_text(encoding="utf-8")
+expected = ms
+probs = []
+for label, before, after in Z06_EXP_FIXES:
+    if expected.count(before) != 1:
+        probs.append(f"{label}: original text not found exactly once")
+    expected = expected.replace(before, after, 1)
+pub = ROOT / "zen" / "z06-koan-experience.html"
+if not pub.exists():
+    probs.append("published file missing")
+elif pub.read_text(encoding="utf-8") != expected:
+    probs.append("published file differs from the original plus the listed v0.7.2 corrections")
+if probs:
+    bad += 1
+    print("DIFF zen/z06-koan-experience.html vs manuscripts/z06-koan-experience.html: " + "; ".join(probs))
+else:
+    print("OK  zen/z06-koan-experience.html: manuscripts/z06-koan-experience.html plus exactly the v0.7.2 corrections ("
+          + ", ".join(sorted({f[0] for f in Z06_EXP_FIXES})) + ")")
 sys.exit(1 if bad else 0)

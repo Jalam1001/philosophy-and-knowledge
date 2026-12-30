@@ -2,6 +2,19 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.7.2 (December 29, 2026)
+
+### Z.06 koan corrections
+
+Editorial corrections to `zen/z06-koan-experience.html`, made at Javed Alam's request and checked against the Chinese text of *The Gateless Gate* (無門關, Wumen Huikai, 1228) on Wikisource (https://zh.wikisource.org/wiki/無門關):
+
+- **Case 39 (雲門話墮)**: the retelling had a monk ask Yunmen what happens when not a single thought arises, and Yunmen reply "Mount Sumeru" (須彌山), which belongs to a different Yunmen koan. It now follows the source: a monk begins reciting "The radiance silently illumines the whole universe" (光明寂照遍河沙); before he finishes, Yunmen asks whether those are the words of Zhang Zhuo; the monk says yes, and Yunmen says "You have fallen into words" (話墮也). Later Sixin asks where the monk fell into words. The Chinese phrases shown for the case, including in the Source dialog, are updated to match.
+- **Case 4 (胡子無鬚)**: "Why does the bearded foreigner have no beard?" becomes "Why does the Western barbarian have no beard?" (西天胡子因甚無鬚).
+- **Case 20 (大力量人)**: "Why does the tongue not move when speaking?" becomes "Opening the mouth does not depend on the tongue." (開口不在舌頭上).
+- **Accessibility**: a visually hidden main heading, "Zen · 48 Koans", is added so the page has an h1. The visible design is unchanged.
+
+No other case, text or design is changed. The supplied original is kept untouched as `manuscripts/z06-koan-experience.html`, and `tools/check_verbatim.py` now checks that the published page is that original plus exactly these corrections. The introduction `zen/z06-koans.html` is still checked byte for byte.
+
 ## v0.7.1 (December 29, 2026)
 
 ### Z.06 Koans and Inquiry
