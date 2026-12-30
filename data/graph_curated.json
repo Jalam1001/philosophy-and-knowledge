@@ -2360,6 +2360,26 @@
    "people": [],
    "text": "Zen node Z.08: ordinary activities, relationships, work, nature, art, poetry and creativity.",
    "sub": "Zen node"
+  },
+  {
+   "id": "z07-stories",
+   "label": "Z.07 — Zen Masters and Their Stories: 30 illustrated stories",
+   "anchor": "zen/z07/index.html",
+   "term": "Zen Masters and Their Stories",
+   "people": [],
+   "text": "The illustrated collection in Zen node Z.07: 30 Zen stories, each with an ink-sketch illustration, an English retelling and a modern Chinese rendering, with its status (traditional anecdote, legend, parable, teaching or portrait) and references. Two stories, the wind and the flag and the flower sermon, are also cases of The Gateless Gate in Z.06.",
+   "sub": "Zen interactive experience",
+   "aliases": [
+    "禪師故事",
+    "Zen stories",
+    "illustrated Zen stories"
+   ],
+   "also": [
+    [
+     "zen.html#z-07-interactive-slot",
+     "Zen Masters and Their Stories"
+    ]
+   ]
   }
  ],
  "relations": [
@@ -4472,6 +4492,52 @@
    "why": "The Gateless Gate is a Chinese Chan collection; the Chinese classics map gathers the Chinese classics of this book beside which Chan developed.",
    "ref": "zen.html#z-01-related",
    "l": "Chinese background"
+  },
+  {
+   "s": "c:z07-stories",
+   "t": "c:z-07",
+   "k": "part",
+   "why": "The illustrated story collection is the interactive experience of Zen node Z.07 — Zen Masters and Their Stories, reached from the node's Interactive experiences part.",
+   "ref": "zen.html#z-07-interactive-slot"
+  },
+  {
+   "s": "c:z07-stories",
+   "t": "c:teaching-story",
+   "k": "parallel",
+   "why": "Editorial comparison: Idries Shah's teaching stories, which work on several levels, set beside the Zen stories told of the masters.",
+   "ref": "selfhood-myth-meaning.html#shah"
+  },
+  {
+   "s": "c:z07-stories",
+   "t": "c:z06-koans",
+   "k": "relates",
+   "why": "Two stories of the collection are also cases of The Gateless Gate in the Z.06 experience: the wind and the flag (case 29) and the Buddha holding up a flower (case 6); each story page links to Z.06.",
+   "ref": "zen/z07/story-26.html",
+   "l": "shares stories with"
+  },
+  {
+   "s": "c:z07-stories",
+   "t": "c:z-06",
+   "k": "relates",
+   "why": "Several stories of the masters, such as Huineng and the wind and the flag, are also koans, the subject of Z.06 — Koans and Inquiry.",
+   "ref": "zen.html#z-06",
+   "l": "koans and stories"
+  },
+  {
+   "s": "c:z07-stories",
+   "t": "c:z-08",
+   "k": "relates",
+   "why": "Many of the stories turn on ordinary life: serving tea, pounding rice, chores, painting, tea ceremony and play with children, the everyday ground of Z.08 — Zen in Everyday Life.",
+   "ref": "zen.html#z-08",
+   "l": "everyday life in the stories"
+  },
+  {
+   "s": "c:z07-stories",
+   "t": "c:z-01",
+   "k": "relates",
+   "why": "The stories are set across the history of the tradition, from the Buddha and Bodhidharma through Huineng in Tang China to Hakuin and Ryōkan in Japan, the development traced in Z.01 — Origins and Evolution.",
+   "ref": "zen.html#z-01",
+   "l": "masters across Zen history"
   }
  ]
 }
