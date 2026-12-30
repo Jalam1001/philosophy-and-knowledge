@@ -71,7 +71,7 @@
    "connections": [
     ["../../zen.html#z-02", "Z.02 — Foundational Teachings", "Emptiness, Buddha-nature and nonduality are among the teachings explored in Z.02."],
     ["../../knowledge-graph.html#n=c%3Azen", "Zen, in the knowledge graph", "Zen is described there as a contemplative tradition rooted in Mahāyāna Buddhism."],
-    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "Several koans of The Gateless Gate turn on Mahāyāna ideas such as Buddha-nature."]
+    ["../z06/index.html", "Z.06 — Koans and Inquiry", "Several koans of The Gateless Gate turn on Mahāyāna ideas such as Buddha-nature."]
    ],
    "refs": ["sep-nagarjuna", "sep-madhyamaka", "sep-chan"]
   },
@@ -173,7 +173,7 @@
    "tradition": "The recorded sayings and encounter dialogues present vivid scenes of masters and students. They were written down, edited and often expanded by later generations.",
    "documented": "The persecution of 841–846, the growth of Chan monasteries under the Song, and the dates of the major collections are supported by historical records. Many details of individual encounters are literary tradition.",
    "connections": [
-    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "The Gateless Gate, compiled in 1228, belongs to the Song koan literature."],
+    ["../z06/index.html", "Z.06 — Koans and Inquiry", "The Gateless Gate, compiled in 1228, belongs to the Song koan literature."],
     ["../z07/index.html", "Z.07 — Zen Masters and Their Stories", "Many of the stories are set among the Tang and Song masters."],
     ["../../knowledge-graph.html#n=c%3Ateaching-story", "Teaching story, in the knowledge graph", "Stories used as a means of teaching, compared with Zen stories."]
    ],
@@ -200,7 +200,7 @@
    "tradition": "The grouping into five houses, and later “five houses and seven schools”, is a retrospective scheme of Chan historians.",
    "documented": "The teachers and their lineages are known from Song-dynasty records, but the neat division into houses simplifies a more fluid network of teachers and students.",
    "connections": [
-    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "Koan practice developed within these Chan lineages."],
+    ["../z06/index.html", "Z.06 — Koans and Inquiry", "Koan practice developed within these Chan lineages."],
     ["../../zen.html#z-06", "Z.06 — Koans and Inquiry", "Traditional koans, paradoxes and dialogues."],
     ["../../knowledge-graph.html#n=c%3Az06-koans", "The 48 koans, in the knowledge graph", "The interactive koan experience of Z.06."]
    ],
@@ -227,7 +227,7 @@
    "documented": "The arrival of Buddhism in Korea in the 4th century and of Sŏn in the 7th century, and Jinul’s life and writings, are well supported. Modern scholarship regards parts of the early Vietnamese lineage accounts as later constructions.",
    "connections": [
     ["../../knowledge-graph.html#n=c%3Az-01", "Z.01 in the knowledge graph", "The history of Zen across Asia."],
-    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "Hwadu practice in Korea works with the key phrase of a koan."],
+    ["../z06/index.html", "Z.06 — Koans and Inquiry", "Hwadu practice in Korea works with the key phrase of a koan."],
     ["../../zen.html#z-07", "Z.07 — Zen Masters and Their Stories", "Stories of the masters of the wider Zen tradition."]
    ],
    "refs": ["sep-kb", "sep-chan", "wp-seon", "wp-thien"]
@@ -307,7 +307,7 @@
    "connections": [
     ["../z07/story-08.html", "Z.07, story 8: The Sound of One Hand", "A koan associated with Hakuin."],
     ["../z07/story-03.html", "Z.07, story 3: Is That So?", "A story of Hakuin."],
-    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "Koans, central to Rinzai training."],
+    ["../z06/index.html", "Z.06 — Koans and Inquiry", "Koans, central to Rinzai training."],
     ["../../knowledge-graph.html#n=c%3Az-05", "Z.05 — Meditation and Zazen", "Zazen and just sitting."]
    ],
    "refs": ["wp-jpzen", "sep-jpzen"]

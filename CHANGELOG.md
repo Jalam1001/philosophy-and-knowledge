@@ -2,6 +2,16 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v1.3 (December 30, 2026)
+
+### Zen: completed integration of Z.01 to Z.08
+
+- **Zen landing page** (`zen.html`): the editorial note at the top, the “Editorial framework · content to be supplied” labels, the “planned” notices on the eight node cards and all placeholder texts are removed. A new illustrated entrance, “Begin with experience”, uses existing Zen illustrations and gives eight cards that open each node’s experience, a prominent “Enter the Koan Library: 48 koans” button, and buttons for the koan introduction, meditation and the node map. Each node card now has its interactive experience with a thumbnail, a brief abstract, a short explanation, open references, reflection questions and the existing feedback buttons (saved in the browser only, not audience statistics), plus connections to other Zen nodes and to the rest of the book. A touch-friendly map, “How the eight nodes connect”, and a “Literature and references” section are added. The eight-node structure and all anchors are kept. The supplied text is otherwise unchanged, apart from two sentences that said content would be added later, which now describe the finished nodes. A machine-readable (JSON-LD) list of the eight nodes is included.
+- **Z.06 Koans and Inquiry**: new section page `zen/z06/index.html` in the same style and with the same Previous / Zen home / Home / Next navigation as the other sections, with an illustration reused from the Z.07 set, a short introduction, connections and references. At the bottom, one line of explanation and the link “Enter the 48 koans”. The landing page, Z.05, Z.07, the Z.01 milestone links, the knowledge graph and the questions page now point to this page. The old address `zen/z06-koans.html` forwards to it.
+- **Koan experience** (`zen/z06-koan-experience.html`): unchanged, except that on short, wide screens such as 800×600 the scene is lifted slightly so the text panel no longer covers the monk and the dog in the Mu scene. The browser’s Back button returns from the experience to the Z.06 page.
+- **Knowledge graph**: the node `c:z06-koans` now opens `zen/z06/index.html`. All node IDs are kept.
+- The manuscript files in `manuscripts/` are unchanged.
+
 ## v1.2.2 (December 30, 2026)
 
 ### The Art of War, AW.07 to AW.13

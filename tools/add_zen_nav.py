@@ -5,7 +5,7 @@ Run from the repository root after the section builders:  python3 tools/add_zen_
 The bar is plain HTML and CSS (zen/nav.css), so it works without JavaScript and does not touch the
 scroll-restore scripts. The tool is idempotent: an existing bar is replaced, never duplicated.
 
-Section entrances (zen/z01..z05/index.html, zen/z06-koans.html, zen/z07/index.html):
+Section entrances (zen/z01..z05/index.html, zen/z06/index.html, zen/z07/index.html):
   Previous section, Next section, Zen home (zen.html), Home (index.html).
   Order Z.01 ... Z.08; Z.08 has no next section, and Z.06 follows Z.05.
 Individual pages and reference pages inside Z.01-Z.05, Z.07 and Z.08:
@@ -22,7 +22,7 @@ SECTIONS = [
     ("Z.03", "Mind and Consciousness", "zen/z03/index.html"),
     ("Z.04", "Direct Experience", "zen/z04/index.html"),
     ("Z.05", "Meditation and Zazen", "zen/z05/index.html"),
-    ("Z.06", "Koans and Inquiry", "zen/z06-koans.html"),
+    ("Z.06", "Koans and Inquiry", "zen/z06/index.html"),
     ("Z.07", "Zen Masters and Their Stories", "zen/z07/index.html"),
     ("Z.08", "Zen in Everyday Life", "zen/z08/index.html"),
 ]
