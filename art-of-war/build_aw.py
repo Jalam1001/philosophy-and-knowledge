@@ -5,7 +5,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 D = json.loads((HERE / 'aw-content.json').read_text(encoding='utf-8'))
 CH = json.loads((ROOT.parent / 'chapters.json').read_text(encoding='utf-8')) if (ROOT.parent / 'chapters.json').exists() else json.loads(pathlib.Path('/workspace/aw/chapters.json').read_text(encoding='utf-8'))
-LABS = {k: pathlib.Path(f'/workspace/aw/lab-{k}.html').read_text(encoding='utf-8') for k in ('planning', 'resources', 'negotiation')}
+if '4' not in CH:
+    CH.update(json.loads(pathlib.Path('/workspace/aw/chapters46.json').read_text(encoding='utf-8')))
+LABS = {k: pathlib.Path(f'/workspace/aw/lab-{k}.html').read_text(encoding='utf-8') for k in ('planning', 'resources', 'negotiation', 'readiness', 'energy', 'weak')}
 e = html.escape
 ALL = D['all']
 REFS = D['references']
@@ -79,19 +81,19 @@ def paras(items):
 # ---------------- landing ----------------
 nodes = []
 for n, en, zh in ALL:
-    if n <= 3:
+    if n <= 6:
         href = f'aw-{n:02d}.html'
-        status = 'Developed in Phase 1'
         cls = 'entry tc-card'
+        note = ''
     else:
         href = f'../art-of-war.html#ch-{n}'
-        status = 'Registered · text in the earlier chapter'
         cls = 'entry tc-card soon'
-    nodes.append(f'''<li id="aw-{n:02d}"><a class="{cls}" href="{href}"><span class="tc-num" aria-hidden="true">{n}</span><span class="meta"><span class="aw-code">AW.{n:02d}</span><span class="t-en">{e(en)}</span><span class="t-zh" lang="zh-Hant">{e(zh)}</span><span class="aw-status">{status}</span></span><span class="chev" aria-hidden="true">›</span></a></li>''')
+        note = '<span class="aw-status">Chapter text</span>'
+    nodes.append(f'''<li id="aw-{n:02d}"><a class="{cls}" href="{href}"><span class="aw-code">AW.{n:02d}</span><span class="meta"><span class="t-en">{e(en)}</span>{note}</span><span class="t-zh" lang="zh-Hant">{e(zh)}</span><span class="chev" aria-hidden="true">›</span></a></li>''')
 
 landing = head(
     "The Art of War · 孫子兵法 — Philosophy and Knowledge",
-    "The Art of War by Sun Tzu: a landing page with thirteen chapter nodes, interactive laboratories for the first three chapters, and connections to the Tao Te Ching, the I Ching and Zen.",
+    "The Art of War by Sun Tzu: a landing page with thirteen chapter nodes, interactive laboratories for the first six chapters, and connections to the Tao Te Ching, the I Ching and Zen.",
     '<a href="../index.html">Home</a> · <a href="../chinese-classics.html">Chinese classics</a> · The Art of War',
     "The Art of War", "孫子兵法",
     "Strategy, decision-making and effective action."
@@ -105,13 +107,13 @@ landing = head(
 <h2 id="intro-h" class="sec-h">Sun Tzu and The Art of War<span class="zh" lang="zh-Hant">孫子與孫子兵法</span></h2>
 <div class="text ms-text">
 <p class="en">The Art of War, 孫子兵法, is a short Chinese classic of strategy in thirteen chapters, traditionally ascribed to Sun Tzu (Sunzi). It was shaped during the Warring States period, when rival states fought for survival, and it has been read for centuries as a book about preparation, cost, timing and the intelligent use of force.</p>
-<p class="en">This section treats it as the fourth Chinese wisdom node of this monograph, beside the Tao Te Ching, the I Ching and Zen. The original book is about war. The interactive laboratories here use its ideas for civilian questions: planning, resources and negotiation. Each chapter keeps the military context and the modern reading apart.</p>
+<p class="en">This section treats it as the fourth Chinese wisdom node of this monograph, beside the Tao Te Ching, the I Ching and Zen. The original book is about war. The interactive laboratories here use its ideas for civilian questions: planning, resources, negotiation, preparedness, coordination and adaptation. Each chapter keeps the military context and the modern reading apart.</p>
 </div>
 <p class="mocknote">Editorial content. The Chinese text follows Wikisource, and the English is Lionel Giles’s translation of 1910. The laboratories are simplified illustrations, not predictions.</p>
 <p class="toc-intro">Thirteen chapters · touch a node to open it.<span class="zh" lang="zh-Hant">十三篇 · 輕觸任一節點即可開始。</span></p>
 </section>
-<section class="theme" id="chapters" aria-labelledby="chapters-h">
-<div class="theme-head"><h2 id="chapters-h">The thirteen chapters<span class="zh" lang="zh-Hant">十三篇</span></h2><p>AW.01 to AW.03 are developed here. AW.04 to AW.13 are registered nodes; each opens the same chapter in the earlier Art of War chapter of this monograph.</p></div>
+<section class="theme aw-chapters" id="chapters" aria-labelledby="chapters-h">
+<div class="theme-head"><h2 id="chapters-h">The thirteen chapters<span class="zh" lang="zh-Hant">十三篇</span></h2><p>AW.01 to AW.06 open their own pages with interactive laboratories. AW.07 to AW.13 open the same chapter in the earlier Art of War chapter of this monograph.</p></div>
 <ol class="tc-list aw-nodes">
 {chr(10).join(nodes)}
 </ol>
@@ -136,20 +138,25 @@ landing = head(
 ''' + FOOT.format(nav=nav(None, "Art of War", ("aw-01.html", 'AW.01 <span aria-hidden="true">→</span>', "Next: AW.01 Laying Plans")), script=toc_script)
 (HERE / 'index.html').write_text(landing, encoding='utf-8')
 
-SECOND = {1: ('calculation', 'Counting before acting', '計算'), 3: ('negotiation', 'Talking before confronting', '談判')}
+SECOND = {1: ('calculation', 'Counting before acting', '計算'), 3: ('negotiation', 'Talking before confronting', '談判'), 5: ('rolling', 'Round stones on a mountainside', '圓石')}
 HOOK = {
+ 4: 'How ready are you, and is this the moment to act?',
+ 5: 'How can many people act as one, and when does momentum build?',
+ 6: 'Where does your effort make the most difference?',
  1: 'Before you commit, what would you want to know?',
  2: 'How long can a plan keep spending before the cost outweighs the gain?',
  3: 'Can you reach your aim without a fight that damages everyone?',
 }
+ALT = {4: 'A prepared hilltop encampment at dawn, with soldiers checking stores and repairing the palisade while a commander surveys the valley', 5: 'Troops moving in formation while a drummer beats a large drum and a crossbowman takes aim', 6: 'A mountain stream flowing around boulders, with a scholar seated on the bank watching the water'}
 LABNAME = {1: 'strategic-planning laboratory', 2: 'resource laboratory', 3: 'negotiation laboratory'}
 
-for n in (1, 2, 3):
+for n in (1, 2, 3, 4, 5, 6):
     c = DEV[n]
     zh_html = '\n'.join(CH[str(n)]['zh'])
     en_html = '\n'.join(CH[str(n)]['en'])
     conns = list(c['connections'])
     extra_conn = {
+      4: [], 5: [], 6: [],
       1: [('../tao-te-ching.html#knowing-stop', 'Tao Te Ching: knowing when to stop', 'Restraint before commitment.'),
           ('https://jalam1001.github.io/i-ching-living-oracle/', 'I Ching Living Oracle', 'Change and uncertainty before a decision. External app.')],
       2: [('../tao-te-ching.html#knowing-stop', 'Tao Te Ching: knowing when to stop', 'When continuing costs more than it returns.'),
@@ -179,8 +186,10 @@ for n in (1, 2, 3):
         prev = ('index.html', '<span aria-hidden="true">←</span> Art of War', 'Previous: Art of War landing')
     if n < 3:
         nxt = (f'aw-{n+1:02d}.html', f'AW.{n+1:02d} <span aria-hidden="true">→</span>', f'Next: AW.{n+1:02d}')
+    elif n < 6:
+        nxt = (f'aw-{n+1:02d}.html', f'AW.{n+1:02d} <span aria-hidden="true">→</span>', f'Next: AW.{n+1:02d}')
     else:
-        nxt = ('../art-of-war.html#ch-4', 'AW.04 <span aria-hidden="true">→</span>', 'Next: AW.04 Tactical Dispositions, in the earlier chapter')
+        nxt = ('../art-of-war.html#ch-7', 'AW.07 <span aria-hidden="true">→</span>', 'Next: AW.07 Maneuvering, in the earlier chapter')
     page = head(
         f"AW.{n:02d} — {c['en']} · {c['zh']} — The Art of War",
         e(c['abstract']),
@@ -194,7 +203,7 @@ for n in (1, 2, 3):
 <div class="story-title"><h2>{e(c['en'])}</h2><span class="brush"><span class="ct" lang="zh-Hant">{e(c['zh'])}</span></span></div>
 <p class="hook">{e(HOOK[n])}</p>
 <figure class="ms-figure">
-<img src="img/aw-{c['img']}.webp" width="1600" height="1200" alt="{e(c['en'])}">
+<img src="img/aw-{c['img']}.webp" width="1600" height="1200" alt="{e(ALT.get(n, c['en']))}">
 <figcaption>AW.{n:02d} · {e(c['en'])} <span class="zh" lang="zh-Hant">{e(c['zh'])}</span></figcaption>
 </figure>
 <section aria-labelledby="abs-h">
@@ -255,7 +264,7 @@ for n in (1, 2, 3):
 <div class="actions"><a class="btn to-toc" href="index.html#aw-{n:02d}">← Return to The Art of War <span class="zh" lang="zh-Hant">返回孫子兵法</span></a></div>
 </article>
 </div></main>
-''' + FOOT.format(nav=nav(prev, "Art of War", nxt), script='<script src="lab.js"></script>')
+''' + FOOT.format(nav=nav(prev, "Art of War", nxt), script=('<script src="lab.js"></script>' if n <= 3 else '<script src="lab2.js"></script>'))
     (HERE / f'aw-{n:02d}.html').write_text(page, encoding='utf-8')
 
-print('built landing + 3 chapters')
+print('built landing + 6 chapters')

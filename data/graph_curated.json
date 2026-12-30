@@ -2468,7 +2468,7 @@
    "people": [
     "sunzi"
    ],
-   "text": "The interactive Art of War section: thirteen chapter nodes, AW.01 to AW.13, with laboratories for AW.01 Laying Plans, AW.02 Waging War and AW.03 Attack by Stratagem, and connections to the Tao Te Ching, the I Ching and Zen. Editorial content.",
+   "text": "The interactive Art of War section: thirteen chapter nodes, AW.01 to AW.13, with laboratories for AW.01 Laying Plans to AW.06 Weak Points and Strong, and connections to the Tao Te Ching, the I Ching and Zen. Editorial content.",
    "sub": "Art of War",
    "hub": 1,
    "aliases": [
@@ -2518,10 +2518,10 @@
   {
    "id": "aw-04",
    "label": "AW.04 — Tactical Dispositions · 軍形",
-   "anchor": "art-of-war/index.html#aw-04",
+   "anchor": "art-of-war/aw-04.html",
    "term": "Tactical Dispositions",
    "people": [],
-   "text": "Art of War node AW.04, Tactical Dispositions (軍形). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.04, Tactical Dispositions (軍形), with an interactive laboratory.",
    "sub": "Art of War node",
    "aliases": [
     "軍形",
@@ -2531,10 +2531,10 @@
   {
    "id": "aw-05",
    "label": "AW.05 — Energy · 兵勢",
-   "anchor": "art-of-war/index.html#aw-05",
+   "anchor": "art-of-war/aw-05.html",
    "term": "Energy",
    "people": [],
-   "text": "Art of War node AW.05, Energy (兵勢). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.05, Energy (兵勢), with an interactive laboratory.",
    "sub": "Art of War node",
    "aliases": [
     "兵勢",
@@ -2544,10 +2544,10 @@
   {
    "id": "aw-06",
    "label": "AW.06 — Weak Points and Strong · 虛實",
-   "anchor": "art-of-war/index.html#aw-06",
+   "anchor": "art-of-war/aw-06.html",
    "term": "Weak Points and Strong",
    "people": [],
-   "text": "Art of War node AW.06, Weak Points and Strong (虛實). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.06, Weak Points and Strong (虛實), with an interactive laboratory.",
    "sub": "Art of War node",
    "aliases": [
     "虛實",
@@ -2643,6 +2643,107 @@
    "aliases": [
     "用間",
     "AW.13"
+   ]
+  },
+  {
+   "id": "decision-science",
+   "label": "Decision science",
+   "anchor": "art-of-war/aw-04.html#decision-science",
+   "term": "Decision science",
+   "people": [],
+   "text": "The study of how people and organizations choose under uncertainty, for example by comparing options by their likely outcomes and the risk of a bad outcome. AW.04 uses it for preparedness and risk. A modern field, not a term of the classical text.",
+   "sub": "Art of War concept",
+   "aliases": [
+    "decision theory",
+    "decisions under uncertainty"
+   ]
+  },
+  {
+   "id": "reliability-resilience",
+   "label": "Reliability and resilience",
+   "anchor": "art-of-war/aw-04.html#stress",
+   "term": "reliability",
+   "people": [],
+   "text": "In engineering, reliability is the ability of a system to keep working under the conditions it meets; resilience is the ability to absorb shocks and recover. AW.04 explores both with a readiness assessment and a stress test.",
+   "sub": "Art of War concept",
+   "aliases": [
+    "reliability engineering",
+    "resilience",
+    "stress testing"
+   ]
+  },
+  {
+   "id": "complex-systems-emergence",
+   "label": "Complex systems and emergence",
+   "anchor": "art-of-war/aw-05.html#emergence",
+   "term": "emergence",
+   "people": [],
+   "text": "A complex system is made of many interacting parts. Emergence means that the whole shows patterns that none of the parts has on its own, such as a flock moving as one. AW.05 shows this with a simulation of movers that follow simple local rules.",
+   "sub": "Art of War concept",
+   "aliases": [
+    "complex systems",
+    "emergent behavior",
+    "nonlinear dynamics"
+   ]
+  },
+  {
+   "id": "organizational-coordination",
+   "label": "Organizational coordination",
+   "anchor": "art-of-war/aw-05.html#alloc",
+   "term": "organizational coordination",
+   "people": [],
+   "text": "Arranging people, roles and information so that a group achieves more than its members acting separately. AW.05 compares coordinated and independent allocation of effort, and Chapter 5 describes controlling many through division, signs and signals.",
+   "sub": "Art of War concept",
+   "aliases": [
+    "coordination",
+    "systems engineering",
+    "leadership"
+   ]
+  },
+  {
+   "id": "comparative-advantage",
+   "label": "Comparative advantage",
+   "anchor": "art-of-war/aw-06.html#advantage",
+   "term": "Comparative advantage",
+   "people": [],
+   "text": "An idea from economics: people, teams or countries gain by specializing in the work where their opportunity cost is lowest, even if one of them is better at everything. AW.06 uses it to explore complementary strengths.",
+   "sub": "Art of War concept",
+   "aliases": [
+    "opportunity cost",
+    "specialization"
+   ]
+  },
+  {
+   "id": "bottlenecks",
+   "label": "Bottlenecks and constraints",
+   "anchor": "art-of-war/aw-06.html#bottleneck",
+   "term": "Bottleneck",
+   "people": [],
+   "text": "In a chain of steps, the throughput of the whole is limited by its slowest step. AW.06 lets visitors change the capacity of each step and see where work waits.",
+   "sub": "Art of War concept",
+   "aliases": [
+    "bottleneck",
+    "theory of constraints",
+    "limiting step"
+   ]
+  },
+  {
+   "id": "game-theory",
+   "label": "Game theory",
+   "anchor": "art-of-war/aw-03.html",
+   "term": "Game Theory",
+   "people": [],
+   "text": "The study of decisions whose results depend on what others do. AW.03 uses a repeated cooperation game to explore cooperation and competition, and AW.06 links to it for choosing where to compete.",
+   "sub": "Art of War concept",
+   "aliases": [
+    "game theory",
+    "prisoner's dilemma"
+   ],
+   "also": [
+    [
+     "art-of-war/aw-06.html",
+     "Game theory"
+    ]
    ]
   }
  ],
@@ -5259,14 +5360,14 @@
    "t": "c:aw-hub",
    "k": "part",
    "why": "AW.05 Energy is one of the thirteen chapter nodes of the Art of War section.",
-   "ref": "art-of-war/index.html#aw-05"
+   "ref": "art-of-war/aw-05.html"
   },
   {
    "s": "c:aw-06",
    "t": "c:aw-hub",
    "k": "part",
    "why": "AW.06 Weak Points and Strong is one of the thirteen chapter nodes of the Art of War section.",
-   "ref": "art-of-war/index.html#aw-06"
+   "ref": "art-of-war/aw-06.html"
   },
   {
    "s": "c:aw-07",
@@ -5370,7 +5471,7 @@
    "t": "c:shi",
    "k": "relates",
    "why": "AW.05 Energy is chapter 5, Bing shi, the chapter on strategic configuration.",
-   "ref": "art-of-war/index.html#aw-05",
+   "ref": "art-of-war/aw-05.html",
    "l": "linked to"
   },
   {
@@ -5378,7 +5479,7 @@
    "t": "c:usefulness-of-emptiness",
    "k": "compared",
    "why": "AW.06 Weak Points and Strong is chapter 6, which sets the empty against the full, compared with emptiness in the Tao Te Ching.",
-   "ref": "art-of-war/index.html#aw-06",
+   "ref": "art-of-war/aw-06.html",
    "l": "compared with"
   },
   {
@@ -5395,6 +5496,150 @@
    "k": "relates",
    "why": "The Tao Te Ching chapter links to the interactive Art of War section on restraint, yielding and knowing when to stop.",
    "ref": "tao-te-ching.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-04",
+   "t": "c:decision-science",
+   "k": "relates",
+   "why": "AW.04 compares acting now with preparing first by looking at the range of possible outcomes, a question of decision science.",
+   "ref": "art-of-war/aw-04.html#risk",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-04",
+   "t": "c:reliability-resilience",
+   "k": "relates",
+   "why": "AW.04 explores preparedness and resilience with a readiness assessment and a stress test of a project under shocks.",
+   "ref": "art-of-war/aw-04.html#stress",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-04",
+   "t": "c:knowing-when-to-stop",
+   "k": "relates",
+   "why": "Knowing when to act and when to wait, in AW.04, is compared with the Tao Te Ching theme of knowing when to stop.",
+   "ref": "art-of-war/aw-04.html",
+   "l": "compared with"
+  },
+  {
+   "s": "c:aw-04",
+   "t": "t:i-ching",
+   "k": "relates",
+   "why": "AW.04 links preparedness under uncertainty with the I Ching theme of change and uncertainty.",
+   "ref": "art-of-war/aw-04.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-04",
+   "t": "c:z05-practice",
+   "k": "relates",
+   "why": "AW.04 links steady preparation with disciplined practice in Z.05.",
+   "ref": "art-of-war/aw-04.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-05",
+   "t": "c:complex-systems-emergence",
+   "k": "relates",
+   "why": "AW.05 shows coordinated movement emerging from simple local rules, an example of emergence in complex systems.",
+   "ref": "art-of-war/aw-05.html#flock",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-05",
+   "t": "c:organizational-coordination",
+   "k": "relates",
+   "why": "AW.05 compares coordinated and independent allocation of effort among teams.",
+   "ref": "art-of-war/aw-05.html#alloc",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-05",
+   "t": "c:centers-wholeness",
+   "k": "relates",
+   "why": "Combined energy in AW.05, where the whole achieves more than individuals separately, is set beside centers and wholeness in Pattern, Form, and Wholeness. A comparison, not a shared doctrine.",
+   "ref": "art-of-war/aw-05.html",
+   "l": "compared with"
+  },
+  {
+   "s": "c:aw-05",
+   "t": "c:z05-practice",
+   "k": "relates",
+   "why": "AW.05 links timing and disciplined action with the practice environment of Z.05.",
+   "ref": "art-of-war/aw-05.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:comparative-advantage",
+   "k": "relates",
+   "why": "AW.06 uses comparative advantage to explore complementary strengths and avoiding inefficient competition.",
+   "ref": "art-of-war/aw-06.html#advantage",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:bottlenecks",
+   "k": "relates",
+   "why": "AW.06 shows how the slowest step limits a whole process.",
+   "ref": "art-of-war/aw-06.html#bottleneck",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:game-theory",
+   "k": "relates",
+   "why": "AW.06 links choosing where to compete, cooperate or avoid a contest with game theory, which AW.03 introduces.",
+   "ref": "art-of-war/aw-06.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-03",
+   "t": "c:game-theory",
+   "k": "relates",
+   "why": "AW.03 uses a repeated cooperation game and negotiation scenarios drawn from game theory.",
+   "ref": "art-of-war/aw-03.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:water-softness",
+   "k": "compared",
+   "why": "Chapter 6 compares military tactics with water, and the Tao Te Ching calls the highest good like water. The earlier Art of War chapter compares the two.",
+   "ref": "art-of-war/aw-06.html#water",
+   "l": "compared with"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:change-yi",
+   "k": "relates",
+   "why": "Chapter 6 ends by noting that conditions change like the seasons and the moon, which AW.06 links with adaptation to change in the I Ching.",
+   "ref": "art-of-war/aw-06.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:complex-systems-emergence",
+   "k": "relates",
+   "why": "Bottlenecks and flows in AW.06 are questions about how parts of a system constrain the whole.",
+   "ref": "art-of-war/aw-06.html#bottleneck",
+   "l": "linked to"
+  },
+  {
+   "s": "c:aw-06",
+   "t": "c:wu-wei",
+   "k": "relates",
+   "why": "Water finding its way around obstacles, in AW.06, is set beside wu wei, acting in accord with conditions rather than forcing.",
+   "ref": "art-of-war/aw-06.html#water",
+   "l": "compared with"
+  },
+  {
+   "s": "c:comparative-advantage",
+   "t": "c:game-theory",
+   "k": "relates",
+   "why": "Both concern how the choices of different participants fit together; comparative advantage explains gains from specialization and exchange.",
+   "ref": "art-of-war/aw-06.html#advantage",
    "l": "linked to"
   }
  ]
