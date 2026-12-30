@@ -484,9 +484,10 @@
     {
      "id": "zen-koans",
      "q": "What is a koan, and how can a story or paradox be a form of inquiry?",
-     "d": "Z.06 — Koans and Inquiry, where interactive koan experiences are planned next, and essay 1 on teaching stories.",
+     "d": "Z.06 — Koans and Inquiry, with the interactive experience of all 48 cases of The Gateless Gate, and essay 1 on teaching stories.",
      "seeds": [
       "c:z-06",
+      "c:z06-koans",
       "c:teaching-story",
       "c:z-07"
      ],
@@ -494,6 +495,14 @@
       [
        "Z.06 — Koans and Inquiry (Zen landing page)",
        "zen.html#z-06"
+      ],
+      [
+       "Z.06 — Koans and Inquiry: introduction to the 48 koans",
+       "zen/z06-koans.html"
+      ],
+      [
+       "Zen · 48 Koans: the interactive experience",
+       "zen/z06-koan-experience.html"
       ],
       [
        "Idries Shah and the teaching story (essay 1)",

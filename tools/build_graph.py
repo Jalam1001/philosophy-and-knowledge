@@ -65,6 +65,9 @@ def ids_of(p):
 def section_text(page, anchor):
     """Text of the section that starts at #anchor (heading: up to the next heading of the same or higher level)."""
     s = page_soup(page)
+    if anchor == "":
+        # a whole standalone page (e.g. zen/z06-koans.html), linked without a fragment
+        return text_of(s.body or s)
     el = s.find(id=anchor)
     if el is None:
         return None
@@ -163,14 +166,14 @@ problems = []
 COMPANION = "https://jalam1001.github.io/the-energy-of-life/"   # the only external site nodes may link to (checked by the crawler)
 SUB_OF_TYPE = {"concept": "Concept", "text": "Religious text", "mechanism": "Scientific mechanism", "discipline": "Research discipline"}
 for c in CONC["concepts"]:
-    page, anchor = c["anchor"].split("#")
+    page, _, anchor = c["anchor"].partition("#")
     txt = section_text(page, anchor)
     if txt is None:
         problems.append(f"concept {c['id']}: anchor {c['anchor']} missing")
     elif c["term"].lower() not in txt.lower():
         problems.append(f"concept {c['id']}: term '{c['term']}' not found at {c['anchor']}")
     for an_, term_ in c.get("also", []):
-        t2 = section_text(*an_.split("#"))
+        t2 = section_text(*an_.partition("#")[::2])
         if t2 is None:
             problems.append(f"concept {c['id']}: also-anchor {an_} missing")
         elif term_.lower() not in t2.lower():
@@ -191,9 +194,9 @@ for c in CONC["concepts"]:
     add_node("c:" + c["id"], ctype, c["label"], c["text"], c["anchor"], sub=c.get("sub") or SUB_OF_TYPE[ctype], page=page, **extra)
 # curated works (books named in the essays that have no Thinker-index entry of their own)
 for w in CONC.get("works", []):
-    page, anchor = w["anchor"].split("#")
+    page, _, anchor = w["anchor"].partition("#")
     for an_, term_ in [(w["anchor"], w["term"])] + [tuple(x) for x in w.get("also", [])]:
-        t2 = section_text(*an_.split("#"))
+        t2 = section_text(*an_.partition("#")[::2])
         if t2 is None:
             problems.append(f"work {w['id']}: anchor {an_} missing")
         elif term_.lower() not in t2.lower():
