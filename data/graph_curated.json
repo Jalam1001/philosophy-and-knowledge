@@ -2446,6 +2446,19 @@
     "禪修與坐禪",
     "Zazen practice"
    ]
+  },
+  {
+   "id": "z08-life",
+   "label": "Z.08 — Zen in Everyday Life: twelve everyday practices",
+   "anchor": "zen/z08/index.html",
+   "term": "Zen in Everyday Life",
+   "people": [],
+   "text": "The collection of everyday practices in Zen node Z.08: mindful eating, the art of tea, mindful walking, gardening and nature, cooking as practice, work as meditation, listening and relationships, simplicity and nonattachment, Zen art and creativity, acceptance and impermanence, silence and solitude, and living in the present. Each topic offers a practical activity. Editorial content.",
+   "sub": "Zen interactive experience",
+   "aliases": [
+    "日常生活中的禪",
+    "Everyday practice"
+   ]
   }
  ],
  "relations": [
@@ -4931,6 +4944,61 @@
    "k": "relates",
    "why": "The posture page links to the Z.07 story of Bodhidharma’s steady sitting.",
    "ref": "zen/z05/page-01.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:z08-life",
+   "t": "c:z-08",
+   "k": "part",
+   "why": "The collection of everyday practices is the interactive experience of Zen node Z.08 — Zen in Everyday Life, reached from the node's Interactive experiences part.",
+   "ref": "zen.html#z-08-interactive-slot"
+  },
+  {
+   "s": "c:z08-life",
+   "t": "c:gumption",
+   "k": "relates",
+   "why": "Work as Meditation compares wholehearted ordinary work with Pirsig's gumption, as an editorial comparison.",
+   "ref": "zen/z08/topic-06.html",
+   "l": "compared with"
+  },
+  {
+   "s": "c:z08-life",
+   "t": "c:wu-wei",
+   "k": "relates",
+   "why": "Gardening and Nature links to wu wei, acting in accord with the way things are.",
+   "ref": "zen/z08/topic-04.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:z08-life",
+   "t": "c:z02-teachings",
+   "k": "relates",
+   "why": "The topics link to Z.02 teachings such as ordinary mind, nonattachment, impermanence and compassion.",
+   "ref": "zen/z08/topic-08.html",
+   "l": "draws on"
+  },
+  {
+   "s": "c:z08-life",
+   "t": "c:z04-lab",
+   "k": "relates",
+   "why": "The topics link to Z.04 exercises on sensory awareness, attentive listening, silence and change.",
+   "ref": "zen/z08/topic-11.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:z08-life",
+   "t": "c:z05-practice",
+   "k": "relates",
+   "why": "Everyday walking links to formal walking meditation (kinhin) in Z.05, and silence links to just sitting.",
+   "ref": "zen/z08/topic-03.html",
+   "l": "linked to"
+  },
+  {
+   "s": "c:z08-life",
+   "t": "c:z07-stories",
+   "k": "relates",
+   "why": "The topics link to Z.07 stories such as The Empty Cup, The Rice Mill, The Silent Temple and The Present Moment.",
+   "ref": "zen/z08/topic-02.html",
    "l": "linked to"
   }
  ]

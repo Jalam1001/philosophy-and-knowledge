@@ -252,3 +252,6 @@ ul.ix-list{margin:0;padding-left:18px}
   .theme{grid-template-columns:300px 1fr;align-items:start}
   .theme-fig{grid-row:1 / span 2}
 }
+
+/* Keep the breadcrumb clear of the maple-leaf decoration on narrow screens. */
+@media (max-width: 600px){ .mast{padding-top:58px} }

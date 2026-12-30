@@ -2,6 +2,27 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v1.0 (December 30, 2026)
+
+### Z.08 Zen in Everyday Life
+
+- **New collection**, `zen/z08/`: an entrance page with twelve topics in five groups, with six ink-and-watercolor illustrations in light natural colours: Food and Tea (mindful eating, the art of tea, cooking as practice), Walking and Nature (mindful walking, gardening and nature), Work and People (work as meditation, listening and relationships, simplicity and nonattachment), Art and Creativity (Zen art and creativity), and Change, Quiet and the Present (acceptance and impermanence, silence and solitude, living in the present).
+- **Topic pages** (`topic-01.html` to `topic-12.html`): English and traditional Chinese titles, an opening question, a brief introduction, a practical activity with steps that can be marked as done (remembered on the device), an optional reflection, concise philosophical context, connections to Z.01–Z.07 and other parts of the book, and references.
+  - Listening and relationships has a three-minute timer; silence and solitude has a five-minute timer.
+  - Zen art and creativity has a simple ink-brush canvas and a three-line poem.
+  - Living in the present lets the reader note three moments of the day, remembered on the device.
+  - Where modern ideas such as “mindful eating” or “active listening” are mentioned, the text says so rather than attributing them to classical Zen.
+  - “Return to Everyday Practice” and the browser’s Back button return to the same place on the entrance page.
+- **References**: a consolidated index, `zen/z08/references.html`, with 14 sources.
+- **Z.08 card**: in the Interactive experiences part of Z.08 on `zen.html`, the placeholder is replaced by an editorial link, added through `tools/build_zen.py`.
+- **Knowledge graph**: 301 nodes and 1,152 connections (was 300 and 1,145). New node “Z.08 — Zen in Everyday Life: twelve everyday practices” (`c:z08-life`), part of Z.08, linked to gumption, wu wei, the Z.02 teachings, the Z.04 laboratory, the Z.05 practice environment and the Z.07 stories.
+
+### Navigation and integration
+
+- The shared navigation now includes Z.08: Z.07 links next to Z.08, and Z.08 has previous and next topic links on its pages.
+- On phones the navigation bar stays on one row.
+- On narrow screens the breadcrumb on the Zen section pages is moved below the maple-leaf decoration, so the two no longer overlap.
+
 ## v0.10 (December 30, 2026)
 
 ### Z.05 Meditation and Zazen

@@ -216,3 +216,6 @@ ul.conns a,ul.refs a,.refs-all a{text-decoration:underline;text-underline-offset
 .mast h1{overflow-wrap:anywhere}
 @media (max-width:600px){ .mast h1{font-size:28px} }
 @media (max-width:360px){ .mast h1{font-size:25px} }
+
+/* Keep the breadcrumb clear of the maple-leaf decoration on narrow screens. */
+@media (max-width: 600px){ .mast{padding-top:58px} }

@@ -6,3 +6,10 @@
 .zen-nav .zen-nav-prev,.zen-nav .zen-nav-next{flex:1 1 120px;max-width:260px}
 .zen-nav .zen-nav-home{flex:0 0 auto}
 .zen-nav span.zen-nav-off{border:1px solid transparent;visibility:hidden}
+/* Phones: keep the bar on one row. */
+@media (max-width: 560px){
+  .zen-nav{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,1.25fr);gap:5px;padding:6px 6px}
+  .zen-nav a,.zen-nav span.zen-nav-off{padding:4px 6px;min-width:0}
+  .zen-nav .zen-nav-prev,.zen-nav .zen-nav-next{max-width:none}
+  .zen-nav-item a.zen-nav-home{font-size:15px;white-space:nowrap}
+}

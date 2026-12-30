@@ -7,8 +7,8 @@ scroll-restore scripts. The tool is idempotent: an existing bar is replaced, nev
 
 Section entrances (zen/z01..z05/index.html, zen/z06-koans.html, zen/z07/index.html):
   Previous section, Next section, Zen home (zen.html), Home (index.html).
-  Order Z.01 ... Z.07; Z.08 is not built, so Z.07 has no next section and Z.06 follows Z.05.
-Individual pages and reference pages inside Z.01-Z.05 and Z.07:
+  Order Z.01 ... Z.08; Z.08 has no next section, and Z.06 follows Z.05.
+Individual pages and reference pages inside Z.01-Z.05, Z.07 and Z.08:
   Previous item, Next item (in reading order, references after the last item), the section entrance, Home.
 The Z.06 koan experience (zen/z06-koan-experience.html) is left untouched.
 """
@@ -24,9 +24,11 @@ SECTIONS = [
     ("Z.05", "Meditation and Zazen", "zen/z05/index.html"),
     ("Z.06", "Koans and Inquiry", "zen/z06-koans.html"),
     ("Z.07", "Zen Masters and Their Stories", "zen/z07/index.html"),
+    ("Z.08", "Zen in Everyday Life", "zen/z08/index.html"),
 ]
 ITEMS = {"z01": ("milestone", "Milestone"), "z02": ("teaching", "Teaching"), "z03": ("lab", "Experience"),
-         "z04": ("lab", "Exercise"), "z05": ("page", "Practice"), "z07": ("story", "Story")}
+         "z04": ("lab", "Exercise"), "z05": ("page", "Practice"), "z07": ("story", "Story"),
+         "z08": ("topic", "Topic")}
 
 def rel(from_file, to):
     import os
