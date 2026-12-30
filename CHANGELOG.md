@@ -2,6 +2,25 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.9.1 (December 30, 2026)
+
+### Z.03 Mind and Consciousness
+
+- **New interactive laboratory**, `zen/z03/`: an entrance page with six experiences in four groups, each group with one ink-sketch illustration in light natural colours: Attention and Perception (selective attention, visual perception and optical illusions), Switching and Labeling (attention switching, conceptual thinking and mental labeling), Thoughts Arising (observation of spontaneous thoughts), and Awareness and the Self.
+- **Experiences** (`lab-01.html` to `lab-06.html`): each page has English and traditional Chinese titles, the group illustration, and the experience first, followed by two separate sections, “Scientific findings” and “Zen and philosophical interpretation”, then an everyday example, a reflection question, connections and references.
+  - Selective attention: a Stroop-style task of 12 trials; the visitor names the ink colour, and the result compares matching and mismatching trials.
+  - Visual perception and optical illusions: Müller-Lyer lines with guides that can be revealed, a Necker cube whose two front faces can be highlighted, and a Kanizsa triangle with an optional outline; all drawn in code as SVG.
+  - Attention switching: 16 trials alternating between odd/even and lower/higher than 5, with timing; the result compares trials after a switch with trials where the task repeated.
+  - Conceptual thinking and mental labeling: choosing a label for “Cloud” and for “Old bowl”, then seeing how each label picks out one side.
+  - Observation of spontaneous thoughts: a 60-second countdown with a tap for each thought noticed.
+  - Awareness and the sense of self: a short guided observation ending with a choice about what is found when looking for the one who is aware.
+  - The pages note that a browser demo is not a psychological experiment or a diagnosis. “Return to Laboratory” and the browser’s Back button return to the same place on the entrance page.
+- **References**: a consolidated index, `zen/z03/references.html`, with 19 sources, mainly the Stanford Encyclopedia of Philosophy, the Internet Encyclopedia of Philosophy, Michael Bach’s optical illusions collection, Buddhist primary texts in translation, and two general references.
+- **Z.03 card**: in the Interactive experiences part of Z.03 on `zen.html`, the placeholder is replaced by an editorial link, added through `tools/build_zen.py`.
+- **Knowledge graph**: 298 nodes and 1,131 connections (was 297 and 1,121). New node “Z.03 — Mind and Consciousness: interactive laboratory” (`c:z03-lab`), part of Z.03, linked to the Z.02 teachings, consciousness, three forms of consciousness, attention between two breaths, habits of attention, Z.05, Z.04, the Z.06 koans and the Z.07 stories.
+- The Chinese web font is a new subset, `zen/z03/fonts/noto-serif-tc-z03.woff2`, extending the Z.02 subset.
+- The PDF is unchanged (305 pages) and does not include the new pages.
+
 ## v0.9 (December 30, 2026)
 
 ### Z.02 Foundational Teachings
