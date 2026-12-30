@@ -161,6 +161,13 @@ for tid, e in entries.items():
     add_node("t:" + tid, tk_type[k], label, d, f"thinkers.html#t-{tid}", sub=sub_label[k], idx=tid)
     thinker_ids.append(tid)
 
+# The Art of War has one entry: the illustrated landing page. Node IDs are unchanged.
+if "t:art-of-war" in nodes:
+    nodes["t:art-of-war"]["h"] = "art-of-war/index.html"
+if "essay:art-of-war" in nodes:
+    nodes["essay:art-of-war"]["l"] = "The Art of War: full text (Chinese and English)"
+    nodes["essay:art-of-war"]["short"] = "The Art of War: full text"
+
 # ---------------------------------------------------------------- concepts (curated, verified)
 problems = []
 COMPANION = "https://jalam1001.github.io/the-energy-of-life/"   # the only external site nodes may link to (checked by the crawler)

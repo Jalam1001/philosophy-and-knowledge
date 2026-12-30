@@ -441,3 +441,6 @@ details.aw-text summary{cursor:pointer; font-size:21px; font-weight:600; min-hei
 .al-table th, .al-table td{padding:6px 3px}
 .al-table th[scope=row]{width:22%}
 @media (max-width:600px){ .al-table th, .al-table td{padding:6px 2px;font-size:16px} .al-table input{font-size:18px} }
+
+.aw-fulltext{display:flex;justify-content:center;margin:18px 0 6px}
+@media (max-width:480px){.aw-fulltext .btn{min-width:0;white-space:normal;font-size:19px;padding:10px 18px}}

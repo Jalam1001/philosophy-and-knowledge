@@ -2468,7 +2468,7 @@
    "people": [
     "sunzi"
    ],
-   "text": "The interactive Art of War section: thirteen chapter nodes, AW.01 to AW.13, with laboratories for AW.01 Laying Plans to AW.06 Weak Points and Strong, and connections to the Tao Te Ching, the I Ching and Zen. Editorial content.",
+   "text": "The Art of War: thirteen chapter nodes, AW.01 to AW.13, with laboratories for AW.01 Laying Plans to AW.06 Weak Points and Strong, and connections to the Tao Te Ching, the I Ching and Zen. Editorial content.",
    "sub": "Art of War",
    "hub": 1,
    "aliases": [
@@ -2560,7 +2560,7 @@
    "anchor": "art-of-war/index.html#aw-07",
    "term": "Maneuvering",
    "people": [],
-   "text": "Art of War node AW.07, Maneuvering (軍爭). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.07, Maneuvering (軍爭). Registered in Phase 1; the chapter text is in the full text.",
    "sub": "Art of War node",
    "aliases": [
     "軍爭",
@@ -2573,7 +2573,7 @@
    "anchor": "art-of-war/index.html#aw-08",
    "term": "Variation in Tactics",
    "people": [],
-   "text": "Art of War node AW.08, Variation in Tactics (九變). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.08, Variation in Tactics (九變). Registered in Phase 1; the chapter text is in the full text.",
    "sub": "Art of War node",
    "aliases": [
     "九變",
@@ -2586,7 +2586,7 @@
    "anchor": "art-of-war/index.html#aw-09",
    "term": "The Army on the March",
    "people": [],
-   "text": "Art of War node AW.09, The Army on the March (行軍). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.09, The Army on the March (行軍). Registered in Phase 1; the chapter text is in the full text.",
    "sub": "Art of War node",
    "aliases": [
     "行軍",
@@ -2599,7 +2599,7 @@
    "anchor": "art-of-war/index.html#aw-10",
    "term": "Terrain",
    "people": [],
-   "text": "Art of War node AW.10, Terrain (地形). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.10, Terrain (地形). Registered in Phase 1; the chapter text is in the full text.",
    "sub": "Art of War node",
    "aliases": [
     "地形",
@@ -2612,7 +2612,7 @@
    "anchor": "art-of-war/index.html#aw-11",
    "term": "The Nine Situations",
    "people": [],
-   "text": "Art of War node AW.11, The Nine Situations (九地). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.11, The Nine Situations (九地). Registered in Phase 1; the chapter text is in the full text.",
    "sub": "Art of War node",
    "aliases": [
     "九地",
@@ -2625,7 +2625,7 @@
    "anchor": "art-of-war/index.html#aw-12",
    "term": "Attack by Fire",
    "people": [],
-   "text": "Art of War node AW.12, Attack by Fire (火攻). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.12, Attack by Fire (火攻). Registered in Phase 1; the chapter text is in the full text.",
    "sub": "Art of War node",
    "aliases": [
     "火攻",
@@ -2638,7 +2638,7 @@
    "anchor": "art-of-war/index.html#aw-13",
    "term": "The Use of Spies",
    "people": [],
-   "text": "Art of War node AW.13, The Use of Spies (用間). Registered in Phase 1; the chapter text is in the earlier Art of War chapter.",
+   "text": "Art of War node AW.13, The Use of Spies (用間). Registered in Phase 1; the chapter text is in the full text.",
    "sub": "Art of War node",
    "aliases": [
     "用間",
@@ -5291,7 +5291,7 @@
    "s": "c:aw-hub",
    "t": "t:art-of-war",
    "k": "relates",
-   "why": "The interactive section develops the earlier Art of War chapter without replacing it.",
+   "why": "The illustrated Art of War links to the full text.",
    "ref": "art-of-war.html",
    "l": "develops"
   },
@@ -5462,7 +5462,7 @@
    "s": "c:aw-03",
    "t": "c:yielding",
    "k": "relates",
-   "why": "Avoiding destructive confrontation is set beside yielding, already compared in the earlier Art of War chapter.",
+   "why": "Avoiding destructive confrontation is set beside yielding, already compared in the full text.",
    "ref": "art-of-war/aw-03.html",
    "l": "linked to"
   },
@@ -5486,7 +5486,7 @@
    "s": "c:zen",
    "t": "c:aw-hub",
    "k": "relates",
-   "why": "The Zen landing page links to the interactive Art of War section as awareness and disciplined action.",
+   "why": "The Zen landing page links to The Art of War as awareness and disciplined action.",
    "ref": "zen.html",
    "l": "linked to"
   },
@@ -5494,7 +5494,7 @@
    "s": "t:tao-te-ching",
    "t": "c:aw-hub",
    "k": "relates",
-   "why": "The Tao Te Ching chapter links to the interactive Art of War section on restraint, yielding and knowing when to stop.",
+   "why": "The Tao Te Ching chapter links to The Art of War on restraint, yielding and knowing when to stop.",
    "ref": "tao-te-ching.html",
    "l": "linked to"
   },
@@ -5606,7 +5606,7 @@
    "s": "c:aw-06",
    "t": "c:water-softness",
    "k": "compared",
-   "why": "Chapter 6 compares military tactics with water, and the Tao Te Ching calls the highest good like water. The earlier Art of War chapter compares the two.",
+   "why": "Chapter 6 compares military tactics with water, and the Tao Te Ching calls the highest good like water. The full text compares the two.",
    "ref": "art-of-war/aw-06.html#water",
    "l": "compared with"
   },

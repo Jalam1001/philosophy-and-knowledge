@@ -30,7 +30,7 @@ HEAD = '''<!doctype html>
   <p class="subtitle">{sub}</p>
 </header>
 '''
-FOOT = '''<footer>The Art of War · <span lang="zh-Hant" class="zh">孫子兵法</span> · <a href="../art-of-war.html">The earlier Art of War chapter</a> · <a href="../chinese-classics.html">Chinese classics</a> · <a href="../index.html">Home</a></footer>
+FOOT = '''<footer>The Art of War · <span lang="zh-Hant" class="zh">孫子兵法</span> · <a href="../art-of-war.html">Read the full text (Chinese and English)</a> · <a href="../chinese-classics.html">Chinese classics</a> · <a href="../index.html">Home</a></footer>
 {nav}
 </div>
 {script}
@@ -88,7 +88,7 @@ for n, en, zh in ALL:
     else:
         href = f'../art-of-war.html#ch-{n}'
         cls = 'entry tc-card soon'
-        note = '<span class="aw-status">Chapter text</span>'
+        note = '<span class="aw-status">Full text</span>'
     nodes.append(f'''<li id="aw-{n:02d}"><a class="{cls}" href="{href}"><span class="aw-code">AW.{n:02d}</span><span class="meta"><span class="t-en">{e(en)}</span>{note}</span><span class="t-zh" lang="zh-Hant">{e(zh)}</span><span class="chev" aria-hidden="true">›</span></a></li>''')
 
 landing = head(
@@ -110,10 +110,11 @@ landing = head(
 <p class="en">This section treats it as the fourth Chinese wisdom node of this monograph, beside the Tao Te Ching, the I Ching and Zen. The original book is about war. The interactive laboratories here use its ideas for civilian questions: planning, resources, negotiation, preparedness, coordination and adaptation. Each chapter keeps the military context and the modern reading apart.</p>
 </div>
 <p class="mocknote">Editorial content. The Chinese text follows Wikisource, and the English is Lionel Giles’s translation of 1910. The laboratories are simplified illustrations, not predictions.</p>
+<p class="aw-fulltext"><a class="btn" href="../art-of-war.html">Read the full text (Chinese and English) <span lang="zh-Hant" class="zh">閱讀全文</span></a></p>
 <p class="toc-intro">Thirteen chapters · touch a node to open it.<span class="zh" lang="zh-Hant">十三篇 · 輕觸任一節點即可開始。</span></p>
 </section>
 <section class="theme aw-chapters" id="chapters" aria-labelledby="chapters-h">
-<div class="theme-head"><h2 id="chapters-h">The thirteen chapters<span class="zh" lang="zh-Hant">十三篇</span></h2><p>AW.01 to AW.06 open their own pages with interactive laboratories. AW.07 to AW.13 open the same chapter in the earlier Art of War chapter of this monograph.</p></div>
+<div class="theme-head"><h2 id="chapters-h">The thirteen chapters<span class="zh" lang="zh-Hant">十三篇</span></h2><p>AW.01 to AW.06 open their own pages with interactive laboratories. AW.07 to AW.13 open the same chapter in the full text.</p></div>
 <ol class="tc-list aw-nodes">
 {chr(10).join(nodes)}
 </ol>
@@ -124,7 +125,7 @@ landing = head(
 <li><a href="../tao-te-ching.html">Tao Te Ching · 道德經</a><span class="why">Nature, harmony and existence. Strategic restraint, yielding, and knowing when to stop.</span></li>
 <li><a href="https://jalam1001.github.io/i-ching-living-oracle/" rel="noopener">I Ching · 易經</a><span class="why">Change, uncertainty and possibilities. A separate app, the I Ching Living Oracle. See also the <a href="../chinese-classics.html#i-ching-note">note on the I Ching</a> in this monograph.</span></li>
 <li><a href="../zen.html">Zen · 禪</a><span class="why">Awareness, experience and practice. Attention and disciplined action.</span></li>
-<li><a href="../art-of-war.html">The earlier Art of War chapter</a><span class="why">Introduction, seven ideas, comparisons with the Tao Te Ching, and all thirteen chapters in Chinese and in Giles’s English.</span></li>
+<li><a href="../art-of-war.html">Read the full text (Chinese and English)</a><span class="why">Introduction, seven ideas, comparisons with the Tao Te Ching, and all thirteen chapters in Chinese and in Giles’s English.</span></li>
 <li><a href="../chinese-classics.html">Chinese classics: a map</a><span class="why">The map that gathers these traditions.</span></li>
 </ul>
 </section>
@@ -189,7 +190,7 @@ for n in (1, 2, 3, 4, 5, 6):
     elif n < 6:
         nxt = (f'aw-{n+1:02d}.html', f'AW.{n+1:02d} <span aria-hidden="true">→</span>', f'Next: AW.{n+1:02d}')
     else:
-        nxt = ('../art-of-war.html#ch-7', 'AW.07 <span aria-hidden="true">→</span>', 'Next: AW.07 Maneuvering, in the earlier chapter')
+        nxt = ('../art-of-war.html#ch-7', 'AW.07 <span aria-hidden="true">→</span>', 'Next: AW.07 Maneuvering, in the full text')
     page = head(
         f"AW.{n:02d} — {c['en']} · {c['zh']} — The Art of War",
         e(c['abstract']),
@@ -226,7 +227,7 @@ for n in (1, 2, 3, 4, 5, 6):
 {en_html}
 </div>
 </details>
-<p class="lab-note">The Chinese text is from Wikisource. The English is Lionel Giles’s translation of 1910, public domain. Both are the same texts used in the <a href="../art-of-war.html#ch-{n}">earlier Art of War chapter</a>.</p>
+<p class="lab-note">The Chinese text is from Wikisource. The English is Lionel Giles’s translation of 1910, public domain. Both are the same texts used in the <a href="../art-of-war.html#ch-{n}">full text</a>.</p>
 </section>
 <section class="explain" aria-labelledby="int-h">
 <h3 id="int-h" class="sec-h">Interpretation<span class="zh" lang="zh-Hant">解讀</span></h3>
