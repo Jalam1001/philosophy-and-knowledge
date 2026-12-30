@@ -352,6 +352,323 @@
     "wp-ca",
     "sep-gt"
    ]
+  },
+  {
+   "n": 7,
+   "en": "Maneuvering",
+   "zh": "軍爭",
+   "img": "maneuvering",
+   "abstract": "The seventh chapter is about maneuvering: the contest to reach a position of advantage before the opponent. Its difficulty, the text says, is to turn the circuitous into the direct and misfortune into gain. It warns that haste and forced marches exhaust an army, and it explains how drums, gongs and flags let many people act as one.",
+   "hook": "How do you reach the goal first without exhausting everyone on the way?",
+   "military": [
+    "The chapter calls maneuvering the hardest part of war, because the direct route may be blocked and a longer route can bring an army to its goal first. It weighs the gain of moving quickly against the cost: an army that marches a hundred li to seize an advantage arrives with only a fraction of its men, and loses its leaders.",
+    "It describes the signals that coordinate a large force, gongs and drums for the ear and flags for the eye, and the ways of managing an army's spirit, discipline and strength: avoiding the enemy when his spirit is keen, and striking when it is slack. It closes with rules of restraint, such as not pursuing a feigned retreat and leaving a surrounded enemy a way out."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice on timing and endurance: a longer, indirect route can be faster in the end, and a race for advantage can cost more than the advantage is worth.",
+    "Coordination, clear signals and pacing are modern readings. They illustrate the chapter's concerns and are not ideas stated in the classical text."
+   ],
+   "applications": [
+    "Consider an indirect route when the direct one is blocked or crowded.",
+    "Weigh the cost of speed: forced effort can leave a team exhausted before the goal.",
+    "Use clear signals so that many people can act together.",
+    "Know when to hold back and when to act, rather than meeting strength head on."
+   ],
+   "lab": null,
+   "connections": [
+    [
+     "../art-of-war.html#ch-7",
+     "The full text, Chapter 7",
+     "The same chapter in the full text."
+    ],
+    [
+     "aw-06.html",
+     "AW.06 — Weak Points and Strong",
+     "The previous chapter."
+    ],
+    [
+     "aw-08.html",
+     "AW.08",
+     "The next chapter."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
+  },
+  {
+   "n": 8,
+   "en": "Variation in Tactics",
+   "zh": "九變",
+   "img": "variation",
+   "abstract": "The eighth chapter is about varying tactics to fit the situation. It lists kinds of ground that call for different conduct, and things a general should not do, including orders from the sovereign that should not be obeyed. The wise leader, it says, weighs advantage and disadvantage together.",
+   "hook": "When should a sound rule be set aside because the situation has changed?",
+   "military": [
+    "The chapter advises against encamping in difficult country, lingering in isolated positions, or staying where one is hemmed in without resorting to stratagem. It names roads not to be followed, armies not to be attacked, towns not to be besieged, positions not to be contested, and commands of the sovereign not to be obeyed.",
+    "It says that a general who does not understand variation cannot turn knowledge of the ground to practical use. In the wise leader's plans, considerations of advantage and of disadvantage are blended, so that schemes succeed and difficulties can be escaped. It ends with five faults of a general: recklessness, cowardice, a hasty temper, a delicacy of honour, and over-solicitude for his men."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice on judgement: rules and plans are useful, but a changed situation may call for a different course.",
+    "Seeing both the benefit and the risk in a plan is a modern reading that fits the chapter's advice to blend advantage and disadvantage."
+   ],
+   "applications": [
+    "Check whether the usual rule fits the present situation before applying it.",
+    "Look for the disadvantage hidden in an attractive option, and the advantage hidden in a difficulty.",
+    "Be willing to decline a contest that cannot be won at a reasonable cost.",
+    "Watch for faults of temperament, such as haste or over-caution, that distort judgement."
+   ],
+   "lab": null,
+   "connections": [
+    [
+     "../art-of-war.html#ch-8",
+     "The full text, Chapter 8",
+     "The same chapter in the full text."
+    ],
+    [
+     "aw-07.html",
+     "AW.07",
+     "The previous chapter."
+    ],
+    [
+     "aw-09.html",
+     "AW.09",
+     "The next chapter."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
+  },
+  {
+   "n": 9,
+   "en": "The Army on the March",
+   "zh": "行軍",
+   "img": "march",
+   "abstract": "The ninth chapter is about moving and encamping an army and reading the signs of the enemy. It gives advice for mountains, rivers, marshes and flat country, and lists many observations, such as dust, birds, tracks and the behaviour of the enemy's envoys, from which a careful observer can judge what the enemy is doing.",
+   "hook": "What do small signs tell you about what is really happening?",
+   "military": [
+    "The chapter advises passing quickly over mountains and keeping near valleys, camping on high and sunny ground, moving away from a river after crossing it, and not attacking an enemy in mid-stream. It treats marshes and flat country in the same practical way.",
+    "The second part lists signs: birds rising in flight show an ambush, dust rising in columns shows chariots, humble words with preparations show an advance, and so on. It ends by saying that soldiers must be treated with humanity but kept under control by discipline, and that punishment should not be used before the soldiers are attached to their leader."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice on observation: conditions on the ground shape what is possible, and small signs, read carefully, reveal intentions.",
+    "Situational awareness and reading weak signals are modern terms used here to illustrate the chapter, not ideas stated in the classical text."
+   ],
+   "applications": [
+    "Adapt your plans to the conditions you actually face.",
+    "Watch small signs over time rather than relying on a single impression.",
+    "Compare words with preparations before judging intentions.",
+    "Combine fair treatment with clear expectations."
+   ],
+   "lab": null,
+   "connections": [
+    [
+     "../art-of-war.html#ch-9",
+     "The full text, Chapter 9",
+     "The same chapter in the full text."
+    ],
+    [
+     "aw-08.html",
+     "AW.08",
+     "The previous chapter."
+    ],
+    [
+     "aw-10.html",
+     "AW.10",
+     "The next chapter."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
+  },
+  {
+   "n": 10,
+   "en": "Terrain",
+   "zh": "地形",
+   "img": "terrain",
+   "abstract": "The tenth chapter classifies six kinds of terrain and explains how each should be handled. It then lists six ways an army can meet disaster that come from the general rather than from natural causes, and describes the general's duty to regard his soldiers as his children.",
+   "hook": "How much does the ground decide, and how much does the leader?",
+   "military": [
+    "The six kinds of terrain are accessible ground, entangling ground, temporising ground, narrow passes, precipitous heights, and positions at a great distance from the enemy. For each, the chapter says when to advance, when to hold, and when not to be drawn out.",
+    "The six calamities are flight, insubordination, collapse, ruin, disorganisation and rout, and the text says they arise from faults of the general. It adds that knowing the enemy and knowing yourself, and knowing the ground and the weather, make victory complete, and that a general who advances without seeking fame and retreats without fearing blame is a treasure to the state."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice on matching action to circumstances, and on recognising when failure comes from leadership rather than from conditions.",
+    "The idea of separating external constraints from internal faults is a modern reading used here to illustrate the chapter."
+   ],
+   "applications": [
+    "Assess the conditions before choosing a course of action.",
+    "Do not be drawn into a contest by an attractive bait.",
+    "When something fails, ask whether the cause was the situation or the way it was led.",
+    "Put the long-term good of the people involved ahead of personal reputation."
+   ],
+   "lab": null,
+   "connections": [
+    [
+     "../art-of-war.html#ch-10",
+     "The full text, Chapter 10",
+     "The same chapter in the full text."
+    ],
+    [
+     "aw-09.html",
+     "AW.09",
+     "The previous chapter."
+    ],
+    [
+     "aw-11.html",
+     "AW.11",
+     "The next chapter."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
+  },
+  {
+   "n": 11,
+   "en": "The Nine Situations",
+   "zh": "九地",
+   "img": "situations",
+   "abstract": "The eleventh chapter describes nine kinds of situation, defined by how far an army has gone into hostile territory and by the ground it occupies. It explains how the position of an army affects the morale and unity of its soldiers, and how a skilful general uses that.",
+   "hook": "How does the situation people find themselves in change how they act?",
+   "military": [
+    "The nine situations are dispersive, facile, contentious, open, ground of intersecting highways, serious, difficult, hemmed-in and desperate ground. For each, the chapter gives advice, such as not fighting on dispersive ground and gathering plunder on serious ground.",
+    "It says that soldiers in desperate situations lose their fear, and that a general keeps his plans secret, changes his arrangements, and leads his army as though leading a single man. It compares the skilful general to the shuai-jan, a snake of Mount Ch'ang that responds as one body."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as a study of how circumstances shape commitment: people behave differently when they feel safe, when they are far from home, and when there is no way back.",
+    "Commitment and team cohesion are modern readings used here to illustrate the chapter."
+   ],
+   "applications": [
+    "Notice how the situation people are in affects their willingness to act.",
+    "Keep a shared purpose clear when a group is far from its usual supports.",
+    "Adapt plans quietly as circumstances change.",
+    "Build unity before a demanding effort, so that the group acts together."
+   ],
+   "lab": null,
+   "connections": [
+    [
+     "../art-of-war.html#ch-11",
+     "The full text, Chapter 11",
+     "The same chapter in the full text."
+    ],
+    [
+     "aw-10.html",
+     "AW.10",
+     "The previous chapter."
+    ],
+    [
+     "aw-12.html",
+     "AW.12",
+     "The next chapter."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
+  },
+  {
+   "n": 12,
+   "en": "Attack by Fire",
+   "zh": "火攻",
+   "img": "fire",
+   "abstract": "The twelfth chapter is about attack by fire: five ways of using fire, the conditions and timing it needs, and five responses to watch for once fire breaks out. It closes with a warning against acting from anger, because anger can pass but a lost state or a lost life cannot be restored.",
+   "hook": "When is a powerful tool worth using, and what must be in place first?",
+   "military": [
+    "The five attacks burn soldiers in their camp, stores, baggage trains, arsenals, and drop fire among the enemy. The chapter says the material must be kept ready, and that dry weather and windy days are the time to act.",
+    "It lists five developments to meet once fire starts, such as responding at once if the enemy is thrown into disorder, waiting if the enemy stays calm, and staying to windward of the fire. It contrasts fire, which aids an attack, with water, which can cut off an enemy but does not seize his supplies, and warns that a ruler or general who moves only for gain, without success, wastes resources."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as a warning about powerful measures: they need preparation, the right conditions and careful judgement, and they should not be driven by anger.",
+    "Risk management is a modern reading used here to illustrate the chapter."
+   ],
+   "applications": [
+    "Prepare the means before relying on a powerful measure.",
+    "Wait for the right conditions rather than acting at the wrong moment.",
+    "Watch how others respond before committing further.",
+    "Do not let anger decide an action whose costs cannot be undone."
+   ],
+   "lab": null,
+   "connections": [
+    [
+     "../art-of-war.html#ch-12",
+     "The full text, Chapter 12",
+     "The same chapter in the full text."
+    ],
+    [
+     "aw-11.html",
+     "AW.11",
+     "The previous chapter."
+    ],
+    [
+     "aw-13.html",
+     "AW.13",
+     "The next chapter."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
+  },
+  {
+   "n": 13,
+   "en": "The Use of Spies",
+   "zh": "用間",
+   "img": "spies",
+   "abstract": "The thirteenth and last chapter is about foreknowledge. Because war is costly, the text says, to remain ignorant of the enemy's condition for the sake of saving money is the height of inhumanity. Foreknowledge cannot come from spirits or from calculation alone; it comes from people, and the chapter describes five kinds of spies.",
+   "hook": "What is it worth to know the real situation before you act?",
+   "military": [
+    "The chapter opens with the cost of raising and maintaining a large army, and argues that spending on intelligence is small compared with the cost of a long war fought in ignorance.",
+    "It names five kinds of spies: local, inward, converted, doomed and surviving spies. It says that with none in the army are more intimate relations to be maintained than with spies, and none should be more liberally rewarded, and that managing them calls for sagacity, benevolence and straightforwardness, and subtlety of mind."
+   ],
+   "civilian": [
+    "In civilian life, the chapter is often read as advice on informed decisions: reliable information from people who know the situation is worth its cost, and decisions made in ignorance can be far more expensive.",
+    "Information gathering and due diligence are modern readings used here to illustrate the chapter."
+   ],
+   "applications": [
+    "Find out the real situation before committing large resources.",
+    "Value information from people with direct knowledge.",
+    "Treat sources of information fairly and keep confidences.",
+    "Check information carefully before acting on it."
+   ],
+   "lab": null,
+   "connections": [
+    [
+     "../art-of-war.html#ch-13",
+     "The full text, Chapter 13",
+     "The same chapter in the full text."
+    ],
+    [
+     "aw-12.html",
+     "AW.12",
+     "The previous chapter."
+    ]
+   ],
+   "refs": [
+    "ws",
+    "giles17405",
+    "giles66706",
+    "ck"
+   ]
   }
  ],
  "all": [
