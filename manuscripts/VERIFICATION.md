@@ -53,5 +53,6 @@ Stories 29 and 30 are kept, as the instruction was not to drop stories; their st
 - Stories 1, 2 and 4: the illustrations approved with the mockup.
 - Story 3: redrawn so that the parents are clearly a mother and a father.
 - Stories 5–27: new illustrations in the same ink-sketch style, each inspected for the story's scene and for the absence of text.
-- Story 17: the lantern in the illustration appears lit, although the story turns on the lantern having gone out. A redraw was attempted but image generation was unavailable.
-- Stories 28–30: not produced; image generation reached its limit for this run.
+- Story 17: redrawn so that the lantern is extinguished, with a thin wisp of smoke, and the passerby bumps into the blind traveler, as the story requires. The earlier illustration showed the lantern lit.
+- Stories 28–30: new illustrations in the same ink-sketch style (Bodhidharma facing the cave wall, Dōgen writing at a low desk, Ryōkan playing with village children beside his begging bowl), inspected for the story's scene and for the absence of text. Their paper tone was gently warmed to match the rest of the set.
+- All 30 illustrations are included, as 1600×1200 WebP files (each under 250 KB) with 400×300 thumbnails.

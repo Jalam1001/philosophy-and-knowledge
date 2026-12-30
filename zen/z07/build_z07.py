@@ -25,7 +25,7 @@ ALT = {
 14: "Ink sketch: Kakua plays a flute standing before a seated Japanese emperor and courtiers in a hall.",
 15: "Ink sketch: Tanzan writes at a low desk beside an inkstone.",
 16: "Ink sketch: Shichiri calmly gestures toward a money chest while a ragged intruder with a sword stands nearby.",
-17: "Ink sketch: on a dark village lane at night, a blind traveler holds a paper lantern while a passerby approaches.",
+17: "Ink sketch: on a village lane, a blind traveler holds an extinguished paper lantern with a thin wisp of smoke while a passerby bumps into him.",
 18: "Ink sketch: a traveler clings to a vine on a cliff and reaches for a strawberry, with a tiger above and another below.",
 19: "Ink sketch: a samurai lowers his sword and bows before the composed Hakuin.",
 20: "Ink sketch: a wealthy merchant presents a cloth bag of coins to Seisetsu in a temple hall.",
@@ -36,6 +36,9 @@ ALT = {
 25: "Ink sketch: a tea master in formal robes stands calmly opposite a swordsman holding a drawn sword in an open courtyard.",
 26: "Ink sketch: the Buddha sits on a rock holding up a flower before an assembly of disciples.",
 27: "Ink sketch: Huineng works a wooden rice-pounding apparatus in a monastery courtyard, sacks of rice around him.",
+28: "Ink sketch: Bodhidharma in a hooded robe sits in meditation facing the bare rock wall of a cave.",
+29: "Ink sketch: Dōgen writes with a brush at a low desk beside a round meditation cushion, a pine tree seen through the open window.",
+30: "Ink sketch: the elderly Ryōkan laughs and reaches for a ball while village children play around him, a begging bowl on the ground.",
 }
 
 def has_img(i):
@@ -58,7 +61,7 @@ HEAD = '''<!doctype html>
   <p class="subtitle">{sub}</p>
 </header>
 '''
-FOOT = '''<footer>Z.07 · Zen Masters and Their Stories · <span lang="zh-Hant" class="zh">禪師故事</span> · <a href="../zen.html#z-07">Zen</a></footer>
+FOOT = '''<footer>Z.07 · Zen Masters and Their Stories · <span lang="zh-Hant" class="zh">禪師故事</span> · <a href="../../zen.html#z-07">Zen</a></footer>
 </div>
 {script}
 </body></html>
@@ -66,7 +69,7 @@ FOOT = '''<footer>Z.07 · Zen Masters and Their Stories · <span lang="zh-Hant" 
 
 def master_label(m):
     ml = m.lower()
-    if ml in ("anonymous", "traditional parable", "four monks", "a nun", "tea master"):
+    if ml in ("anonymous", "traditional parable", "four monks", "a nun", "tea master") or " and " in ml or ml == "mahākāśyapa":
         return e(m)
     return "Zen master · <b>" + e(m) + "</b>" if not ml.startswith("zen") else e(m)
 
@@ -95,10 +98,10 @@ toc_script = '''<script>
     a.addEventListener('click',function(){ try{ sessionStorage.setItem(KEY,String(window.scrollY)); }catch(err){} });
   });
 })();
-<\/script>'''
+</script>'''
 
 toc = HEAD.format(title="Z.07 Zen Masters and Their Stories — 禪師故事", desc="Thirty illustrated Zen stories in English and Chinese, with historical context and references.",
-                  crumb='<a href="../zen.html#z-07">Zen</a> · Z.07', sub=SUB) + f'''
+                  crumb='<a href="../../zen.html#z-07">Zen</a> · Z.07', sub=SUB) + f'''
 <main class="frame"><div class="panel">
 <p class="toc-intro">The 30 Stories · touch a story to open it.<span class="zh" lang="zh-Hant">三十則故事 · 輕觸任一則即可閱讀。</span></p>
 <ol class="toc">
@@ -127,7 +130,7 @@ story_script = '''<script>
     });
   });
 })();
-<\/script>'''
+</script>'''
 
 for i, s in enumerate(S, 1):
     side = []
@@ -152,12 +155,12 @@ for i, s in enumerate(S, 1):
     if s.get('editorial_note'):
         note = f'<dt>Note</dt><dd>{e(s["editorial_note"])}</dd>'
     ml = s['master']
-    if ml in ("Anonymous", "Traditional parable", "Four monks", "A nun", "Tea master"):
+    if ml in ("Anonymous", "Traditional parable", "Four monks", "A nun", "Tea master", "Tanzan and Ekido", "Mokurai and Toyo", "Banzo and Matajuro", "Mahākāśyapa"):
         mline = e(ml)
     else:
         mline = "Zen master · <b>" + e(ml) + "</b>"
     page = HEAD.format(title=f"{i}. {e(s['title'])} — Z.07 Zen Masters and Their Stories", desc=e(s['en'][:150]),
-                       crumb=f'<a href="../zen.html#z-07">Zen</a> · <a class="to-toc" href="index.html">Z.07 Stories</a> · Story {i}', sub=SUB) + f'''
+                       crumb=f'<a href="../../zen.html#z-07">Zen</a> · <a class="to-toc" href="index.html">Z.07 Stories</a> · Story {i}', sub=SUB) + f'''
 <main class="frame"><div class="panel layout">
 <nav class="side" aria-label="The 30 Stories">
 <span class="side-title">The 30 Stories</span>

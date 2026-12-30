@@ -755,7 +755,7 @@
    "illustration": {
     "file": "img/z07-17.webp",
     "thumbnail": "img/z07-17-thumb.webp",
-    "note": "The lantern in this illustration appears lit, although the story turns on the lantern having gone out."
+    "note": "Redrawn so that the lantern is extinguished, with a thin wisp of smoke, as the story requires."
    }
   },
   {
@@ -1224,8 +1224,7 @@
    "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
    "illustration": {
     "file": "img/z07-28.webp",
-    "thumbnail": "img/z07-28-thumb.webp",
-    "status": "not yet produced"
+    "thumbnail": "img/z07-28-thumb.webp"
    }
   },
   {
@@ -1260,8 +1259,7 @@
    "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
    "illustration": {
     "file": "img/z07-29.webp",
-    "thumbnail": "img/z07-29-thumb.webp",
-    "status": "not yet produced"
+    "thumbnail": "img/z07-29-thumb.webp"
    }
   },
   {
@@ -1296,8 +1294,7 @@
    "chinese_text_note": "Modern Traditional Chinese rendering of the English retelling, not a classical source text.",
    "illustration": {
     "file": "img/z07-30.webp",
-    "thumbnail": "img/z07-30-thumb.webp",
-    "status": "not yet produced"
+    "thumbnail": "img/z07-30-thumb.webp"
    }
   }
  ]
