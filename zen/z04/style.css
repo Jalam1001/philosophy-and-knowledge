@@ -311,3 +311,6 @@ section.lab.box,.lab .box{background:rgba(255,250,238,.9)}
 .sig-hint{font-size:17px;font-style:italic;color:var(--ink2);text-align:center;margin:14px 0 0}
 .sci-view{border-left:4px solid #8a6a3a;padding-left:12px;margin-top:14px}
 .significance{margin-top:16px}
+
+/* Keep the breadcrumb clear of the maple-leaf decoration on narrow screens. */
+@media (max-width: 600px){ .mast{padding-top:58px} }
