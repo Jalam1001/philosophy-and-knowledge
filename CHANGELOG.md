@@ -2,6 +2,16 @@
 
 Philosophy and Knowledge by Javed Alam. Live site: https://jalam1001.github.io/philosophy-and-knowledge/
 
+## v0.8.1 (December 30, 2026)
+
+### Z.01 Origins and Evolution
+
+- **New illustrated timeline**, `zen/z01/`: an entrance page with a touch-selectable vertical timeline of 12 milestones, from the Indian Buddhist origins and dhyāna through the coming of Buddhism to China, Bodhidharma, Huineng, the Tang and Song flourishing, the five houses of Chan, Korea and Vietnam, Japan, Eisai and Dōgen, the Rinzai, Sōtō and Ōbaku schools, and the global spread of Zen in the modern era. Each milestone opens its own page (`milestone-01.html` to `milestone-12.html`) with the period and place, English and traditional Chinese titles, its own ink-sketch illustration, an editorial narrative (22 px), principal figures and developments, significance, a “Tradition and history” box that separates the traditional lineage account from historically documented developments, knowledge-graph connections and references. “Return to Timeline” and the browser’s Back button return to the same place in the timeline. The design follows Z.07. There are no Previous, Next or Random buttons and no animation.
+- **References**: a consolidated reference index, `zen/z01/references.html`, lists 22 sources grouped as scholarly encyclopedias (Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy), primary texts in translation (Access to Insight), Chinese primary texts (Wikisource) and general reference, each with the milestones that cite it.
+- **Z.01 card**: in the Interactive experiences part of Z.01 on `zen.html`, the placeholder is replaced by an editorial link, “Origins and Evolution: an illustrated timeline in 12 milestones →”, added through `tools/build_zen.py`. The other nodes, URLs and the supplied landing-page text are unchanged.
+- **Knowledge graph**: 296 nodes and 1,111 connections (was 295 and 1,103). New node “Z.01 — Origins and Evolution: illustrated historical timeline” (`c:z01-timeline`), part of Z.01, with connections to the Z.07 stories, the Z.06 koans, Z.05 Meditation and Zazen, samadhi, Taoism (historical and linguistic background), Z.02 Foundational Teachings, and direct experience (editorial comparison).
+- The PDF is unchanged (305 pages) and does not include the new pages.
+
 ## v0.8 (December 30, 2026)
 
 ### Z.07 Zen Masters and Their Stories
