@@ -7,7 +7,7 @@ The supplied page is kept verbatim, with two mechanical changes:
 Everything the editor adds (banner, node slots, links) carries the class "zen-ed" and is labelled as editorial.
 tools/check_verbatim.py checks the result against the manuscript.
 """
-import base64, pathlib, re
+import base64, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MS = (ROOT / "manuscripts" / "zen-landing-page.html").read_text(encoding="utf-8")
 
@@ -111,71 +111,77 @@ NODES = [
     "Wu wei as restraint rather than avoidance, in an ordinary disagreement. An editorial comparison.")]),
 ]
 
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from zen_nodes_content import NODES_CONTENT, CONNECTIONS
+from html import escape
+
+TITLES = {nid: (code, title) for nid, code, title, _, _ in NODES}
+
 def slots(nid, code, title, prompt, links):
+    c = NODES_CONTENT[nid]
     L = []
     L.append(f'<div class="zen-ed zen-node" data-node="{code}">')
-    L.append(f'<p class="zen-ed-label">Editorial framework for node {code} · content to be supplied</p>')
     # action first: interactive experiences come first
     L.append(f'<div role="group" class="zen-slot zen-slot-interactive" id="{nid}-interactive" aria-labelledby="{nid}-interactive-h">')
-    L.append(f'<h3 id="{nid}-interactive-h"><span class="zen-slot-n">1</span> Interactive experiences</h3>')
+    L.append(f'<h3 id="{nid}-interactive-h"><span class="zen-slot-n">1</span> Interactive experience</h3>')
     L.append(f'<div class="zen-interactive-container" data-interactive-slot="{code}" id="{nid}-interactive-slot">')
-    if nid == "z-04":
-        L.append('<p class="zen-exp-link"><a href="zen/z04/index.html">Direct Experience: an experiential laboratory in six exercises →</a></p>')
-        L.append('<p class="zen-why">Editorial link. Opens the laboratory written for this monograph: attentive listening, looking without labeling, sensory awareness, observation and interpretation, silence, and change. The philosophical significance of each exercise is revealed after it is done. Use the browser’s Back button to return.</p>')
-    elif nid == "z-08":
-        L.append('<p class="zen-exp-link"><a href="zen/z08/index.html">Zen in Everyday Life: twelve everyday practices →</a></p>')
-        L.append('<p class="zen-why">Editorial link. Opens the collection written for this monograph: mindful eating, tea, walking, gardening, cooking, work, listening, simplicity, art, acceptance, silence and living in the present, each with a practical activity. Use the browser’s Back button to return.</p>')
-    elif nid == "z-05":
-        L.append('<p class="zen-exp-link"><a href="zen/z05/index.html">Meditation and Zazen: a daily practice environment →</a></p>')
-        L.append('<p class="zen-why">Editorial link. Opens the practice environment written for this monograph: sitting postures including a chair, guided zazen, natural breathing awareness, shikantaza, walking meditation, and a timer with optional bells and a silent mode. Use the browser’s Back button to return.</p>')
-    elif nid == "z-03":
-        L.append('<p class="zen-exp-link"><a href="zen/z03/index.html">Mind and Consciousness: an interactive laboratory in six experiences →</a></p>')
-        L.append('<p class="zen-why">Editorial link. Opens the laboratory written for this monograph: selective attention, optical illusions, attention switching, labeling, observing thoughts, and awareness and the sense of self. Each experience is followed by a short explanation that separates scientific findings from Zen interpretation. Use the browser’s Back button to return.</p>')
-    elif nid == "z-02":
-        L.append('<p class="zen-exp-link"><a href="zen/z02/index.html">Foundational Teachings: 14 teachings in five illustrated themes →</a></p>')
-        L.append('<p class="zen-why">Editorial link. Opens the illustrated collection of foundational teachings written for this monograph; each teaching begins with a short exercise, and distinguishes foundational Buddhist teachings from concepts especially associated with Chan and Zen. Use the browser’s Back button to return.</p>')
-    elif nid == "z-01":
-        L.append('<p class="zen-exp-link"><a href="zen/z01/index.html">Origins and Evolution: an illustrated timeline in 12 milestones →</a></p>')
-        L.append('<p class="zen-why">Editorial link. Opens the illustrated historical timeline of Zen, from Indian Buddhist origins to the modern world, written for this monograph; each milestone has its own page with sources. Use the browser’s Back button to return.</p>')
-    elif nid == "z-07":
-        L.append('<p class="zen-exp-link"><a href="zen/z07/index.html">Zen Masters and Their Stories: 30 illustrated stories →</a></p>')
-        L.append('<p class="zen-why">Editorial link. Opens the illustrated collection of 30 Zen stories, each in English and Chinese, with historical context and references. Use the browser’s Back button to return.</p>')
-    elif nid == "z-06":
-        L.append('<p class="zen-exp-link"><a href="zen/z06-koans.html">Koans and Inquiry: the 48 cases of <i>The Gateless Gate</i> →</a></p>')
-        L.append('<p class="zen-why">Editorial link. Opens the introduction to the koan experience supplied for this node; from there, “Enter the 48 koans” opens the experience. Use the browser’s Back button to return.</p>')
-    else:
-        L.append('<p class="zen-ph">Placeholder. Interactive experiences for this node will be placed in this container when they are supplied.</p>')
+    L.append('<div class="zen-exp-card">')
+    L.append(f'<a class="zen-exp-thumb" href="{c["href"]}" tabindex="-1" aria-hidden="true"><img src="{c["img"]}" alt="" width="400" height="300" loading="lazy" decoding="async"></a>')
+    L.append('<div class="zen-exp-body">')
+    L.append(f'<p class="zen-exp-link"><a class="zen-btn" href="{c["href"]}">{escape(c["exp"])} →</a></p>')
+    L.append(f'<p class="zen-why">{escape(c["exp_desc"])}</p>')
+    if nid == "z-06":
+        L.append('<p class="zen-exp-extra"><a href="zen/z06-koan-experience.html">Go straight to the Koan Library: all 48 koans →</a> · <a href="zen/z06-koan-experience.html">Koan 1: Mu (Zhaozhou’s dog)</a></p>')
+    L.append('</div></div>')
     L.append('</div></div>')
     L.append(f'<div role="group" class="zen-slot" id="{nid}-abstract" aria-labelledby="{nid}-abstract-h">')
     L.append(f'<h3 id="{nid}-abstract-h"><span class="zen-slot-n">2</span> Brief abstract</h3>')
-    L.append('<p class="zen-ph">Placeholder. A brief abstract for this node will be added when it is supplied. The sentence above, from the supplied landing page, describes the node\'s scope.</p>')
+    L.append(f'<p>{escape(c["abstract"])}</p>')
     L.append('</div>')
     L.append(f'<div role="group" class="zen-slot" id="{nid}-theory" aria-labelledby="{nid}-theory-h">')
-    L.append(f'<h3 id="{nid}-theory-h"><span class="zen-slot-n">3</span> Theoretical knowledge</h3>')
-    L.append('<p class="zen-ph">Placeholder. Theoretical knowledge for this node will be added when it is supplied.</p>')
+    L.append(f'<h3 id="{nid}-theory-h"><span class="zen-slot-n">3</span> About this node</h3>')
+    for p in c["theory"]:
+        L.append(f'<p>{escape(p)}</p>')
     L.append('</div>')
     L.append(f'<div role="group" class="zen-slot" id="{nid}-references" aria-labelledby="{nid}-references-h">')
     L.append(f'<h3 id="{nid}-references-h"><span class="zen-slot-n">4</span> Open references</h3>')
-    L.append('<p class="zen-ph">Placeholder. Open references for this node will be added when they are supplied.</p>')
+    L.append('<ul class="zen-refs">')
+    for label, href, kind in c["refs"]:
+        L.append(f'<li><a href="{href}" target="_blank" rel="noopener">{escape(label)}</a> <span class="zen-ref-kind">{escape(kind)}</span></li>')
+    L.append('</ul>')
+    if c["refs_page"]:
+        L.append(f'<p class="zen-refs-more"><a href="{c["refs_page"]}">Full reference list for {code} →</a></p>')
+    elif nid == "z-07":
+        L.append('<p class="zen-refs-more">Each story page lists its own sources.</p>')
+    L.append('<p class="zen-ref-note">All links are free to read. Free access does not mean a text is licensed for reuse; please follow each site’s terms.</p>')
     L.append('</div>')
     L.append(f'<div role="group" class="zen-slot" id="{nid}-assessment" aria-labelledby="{nid}-assessment-h">')
-    L.append(f'<h3 id="{nid}-assessment-h"><span class="zen-slot-n">5</span> Assessment and reflection</h3>')
-    L.append('<p class="zen-ph">Placeholder. Assessment for this node will be added when it is supplied. Until then, a reflection prompt:</p>')
+    L.append(f'<h3 id="{nid}-assessment-h"><span class="zen-slot-n">5</span> Reflection</h3>')
     L.append(f'<p class="zen-prompt">{prompt}</p>')
+    L.append('<ul class="zen-assess">' + ''.join(f'<li>{escape(q)}</li>' for q in c["assess"]) + '</ul>')
     L.append(f'<div class="zen-feedback" data-feedback="{nid}" hidden><p class="zen-fb-q" id="{nid}-fb-q">Was this node useful to you?</p>'
              f'<div class="zen-fb-btns" role="group" aria-labelledby="{nid}-fb-q">'
              f'<button type="button" data-v="yes" aria-pressed="false">Yes</button>'
              f'<button type="button" data-v="partly" aria-pressed="false">Partly</button>'
              f'<button type="button" data-v="no" aria-pressed="false">Not yet</button></div>'
              f'<p class="zen-fb-status" role="status" aria-live="polite"></p>'
-             f'<p class="zen-fb-note">Your answer stays in this browser only. Nothing is sent anywhere.</p></div>')
+             f'<p class="zen-fb-note">Your answer stays in this browser only. Nothing is sent anywhere, and it is not counted as audience statistics.</p></div>')
     L.append('</div>')
     L.append(f'<div role="group" class="zen-slot zen-related" id="{nid}-related" aria-labelledby="{nid}-related-h">')
-    L.append(f'<h3 id="{nid}-related-h">Connections in this monograph <span class="zen-ed-small">(editorial)</span></h3>')
+    L.append(f'<h3 id="{nid}-related-h">Connections in this book</h3>')
     L.append('<ul>')
     for label, href, why in links:
         L.append(f'<li><a href="{href}">{label}</a><span class="zen-why">{why}</span></li>')
     L.append('</ul>')
+    sib = []
+    for s, t, why in CONNECTIONS:
+        if s == nid or t == nid:
+            other = t if s == nid else s
+            oc, ot = TITLES[other]
+            sib.append(f'<li><a href="#{other}">{oc} {escape(ot)}</a><span class="zen-why">{escape(why)}</span></li>')
+    if sib:
+        L.append(f'<p class="zen-sib-h">Related Zen nodes</p><ul class="zen-sib">{"".join(sib)}</ul>')
     L.append(f'<p class="zen-graph-link"><a href="knowledge-graph.html#n=c%3A{nid}">See {code} in the knowledge graph</a></p>')
     L.append('</div>')
     L.append('</div>')
@@ -186,28 +192,99 @@ for nid, code, title, prompt, links in NODES:
     assert len(pat.findall(inner)) == 1, nid
     inner = pat.sub(lambda mm: mm.group(1) + "\n" + slots(nid, code, title, prompt, links) + "\n" + mm.group(2), inner, count=1)
 
-# editorial navigation: the eight nodes, in the order of their identifiers (not a learning sequence)
+# v1.3: the supplied page carried notices written while the nodes were still to be filled. The experiences now
+# exist, so those notices are replaced with visitor wording (the manuscript itself is kept unchanged).
+PLANNED = '<p class="tag">Interactive experiences: planned<br>Theoretical knowledge: planned<br>Open references and assessment: planned</p>'
+assert inner.count(PLANNED) == 8
+for nid, code, title, _, _ in NODES:
+    c = NODES_CONTENT[nid]
+    inner = inner.replace(f'<details id="{nid}">', f'<details id="{nid}">', 1)
+# replace each planned notice, in order, with a direct link to that node's experience
+for nid, code, title, _, _ in NODES:
+    c = NODES_CONTENT[nid]
+    repl = f'<p class="zen-ed zen-open"><a href="{c["href"]}">Open {code}: {escape(c["exp"])} →</a></p>'
+    inner = inner.replace(PLANNED, repl, 1)
+OLD_TAP = '<p class="muted">Tap any node to explore its scope. Content will be added progressively, beginning with interactive experiences.</p>'
+assert inner.count(OLD_TAP) == 1
+inner = inner.replace(OLD_TAP, '<p class="muted">Tap any node to read about it, open its interactive experience, and find its references.</p>')
+OLD_LIVING = 'Each node will progressively incorporate interactive experiences, theoretical explanations, visual material, original sources and opportunities for reflection.'
+assert inner.count(OLD_LIVING) == 1
+inner = inner.replace(OLD_LIVING, 'Each node brings together interactive experiences, theoretical explanations, visual material, original sources and opportunities for reflection.')
+
+# entrance: illustrated ways in, placed after the supplied header
+cards = []
+for nid, code, title, _, _ in NODES:
+    c = NODES_CONTENT[nid]
+    cards.append(f'<li><a href="{c["href"]}"><img src="{c["img"]}" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="zen-card-code">{code}</span><span class="zen-card-title">{escape(title)}</span><span class="zen-card-exp">{escape(c["exp"])}</span></a></li>')
+entrance = f'''<section class="zen-ed zen-enter no-listen" id="zen-enter" aria-labelledby="zen-enter-h">
+<h2 id="zen-enter-h">Begin with experience</h2>
+<p>Each of the eight nodes opens with an interactive experience: an illustrated timeline, short exercises, laboratories, a practice environment with a timer, the koan experience and illustrated stories. Choose one, or start with the koans.</p>
+<p class="zen-cta"><a class="zen-btn zen-btn-primary" href="zen/z06-koan-experience.html">Enter the Koan Library: 48 koans →</a> <a class="zen-btn" href="zen/z06-koans.html">About koans and inquiry</a> <a class="zen-btn" href="zen/z05/index.html">Meditation and zazen</a> <a class="zen-btn" href="#zen-map">Map of the eight nodes</a></p>
+<ul class="zen-cards">
+{chr(10).join(cards)}
+</ul>
+</section>'''
+inner = inner.replace('</header>', '</header>' + entrance, 1)
+
+# node navigation
 nav_items = "\n".join(f'<li><a href="#{nid}"><span class="zen-nav-code">{code}</span> {title}</a></li>' for nid, code, title, _, _ in NODES)
 node_nav = f'''<nav class="zen-ed zen-node-nav no-listen" id="zen-nodes" aria-labelledby="zen-nodes-h">
-<p class="zen-ed-label" id="zen-nodes-h">Editorial navigation · the eight knowledge nodes</p>
+<p class="zen-ed-label" id="zen-nodes-h">The eight knowledge nodes</p>
 <ol>
 {nav_items}
 </ol>
-<p class="zen-nav-note">The identifiers Z.01–Z.08 are permanent. Their numbering does not set a development or learning sequence.</p>
+<p class="zen-nav-note">Explore the nodes in any order. The numbering does not set a learning sequence.</p>
 </nav>'''
 inner = inner.replace('<div class="grid">', node_nav + '\n<div class="grid">', 1)
 
-banner = '''<aside class="note editorial-banner zen-ed no-listen" id="editorial-banner" aria-label="Editorial note on the Zen landing page">
-<p class="tag">Editorial note</p>
-<p>The landing page below, from its heading to its closing line, is the Zen landing page supplied by Javed Alam, kept as supplied. One heading was changed as instructed: Z.07, which read “Z.07 — Zen Masters and Texts”, now reads “Z.07 — Zen Masters and Their Stories”. The poster is the supplied image, stored as a separate file instead of embedded in the page; the image itself is unchanged, so it still shows the earlier label “Z.07 Zen Masters &amp; Texts”.</p>
-<p>Everything marked “Editorial” was added by the editor for this edition: this note, the node navigation, and inside each node the five parts (interactive experiences, brief abstract, theoretical knowledge, open references, and assessment and reflection), which are placeholders until their content is supplied, and the links to other parts of the monograph. Those links are connections and comparisons drawn by the editor, not claims that one tradition influenced another, and not statements by Javed Alam.</p>
-</aside>'''
+# connection map, before the closing section
+map_nodes = []
+for nid, code, title, _, _ in NODES:
+    outs = []
+    for s, t, why in CONNECTIONS:
+        if s == nid or t == nid:
+            other = t if s == nid else s
+            oc, ot = TITLES[other]
+            outs.append(f'<li><a href="#{other}"><span class="zen-nav-code">{oc}</span> {escape(ot)}</a><span class="zen-why">{escape(why)}</span></li>')
+    map_nodes.append(f'<li class="zen-map-node"><details><summary><span class="zen-nav-code">{code}</span> {escape(title)}</summary><ul>{"".join(outs)}</ul><p><a href="#{nid}">Open {code} on this page</a> · <a href="{NODES_CONTENT[nid]["href"]}">Go to its experience</a></p></details></li>')
+zen_map = f'''<section class="zen-ed zen-map no-listen" id="zen-map" aria-labelledby="zen-map-h">
+<h2 id="zen-map-h">How the eight nodes connect</h2>
+<p>The nodes are linked by shared themes, practices and stories. Touch a node to see what it connects to. These connections are also in the <a href="knowledge-graph.html#n=c%3Azen">knowledge graph of the whole book</a>.</p>
+<ol class="zen-map-list">
+{chr(10).join(map_nodes)}
+</ol>
+</section>'''
+assert inner.count('<section><h2>A living knowledge space</h2>') == 1
+inner = inner.replace('<section><h2>A living knowledge space</h2>', zen_map + '\n<section><h2>A living knowledge space</h2>', 1)
 
-closing = '''<aside class="note zen-ed no-listen" id="zen-graph" aria-label="Editorial: Zen in the knowledge graph">
-<p class="tag">Editorial addition</p>
+# literature and references overview
+lit = []
+for nid, code, title, _, _ in NODES:
+    c = NODES_CONTENT[nid]
+    target = c["refs_page"] or f'#{nid}-references'
+    lit.append(f'<li><a href="{target}"><span class="zen-nav-code">{code}</span> {escape(title)}</a></li>')
+literature = f'''<section class="zen-ed zen-literature no-listen" id="zen-literature" aria-labelledby="zen-lit-h">
+<h2 id="zen-lit-h">Literature and references</h2>
+<p>The references draw on classical Buddhist and Chan texts, scholarly encyclopedias, research on attention and meditation, and comparative philosophy elsewhere in this book. Each node lists selected references in its “Open references” part.</p>
+<ul class="zen-lit-list">
+{chr(10).join(lit)}
+</ul>
+<p>Across the book: <a href="readings.html">suggested readings</a> · <a href="questions.html#theme-zen">start with a question about Zen</a> · <a href="chinese-classics.html">the Chinese classics map</a>.</p>
+</section>'''
+
+closing = literature + '''
+<aside class="note zen-ed no-listen" id="zen-graph" aria-label="Zen in the knowledge graph">
 <p>Zen and its eight nodes are part of the <a href="knowledge-graph.html#n=c%3Azen">knowledge graph of the whole book</a>, connected to related passages elsewhere in the monograph. <a href="questions.html#theme-zen">Start with a question</a> about Zen.</p>
 </aside>
 <p class="zen-back no-listen"><a href="#zen">Back to the top of the Zen page</a></p>'''
+
+# machine-readable description of the eight nodes
+ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Zen: Experience, Explore, Understand",
+      "url": "https://jalam1001.github.io/philosophy-and-knowledge/zen.html",
+      "hasPart": [{"@type": "CreativeWork", "identifier": code, "name": f"{code} — {title}",
+                   "url": "https://jalam1001.github.io/philosophy-and-knowledge/" + NODES_CONTENT[nid]["href"],
+                   "description": NODES_CONTENT[nid]["abstract"]} for nid, code, title, _, _ in NODES]}
+ldscript = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
 
 script = '''<script>
 (function(){
@@ -252,7 +329,6 @@ script = '''<script>
 </script>'''
 
 out = f'''<div class="zen-wrap">
-{banner}
 <div class="zen-page manuscript" id="manuscript">
 {inner}
 </div>
@@ -262,8 +338,8 @@ out = f'''<div class="zen-wrap">
 /* Supplied Zen landing page CSS, scoped to .zen-page (manuscripts/zen-landing-page.html) */
 {scope(style)}
 </style>
+{ldscript}
 {script}
 '''
 (ROOT / "src" / "zen.html").write_text(out, encoding="utf-8")
 print("wrote src/zen.html", len(out))
-print(scope(style))

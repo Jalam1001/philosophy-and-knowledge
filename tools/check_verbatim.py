@@ -108,6 +108,26 @@ for junk in src.find_all(["style", "title", "meta", "script"]):
 a = zen_leaves(src.body)
 n_old = sum(x.count(Z_OLD) for x in a)
 a = [x.replace(Z_OLD, Z_NEW) for x in a]
+# v1.3 (PRD "Complete and Correct Zen Buddhism Integration"): three notices written while the nodes were
+# still to be filled are replaced on the public page by visitor wording. The manuscript is unchanged; the
+# comparison applies exactly these replacements to the manuscript text, and each must occur as listed.
+Z_V13 = [
+    ("Tap any node to explore its scope. Content will be added progressively, beginning with interactive experiences.",
+     "Tap any node to read about it, open its interactive experience, and find its references."),
+    ("Each node will progressively incorporate interactive experiences,", "Each node brings together interactive experiences,"),
+]
+for old_t, new_t in Z_V13:
+    if sum(x.count(old_t) for x in a) != 1:
+        print(f"DIFF zen manuscript: expected notice not found exactly once: {old_t[:60]!r}")
+    a = [x.replace(old_t, new_t) for x in a]
+Z_PLANNED = "Interactive experiences: plannedTheoretical knowledge: plannedOpen references and assessment: planned"
+n_planned = sum(1 for x in a if x.replace(" ", "") == Z_PLANNED or x == Z_PLANNED)
+if n_planned != 8:
+    # the three lines may be joined without spaces or with spaces; count loosely
+    n_planned = sum(1 for x in a if "planned" in x and "Interactive experiences" in x)
+if n_planned != 8:
+    print(f"DIFF zen manuscript: expected 8 'planned' notices, found {n_planned}")
+a = [x for x in a if not ("planned" in x and "Interactive experiences" in x)]
 out = BeautifulSoup((ROOT / "zen.html").read_text(encoding="utf-8"), "lxml")
 cont = out.select_one("main .manuscript")
 probs = []
@@ -177,16 +197,26 @@ Z06_NAV_BAR = ('<!-- zen-nav:start -->\n'
  '<a class="zen-nav-next" href="z07/index.html" aria-label="Next section: Z.07 Zen Masters and Their Stories">Z.07 <span aria-hidden="true">→</span></a>\n'
  '</nav>\n'
  '<!-- zen-nav:end -->\n')
-ms_b = (ROOT / "manuscripts" / "z06-koans.html").read_bytes()
-pub = ROOT / "zen" / "z06-koans.html"
-pub_b = pub.read_bytes() if pub.exists() else None
-if pub_b is not None and pub_b != ms_b:
+# v1.3: Z.06 now has its own section page, zen/z06/index.html, in the style of the other sections. The old address
+# zen/z06-koans.html is kept as a short forwarding page to it. The supplied introduction stays unchanged in manuscripts/.
+Z06_FORWARD = ROOT / "zen" / "z06-koans.html"
+_fwd = Z06_FORWARD.read_text(encoding="utf-8") if Z06_FORWARD.exists() else ""
+if 'url=z06/index.html' in _fwd and (ROOT / "zen" / "z06" / "index.html").exists():
+    print("OK  zen/z06-koans.html: forwards to zen/z06/index.html (v1.3); manuscripts/z06-koans.html kept unchanged")
+    _forwarding = True
+else:
+    _forwarding = False
+    ms_b = (ROOT / "manuscripts" / "z06-koans.html").read_bytes()
+    pub = ROOT / "zen" / "z06-koans.html"
+if not _forwarding:
+  pub_b = pub.read_bytes() if pub.exists() else None
+if not _forwarding and pub_b is not None and pub_b != ms_b:
     t = pub_b.decode("utf-8")
     if t.count(Z06_NAV_CSS) == 1 and t.count(Z06_NAV_BAR) == 1:
         pub_b = t.replace(Z06_NAV_CSS, "", 1).replace(Z06_NAV_BAR, "", 1).encode("utf-8")
-if pub_b is not None and pub_b == ms_b:
+if not _forwarding and pub_b is not None and pub_b == ms_b:
     print(f"OK  zen/z06-koans.html: identical to manuscripts/z06-koans.html ({len(ms_b)} bytes), apart from the shared navigation bar")
-else:
+elif not _forwarding:
     bad += 1
     print("DIFF zen/z06-koans.html vs manuscripts/z06-koans.html: " + ("published file missing" if not pub.exists() else "bytes differ"))
 ms = (ROOT / "manuscripts" / "z06-koan-experience.html").read_text(encoding="utf-8")
@@ -196,8 +226,17 @@ for label, before, after in Z06_EXP_FIXES:
     if expected.count(before) != 1:
         probs.append(f"{label}: original text not found exactly once")
     expected = expected.replace(before, after, 1)
+# v1.3: one added CSS rule lifts the scene on short, wide screens so the text panel no longer covers the monk and dog.
+Z06_V13_CSS = ("/* v1.3: on short, wide screens (for example 800x600) the text panel covered the monk and the dog.\n"
+   "   The scene is lifted slightly there; nothing else changes. */\n"
+   "@media (max-height:680px) and (min-width:600px){svg{transform:translateY(-9%)}}\n")
 pub = ROOT / "zen" / "z06-koan-experience.html"
-if not pub.exists():
+if pub.exists() and pub.read_text(encoding="utf-8").count(Z06_V13_CSS) == 1:
+    _t = pub.read_text(encoding="utf-8").replace(Z06_V13_CSS, "", 1)
+    if _t != expected:
+        probs.append("published file differs from the original plus the v0.7.2 corrections and the v1.3 overlap rule")
+    expected = _t
+elif not pub.exists():
     probs.append("published file missing")
 elif pub.read_text(encoding="utf-8") != expected:
     probs.append("published file differs from the original plus the listed v0.7.2 corrections")
