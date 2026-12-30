@@ -1,0 +1,343 @@
+{
+ "references": {
+  "sep-buddha": {"label": "Stanford Encyclopedia of Philosophy: Buddha", "url": "https://plato.stanford.edu/entries/buddha/"},
+  "iep-buddha": {"label": "Internet Encyclopedia of Philosophy: Buddha", "url": "https://iep.utm.edu/buddha/"},
+  "ati-mn26": {"label": "Access to Insight: Ariyapariyesanā Sutta (MN 26), The Noble Search, translated by Thanissaro Bhikkhu", "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.026.than.html"},
+  "ati-sn56": {"label": "Access to Insight: Dhammacakkappavattana Sutta (SN 56.11), Setting the Wheel of Dhamma in Motion, translated by Thanissaro Bhikkhu", "url": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"},
+  "ati-mn118": {"label": "Access to Insight: Ānāpānasati Sutta (MN 118), Mindfulness of Breathing, translated by Thanissaro Bhikkhu", "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.118.than.html"},
+  "ati-dn2": {"label": "Access to Insight: Sāmaññaphala Sutta (DN 2), The Fruits of the Contemplative Life, translated by Thanissaro Bhikkhu", "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html"},
+  "sep-nagarjuna": {"label": "Stanford Encyclopedia of Philosophy: Nāgārjuna", "url": "https://plato.stanford.edu/entries/nagarjuna/"},
+  "sep-madhyamaka": {"label": "Stanford Encyclopedia of Philosophy: Madhyamaka", "url": "https://plato.stanford.edu/entries/madhyamaka/"},
+  "sep-chan": {"label": "Stanford Encyclopedia of Philosophy: Chan Buddhism", "url": "https://plato.stanford.edu/entries/buddhism-chan/"},
+  "sep-jpzen": {"label": "Stanford Encyclopedia of Philosophy: Japanese Zen Buddhist Philosophy", "url": "https://plato.stanford.edu/entries/japanese-zen/"},
+  "sep-kb": {"label": "Stanford Encyclopedia of Philosophy: Korean Buddhism", "url": "https://plato.stanford.edu/entries/korean-buddhism/"},
+  "ws-platform": {"label": "Wikisource (Chinese): 六祖壇經, the Platform Sutra of the Sixth Patriarch", "url": "https://zh.wikisource.org/wiki/六祖壇經"},
+  "ws-lamp": {"label": "Wikisource (Chinese): 景德傳燈錄, the Jingde Record of the Transmission of the Lamp", "url": "https://zh.wikisource.org/wiki/景德傳燈錄"},
+  "wp-zen": {"label": "Wikipedia: Zen", "url": "https://en.wikipedia.org/wiki/Zen"},
+  "wp-five": {"label": "Wikipedia: Five Houses of Chan", "url": "https://en.wikipedia.org/wiki/Five_Houses_of_Chan"},
+  "wp-seon": {"label": "Wikipedia: Korean Seon", "url": "https://en.wikipedia.org/wiki/Korean_Seon"},
+  "wp-thien": {"label": "Wikipedia: Thiền", "url": "https://en.wikipedia.org/wiki/Thi%E1%BB%81n"},
+  "wp-jpzen": {"label": "Wikipedia: Japanese Zen", "url": "https://en.wikipedia.org/wiki/Japanese_Zen"},
+  "wp-eisai": {"label": "Wikipedia: Eisai", "url": "https://en.wikipedia.org/wiki/Eisai"},
+  "wp-dogen": {"label": "Wikipedia: Dōgen", "url": "https://en.wikipedia.org/wiki/D%C5%8Dgen"},
+  "wp-us": {"label": "Wikipedia: Zen in the United States", "url": "https://en.wikipedia.org/wiki/Zen_in_the_United_States"},
+  "wp-vn": {"label": "Wikipedia: Buddhism in Vietnam", "url": "https://en.wikipedia.org/wiki/Buddhism_in_Vietnam"}
+ },
+ "milestones": [
+  {
+   "en": "Indian Buddhist Origins and Meditation Traditions",
+   "zh": "印度佛教的起源與禪修傳統",
+   "period": "c. 5th century BCE",
+   "place": "Northern India (the Gangetic plain, in today’s India and Nepal)",
+   "alt": "Ink sketch: the Buddha sits in meditation beneath a large tree in a forest grove while disciples in plain robes sit around him.",
+   "narrative": [
+    "Zen began in China, but it traces its roots to the Buddha, the teacher whose awakening gave Buddhism its name. Tradition places him in the 6th and 5th centuries BCE; many scholars now think he died around 405 BCE. Born into the Śākya clan near the present border of India and Nepal, he left home as a young man to look for a way out of suffering. After studying with wandering teachers and trying severe austerities, he reached awakening through meditation and insight, and spent the rest of his life teaching.",
+    "Meditation was part of this path from the start. The early discourses describe the stages of meditative absorption (Pali jhāna, Sanskrit dhyāna) and practices such as mindfulness of breathing. The Sanskrit word dhyāna later became the Chinese chán (禪), the Korean seon, the Vietnamese thiền and the Japanese zen."
+   ],
+   "figures": [
+    ["Siddhartha Gautama, the Buddha", "The teacher whose awakening and teaching are the starting point of the whole tradition."],
+    ["The early monastic community", "Monks and nuns who memorized and passed on the discourses, later written down in the Pali Nikāyas and the Chinese Āgamas."],
+    ["Meditation teachers of early Buddhism", "The early texts set out absorption (jhāna), mindfulness and insight as disciplines of training."]
+   ],
+   "significance": "Zen understands itself as a continuation of the Buddha’s awakening. Its name, its stress on meditation and its aim of liberation from suffering all come from this Indian beginning.",
+   "tradition": "The life of the Buddha is told in traditional biographies full of miraculous events, such as his birth and the wonders around his awakening. These are religious narratives.",
+   "documented": "That a teacher called the Buddha lived and taught in northern India, and that his followers formed monastic communities, is accepted by historians. His exact dates are still debated, and the earliest surviving texts were written down centuries after his death.",
+   "connections": [
+    ["../../zen.html#z-05", "Z.05 — Meditation and Zazen", "Meditation in Zen grows out of the Indian practice of dhyāna."],
+    ["../../knowledge-graph.html#n=c%3Asamadhi", "Samadhi, in the knowledge graph", "Meditative absorption, a central term of Indian Buddhist meditation."],
+    ["../../knowledge-graph.html#n=c%3Abreath-attention", "Breath and attention, in the knowledge graph", "Mindfulness of breathing, described in the early discourses."],
+    ["../z07/story-26.html", "Z.07, story 26: The Flower Sermon", "The traditional story of the Buddha passing his insight to Mahākāśyapa without words."]
+   ],
+   "refs": ["sep-buddha", "iep-buddha", "ati-mn26", "ati-sn56", "ati-mn118", "ati-dn2"]
+  },
+  {
+   "en": "Dhyāna and the Development of Mahāyāna Buddhism",
+   "zh": "禪那與大乘佛教的發展",
+   "period": "c. 1st century BCE – 5th century CE",
+   "place": "India and the Buddhist lands of Central Asia",
+   "alt": "Ink sketch: one monk meditates in a rock-cut cave shrine carved with a lotus, while another reads palm-leaf manuscripts by an oil lamp.",
+   "narrative": [
+    "In the centuries after the Buddha, Buddhism spread across India and divided into several schools. Around the beginning of the Common Era a new movement appeared, later called Mahāyāna, the “Great Vehicle”. It set out the ideal of the bodhisattva, who seeks awakening for the sake of all beings, and produced new scriptures such as the Perfection of Wisdom (Prajñāpāramitā) sutras, the Lotus Sutra and the Vimalakīrti Sutra.",
+    "Meditation, dhyāna, was cultivated in both older and newer traditions. Indian monks lived in monasteries and rock-cut cave complexes, and texts on meditation were later carried to China. Mahāyāna thought also gave later Chan some of its central ideas: emptiness (śūnyatā), taught by the philosopher Nāgārjuna (about 150–250 CE), and Buddha-nature, the potential for awakening in all beings."
+   ],
+   "figures": [
+    ["Nāgārjuna (c. 150–250 CE)", "The most important Buddhist philosopher after the Buddha; his teaching of emptiness shaped Mahāyāna thought across Asia."],
+    ["The bodhisattva ideal", "The aim of awakening for the benefit of all beings, central to Mahāyāna and to Zen."],
+    ["Translators and cave monasteries", "Manuscripts, cave temples and meditation teachers carried Indian Buddhism toward Central Asia and China."]
+   ],
+   "significance": "Zen is a Mahāyāna tradition. Its language of emptiness, Buddha-nature, nonduality and compassion comes largely from Mahāyāna scriptures, and its name comes from dhyāna.",
+   "tradition": "Mahāyāna scriptures present themselves as the word of the Buddha, often taught to great assemblies of bodhisattvas. Tradition also traces a silent mind-to-mind transmission from the Buddha to Mahākāśyapa.",
+   "documented": "Scholars date the earliest Mahāyāna texts to around the beginning of the Common Era, on the evidence of manuscripts, translations and inscriptions. The silent transmission story is first recorded much later, in China.",
+   "connections": [
+    ["../../zen.html#z-02", "Z.02 — Foundational Teachings", "Emptiness, Buddha-nature and nonduality are among the teachings explored in Z.02."],
+    ["../../knowledge-graph.html#n=c%3Azen", "Zen, in the knowledge graph", "Zen is described there as a contemplative tradition rooted in Mahāyāna Buddhism."],
+    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "Several koans of The Gateless Gate turn on Mahāyāna ideas such as Buddha-nature."]
+   ],
+   "refs": ["sep-nagarjuna", "sep-madhyamaka", "sep-chan"]
+  },
+  {
+   "en": "The Transmission of Buddhism into China",
+   "zh": "佛教傳入中國",
+   "period": "1st – 6th century CE",
+   "place": "China, reached along the Silk Roads of Central Asia and by sea",
+   "alt": "Ink sketch: a monk carrying a bundle of manuscripts arrives with a pack horse at the gate of an early Chinese Buddhist temple, welcomed by Chinese monks.",
+   "narrative": [
+    "Buddhism first entered China in the later Han dynasty (206 BCE – 220 CE), along with growing trade across Eurasia. Foreign monks, many from Central Asia and India, brought scriptures, images and meditation practices. The first Chinese name for Buddhism was the “teaching of the images”, because its statues and paintings were so striking.",
+    "Translation made Buddhism Chinese. Teams of foreign and Chinese translators rendered Indian texts into Chinese, sometimes borrowing words from Daoism, such as dao for the Buddhist path. The Kuchean monk Kumārajīva (early 5th century) led a famous translation bureau at Chang’an. After the fall of the Han, Buddhism spread widely; by the sixth century, according to the Stanford Encyclopedia, over two million people in China were ordained as monks and nuns."
+   ],
+   "figures": [
+    ["An Shigao (2nd century CE)", "A Parthian monk remembered among the earliest translators of Buddhist texts into Chinese."],
+    ["Kumārajīva (344–413)", "Translator of the Lotus Sutra, the Diamond Sutra and other key Mahāyāna texts into Chinese."],
+    ["Dao’an and later Chinese scholars", "Chinese monks who organized catalogues, commentaries and communities around the translated scriptures."]
+   ],
+   "significance": "Chan grew up in a China where Buddhism had already been translated, studied and debated for centuries. The Chinese Buddhist canon, and the meeting of Buddhist and Chinese thought, formed the setting in which Chan took shape.",
+   "tradition": "A popular legend tells that Emperor Ming of the Han dreamed of a golden man and sent envoys west, who returned with scriptures carried on a white horse, leading to the founding of the White Horse Temple at Luoyang.",
+   "documented": "Historians agree that Buddhism was present in China by the later Han dynasty, but the exact date and route of its arrival are unknown. The White Horse story is a later tradition.",
+   "connections": [
+    ["../../reason-revelation-experience.html#chan-dao", "Chan Buddhism and Daoist language (essay 3)", "Early translators borrowed Daoist terms; shared vocabulary is not shared doctrine."],
+    ["../../chinese-classics.html", "The Chinese classics map", "The Tao Te Ching and other classics of the Chinese world in which Buddhism took root."],
+    ["../../knowledge-graph.html#n=c%3Ataoism", "Taoism, in the knowledge graph", "Linked to Z.01 as historical and linguistic background."]
+   ],
+   "refs": ["sep-chan"]
+  },
+  {
+   "en": "Bodhidharma and the Traditional Origins of Chan",
+   "zh": "菩提達摩與禪宗的傳統起源",
+   "period": "Late 5th – early 6th century CE",
+   "place": "Northern and southern China; tradition says Bodhidharma came from India or Central Asia",
+   "alt": "Ink sketch: Bodhidharma, a bearded monk in a hooded robe, sits in meditation on a rock on a misty mountainside near a small mountain monastery.",
+   "narrative": [
+    "Chan traces its origin to Bodhidharma, a foreign monk whom tradition calls the 28th Indian patriarch and the first patriarch of Chan in China. The story says he arrived in southern China by sea, travelled north, and passed his teaching to his disciple Huike (487–593), the second patriarch. Later legend adds that he spent years meditating facing a wall.",
+    "The earliest teachings attributed to Bodhidharma describe two ways of entering the path: through principle, realizing that all beings share the same true nature, and through practice, such as accepting circumstances, seeking nothing and keeping mindfulness in every activity. These ideas became lasting marks of Chan."
+   ],
+   "figures": [
+    ["Bodhidharma", "Traditional founder of Chan in China; a semi-legendary figure."],
+    ["Huike (487–593)", "Bodhidharma’s disciple, regarded as the second Chan patriarch."],
+    ["Later Chan historians", "Writers of lineage histories, such as the Jingde Record of the Transmission of the Lamp (1004), who shaped the traditional account."]
+   ],
+   "significance": "Bodhidharma became the symbol of Chan’s claim to a direct transmission from teacher to disciple, and of meditation as the heart of practice. Whatever the historical details, his figure gave Chan its sense of origin.",
+   "tradition": "The lineage of 28 Indian patriarchs from the Buddha to Bodhidharma, his meeting with Emperor Wu, and the nine years facing a wall are traditional accounts. The story of origins was well established by the tenth century.",
+   "documented": "Contemporary scholars regard much of the traditional history of early Chan, including many details about Bodhidharma, as later constructions. The earliest texts linked to Bodhidharma are known from manuscripts found at Dunhuang.",
+   "connections": [
+    ["../z07/story-06.html", "Z.07, story 6: The Emperor and the Monk", "Bodhidharma and Emperor Wu, told as a story."],
+    ["../z07/story-28.html", "Z.07, story 28: The Wall", "Bodhidharma’s wall-gazing meditation, told as a story."],
+    ["../z07/story-26.html", "Z.07, story 26: The Flower Sermon", "The traditional beginning of the mind-to-mind transmission."],
+    ["../../zen.html#z-07", "Z.07 — Zen Masters and Their Stories", "The stories of the masters across Zen history."]
+   ],
+   "refs": ["sep-chan", "ws-lamp", "wp-zen"]
+  },
+  {
+   "en": "Huineng and the Development of Chinese Chan",
+   "zh": "慧能與中國禪的發展",
+   "period": "7th – 8th century CE",
+   "place": "Tang dynasty China, from the monasteries of the north to Caoqi in the south",
+   "alt": "Ink sketch: Huineng, a young layman with a bundle of firewood on his back, listens outside a house where a man reads aloud from a scroll.",
+   "narrative": [
+    "In the seventh century Chan communities gathered around teachers such as Daoxin (580–651) and Hongren (601–674), whose “East Mountain” teaching stressed meditation. Tradition then tells of Huineng (638–713), a poor young man from the south who, according to the Platform Sutra, awakened on hearing the Diamond Sutra and later received Hongren’s transmission.",
+    "Huineng’s follower Shenhui argued that Huineng, not the northern teacher Shenxiu, was Hongren’s true successor, and set “sudden awakening” against what he called the gradual teaching of the north. Later Chan accepted Huineng as the sixth patriarch, and all surviving Chan lineages trace themselves to him. His teachings, recorded in the Platform Sutra, are the only Chinese work traditionally given the title of sutra."
+   ],
+   "figures": [
+    ["Hongren (601–674)", "Fifth patriarch in the traditional lineage; teacher of the East Mountain community."],
+    ["Huineng (638–713)", "The sixth patriarch of Chan tradition, central to all later lineages."],
+    ["Shenxiu (c. 606–706)", "Leading northern Chan teacher, later cast as the advocate of gradual cultivation."],
+    ["Shenhui (684–758)", "Huineng’s follower, who promoted Huineng as the sixth patriarch."]
+   ],
+   "significance": "With Huineng, Chan became a confident Chinese tradition that valued direct awakening over book learning. The debate between sudden and gradual paths shaped Chan, and later Korean and Japanese Zen, for centuries.",
+   "tradition": "The Platform Sutra tells how Huineng, an illiterate labourer, won the transmission through a verse contest and fled south with the robe and bowl of the patriarchs.",
+   "documented": "The Platform Sutra was compiled and revised after Huineng’s death, and scholars see its story as shaped by the disputes of later generations. Huineng himself is regarded as a semi-legendary but central figure.",
+   "connections": [
+    ["../z07/story-27.html", "Z.07, story 27: The Rice Mill", "Huineng at work in the monastery, told as a story."],
+    ["../z07/story-05.html", "Z.07, story 5: The Wind and the Flag", "Huineng and the two monks arguing about a banner."],
+    ["../z06-koan-experience.html", "Z.06 — The 48 koans", "The wind and the flag is also case 29 of The Gateless Gate."],
+    ["../../zen.html#z-02", "Z.02 — Foundational Teachings", "Sudden awakening and gradual cultivation are explored in Z.02."]
+   ],
+   "refs": ["sep-chan", "ws-platform", "wp-five"]
+  },
+  {
+   "en": "The Flourishing of Chan in the Tang and Song Dynasties",
+   "zh": "唐宋禪宗的興盛",
+   "period": "8th – 13th century CE",
+   "place": "Tang and Song dynasty China, especially the mountain monasteries of the south",
+   "alt": "Ink sketch: Chan monks hoe a vegetable garden and carry water in the fields below a mountain monastery, with misty peaks behind.",
+   "narrative": [
+    "In the Tang dynasty (618–907) Chan grew into a major movement. Teachers such as Mazu Daoyi (709–788) and his heirs became famous for lively, direct encounters with students, using shouts, gestures and everyday actions rather than explanations. Chan communities also joined meditation with daily work.",
+    "During the Huichang persecution of Buddhism (841–846), more than a quarter of a million monks and nuns were returned to lay life and thousands of monasteries were destroyed. The city-based, text-centred schools suffered most, while rural Chan communities survived and flourished. In the Song dynasty (960–1279) Chan gained religious and political prestige, and most public monasteries supported by the court were Chan monasteries. Collections of masters’ encounters, the “lamp records” and the koan collections, were compiled and read by monks and literati alike."
+   ],
+   "figures": [
+    ["Mazu Daoyi (709–788)", "Founder of the Hongzhou lineage, known for direct and sometimes startling teaching methods."],
+    ["Baizhang Huaihai (749–814)", "Mazu’s disciple, traditionally credited with a monastic rule for Chan communities."],
+    ["Linji Yixuan (d. 866)", "One of the most influential Chan teachers, famous for his sharp, iconoclastic style."],
+    ["Song compilers", "Editors of lamp records and koan collections, including The Gateless Gate (1228)."]
+   ],
+   "significance": "This period gave Chan its classic literature, its monastic institutions and its characteristic teaching style. The koans and stories collected then are still studied in Zen today.",
+   "tradition": "The recorded sayings and encounter dialogues present vivid scenes of masters and students. They were written down, edited and often expanded by later generations.",
+   "documented": "The persecution of 841–846, the growth of Chan monasteries under the Song, and the dates of the major collections are supported by historical records. Many details of individual encounters are literary tradition.",
+   "connections": [
+    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "The Gateless Gate, compiled in 1228, belongs to the Song koan literature."],
+    ["../z07/index.html", "Z.07 — Zen Masters and Their Stories", "Many of the stories are set among the Tang and Song masters."],
+    ["../../knowledge-graph.html#n=c%3Ateaching-story", "Teaching story, in the knowledge graph", "Stories used as a means of teaching, compared with Zen stories."]
+   ],
+   "refs": ["sep-chan", "ws-lamp"]
+  },
+  {
+   "en": "The Emergence of the Major Chan Schools",
+   "zh": "禪宗諸宗派的形成",
+   "period": "9th – 13th century CE",
+   "place": "Late Tang and Song dynasty China",
+   "alt": "Ink sketch: a Chan master seated on a raised chair in a monastery hall holds up a fly-whisk while rows of monks stand before him with palms joined.",
+   "narrative": [
+    "After the late Tang, Chan lineages were later grouped into the “five houses”: Guiyang, Linji, Caodong, Yunmen and Fayan. They were not separate sects at first, but family lines of teachers, each remembered for its own style. The Guiyang house was known for subtle images, the Linji house for shouts and blows, and the Caodong house for quiet sitting.",
+    "In the Song dynasty the Linji house became dominant, and the Guiyang, Fayan and Yunmen houses were gradually absorbed into it. Within Linji, two styles of koan practice developed: Dahui Zonggao (1089–1163) taught concentrating on the key phrase (huatou) of a koan, while the Caodong teacher Hongzhi Zhengjue (1091–1157) taught “silent illumination”, quiet sitting in which awareness is clear and open. The Caodong line continued and later reached Japan."
+   ],
+   "figures": [
+    ["Guishan Lingyou (771–853) and Yangshan Huiji", "Founders of the Guiyang house."],
+    ["Dongshan Liangjie (807–869)", "Founder of the Caodong house."],
+    ["Linji Yixuan (d. 866)", "Founder of the Linji house."],
+    ["Yunmen Wenyan (864–949) and Fayan Wenyi (885–958)", "Founders of the Yunmen and Fayan houses."],
+    ["Dahui Zonggao and Hongzhi Zhengjue", "Song masters associated with huatou practice and silent illumination."]
+   ],
+   "significance": "The five houses organized Chan’s lineages and styles. Linji and Caodong became the ancestors of the main Zen schools of Japan, Korea and Vietnam.",
+   "tradition": "The grouping into five houses, and later “five houses and seven schools”, is a retrospective scheme of Chan historians.",
+   "documented": "The teachers and their lineages are known from Song-dynasty records, but the neat division into houses simplifies a more fluid network of teachers and students.",
+   "connections": [
+    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "Koan practice developed within these Chan lineages."],
+    ["../../zen.html#z-06", "Z.06 — Koans and Inquiry", "Traditional koans, paradoxes and dialogues."],
+    ["../../knowledge-graph.html#n=c%3Az06-koans", "The 48 koans, in the knowledge graph", "The interactive koan experience of Z.06."]
+   ],
+   "refs": ["sep-chan", "wp-five"]
+  },
+  {
+   "en": "Transmission to Korea and Vietnam",
+   "zh": "禪傳入韓國與越南",
+   "period": "7th – 14th century CE",
+   "place": "The Korean peninsula and Vietnam",
+   "alt": "Ink sketch: Korean monks in grey robes walk up a stone path toward a mountain temple with curved tiled roofs, a stone pagoda and granite peaks behind.",
+   "narrative": [
+    "Buddhism reached Korea from China in the 4th century. Sŏn, the Korean form of Chan, arrived in the seventh century, and in the ninth century Korean monks who had studied with heirs of Mazu returned to found mountain communities, later known as the “nine mountain schools” of Sŏn. In the Goryeo dynasty, Jinul (1158–1210) worked to reconcile meditation with doctrinal study and introduced the practice of observing the key phrase of a koan (hwadu), which remains central to Korean Sŏn.",
+    "In Vietnam, Thiền is the Vietnamese name of Chan. Traditional accounts say an Indian monk, Vinītaruci, brought Chan there in the late 6th century, and that the Chinese monk Vô Ngôn Thông founded another line in the 9th century. Under the Trần dynasty, King Trần Nhân Tông (1258–1308) became a monk and founded the Trúc Lâm (“Bamboo Grove”) school, the first Thiền school regarded as distinctly Vietnamese."
+   ],
+   "figures": [
+    ["Doui (d. 825)", "Korean monk who studied in China and is regarded as an early patriarch of Sŏn."],
+    ["Jinul (1158–1210)", "Goryeo monk who harmonized Sŏn meditation and doctrinal study and promoted hwadu practice."],
+    ["Vinītaruci and Vô Ngôn Thông", "Traditional founders of early Thiền lineages in Vietnam."],
+    ["Trần Nhân Tông (1258–1308)", "Trần king who became a monk and founded the Trúc Lâm school."]
+   ],
+   "significance": "Chan became Korean Sŏn and Vietnamese Thiền, each with its own teachers, institutions and styles. These traditions later carried Zen to other parts of the world.",
+   "tradition": "The founding stories of the Vietnamese lineages, and some accounts of the nine mountain schools, come from later collections such as the Thiền uyển tập anh (c. 1337).",
+   "documented": "The arrival of Buddhism in Korea in the 4th century and of Sŏn in the 7th century, and Jinul’s life and writings, are well supported. Modern scholarship regards parts of the early Vietnamese lineage accounts as later constructions.",
+   "connections": [
+    ["../../knowledge-graph.html#n=c%3Az-01", "Z.01 in the knowledge graph", "The history of Zen across Asia."],
+    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "Hwadu practice in Korea works with the key phrase of a koan."],
+    ["../../zen.html#z-07", "Z.07 — Zen Masters and Their Stories", "Stories of the masters of the wider Zen tradition."]
+   ],
+   "refs": ["sep-kb", "sep-chan", "wp-seon", "wp-thien"]
+  },
+  {
+   "en": "The Transmission of Zen to Japan",
+   "zh": "禪傳入日本",
+   "period": "7th – 12th century CE",
+   "place": "Japan, in contact with Tang and Song China",
+   "alt": "Ink sketch: a monk in traveling robes steps ashore from a wooden sailing ship at a harbor, carrying a bundle of scrolls, greeted by Japanese monks.",
+   "narrative": [
+    "Buddhism reached Japan from the Korean peninsula in the 6th century. Meditation teachings arrived with it, long before Zen existed in Japan as a separate school. The Japanese monk Dōshō (629–700), who studied in Tang China, is linked in a much later history with Chan teachings. In 736 the Chinese monk Daoxuan came to Japan and taught doctrine, discipline and meditation.",
+    "Saichō (767–822), founder of Japanese Tendai, studied in China in 804–805 and included Chan elements in the curriculum of Mount Hiei. In the ninth century the Chinese monk Yikong taught at Danrin-ji in Kyoto, but his community did not last. The first attempt to found an independent Zen movement was the Daruma school of Nōnin in the late twelfth century, which met opposition and was later banned."
+   ],
+   "figures": [
+    ["Dōshō (629–700)", "Japanese monk who studied in Tang China and founded a meditation hall at Gangō-ji."],
+    ["Daoxuan (Dōsen, arrived 736)", "Chinese monk who taught meditation in Japan."],
+    ["Saichō (767–822)", "Founder of Tendai, who brought Chan elements into the training on Mount Hiei."],
+    ["Nōnin (late 12th century)", "Founder of the Daruma school, an early independent Zen movement."]
+   ],
+   "significance": "These early contacts prepared the ground. When Eisai and Dōgen later established Zen lineages, meditation and Chan ideas were already known within Japanese Buddhism.",
+   "tradition": "The link between Dōshō and Chan comes from the fourteenth-century Genkō shakusho, which reflects medieval memory rather than a seventh-century Zen lineage.",
+   "documented": "The travels of Japanese monks to Tang China and the arrival of Chinese teachers in Japan are recorded in historical sources. Independent Zen institutions appeared only in the Kamakura period.",
+   "connections": [
+    ["../../zen.html#z-01", "Z.01 — Origins and Evolution", "The Zen node for the history of the tradition."],
+    ["../../knowledge-graph.html#n=c%3Az-05", "Z.05 — Meditation and Zazen", "Meditation practice, carried to Japan before Zen became a separate school."]
+   ],
+   "refs": ["wp-jpzen", "sep-jpzen"]
+  },
+  {
+   "en": "Eisai, Dōgen and the Development of Japanese Zen",
+   "zh": "榮西、道元與日本禪的發展",
+   "period": "Late 12th – 13th century CE",
+   "place": "Kamakura-period Japan, and Song dynasty China",
+   "alt": "Ink sketch: an older monk tends tea plants in a temple garden while a younger monk writes with a brush on the veranda of a Japanese temple.",
+   "caption": "An imaginative pairing of Eisai and Dōgen. Eisai died in 1215, and Dōgen went to study at Eisai’s temple only in 1217, so the two are not recorded as having met.",
+   "narrative": [
+    "Eisai (1141–1215), a Tendai monk, travelled to China twice and returned in 1191 with teachings of the Linji line. He founded Shōfuku-ji in Hakata and, in 1202, Kennin-ji in Kyoto. He continued to combine Zen with Tendai and esoteric practice, and his essay Kōzen gokokuron (1198) argued that Zen discipline could help protect the nation. He is also credited with spreading the use of tea in Japan.",
+    "Dōgen (1200–1253) trained on Mount Hiei, then studied at Kennin-ji under Eisai’s successor Myōzen. In 1223 he went with Myōzen to Song China, where he trained under the Caodong master Rujing. After returning in 1227, he taught zazen, wrote the Shōbōgenzō, and later founded Eihei-ji. His successors, especially Keizan, spread Sōtō Zen through regional temples."
+   ],
+   "figures": [
+    ["Eisai (1141–1215)", "Credited with bringing the Linji (Rinzai) tradition to Japan."],
+    ["Myōzen (1184–1225)", "Eisai’s successor and Dōgen’s teacher, who travelled with him to China."],
+    ["Dōgen (1200–1253)", "Founder of the Sōtō school in Japan and author of the Shōbōgenzō."],
+    ["Rujing (1163–1228)", "Caodong master at Mount Tiantong who taught Dōgen."],
+    ["Keizan Jōkin (1264–1325)", "Dōgen’s successor who spread Sōtō widely in Japan."]
+   ],
+   "significance": "Eisai and Dōgen established the two main lines of Japanese Zen, Rinzai and Sōtō, on Song Chinese models. Dōgen’s writings became one of the most studied bodies of Zen thought.",
+   "tradition": "Later school histories present Eisai and Dōgen as founders of separate, pure lineages. Eisai’s own practice remained mixed with Tendai.",
+   "documented": "The dates of their travels, temples and writings are supported by historical records. Eisai died in 1215, two years before Dōgen came to Kennin-ji, so Dōgen was a student of Eisai’s successor, not of Eisai himself.",
+   "connections": [
+    ["../z07/story-29.html", "Z.07, story 29: Studying the Self", "A portrait of Dōgen’s teaching."],
+    ["../../knowledge-graph.html#n=c%3Az07-stories", "Z.07 stories, in the knowledge graph", "The illustrated story collection."],
+    ["../../zen.html#z-05", "Z.05 — Meditation and Zazen", "Zazen, the sitting meditation Dōgen taught."]
+   ],
+   "refs": ["wp-jpzen", "wp-eisai", "wp-dogen", "sep-jpzen"]
+  },
+  {
+   "en": "The Rinzai, Sōtō and Ōbaku Traditions",
+   "zh": "臨濟、曹洞與黃檗三宗",
+   "period": "13th – 19th century CE",
+   "place": "Medieval and early modern Japan",
+   "alt": "Ink sketch: a Chinese monk in Ming-style robes stands before the grand gate of a Japanese Zen temple while monks bow in welcome.",
+   "narrative": [
+    "Japanese Zen developed into three main schools. Rinzai, from the Chinese Linji line, became prominent under the warrior governments and in the “Five Mountains” system of great monasteries in Kamakura and Kyoto. Most surviving Rinzai lineages descend from Nanpo Shōmyō (1235–1308), through the line called Ōtōkan. In the Edo period, Hakuin (1686–1769) reformed Rinzai training and organized its koan curriculum.",
+    "Sōtō, from the Caodong line, spread widely through the countryside under Dōgen’s successors. It is known for shikantaza, “just sitting”, rather than a formal koan system. Ōbaku was founded by the Chinese monk Ingen, who arrived in Japan in 1654 and founded Manpuku-ji at Uji in 1661. It kept Ming Chinese customs, architecture and chanting, and was later recognized as a separate school."
+   ],
+   "figures": [
+    ["Nanpo Shōmyō (1235–1308)", "Founder of the Ōtōkan line of Japanese Rinzai."],
+    ["Hakuin Ekaku (1686–1769)", "Rinzai reformer who systematized koan training."],
+    ["Keizan Jōkin (1264–1325)", "Leader of Sōtō’s spread through regional Japan."],
+    ["Ingen Ryūki (1592–1673)", "Chinese founder of Ōbaku Zen in Japan."]
+   ],
+   "significance": "Rinzai, Sōtō and Ōbaku are the three schools of Japanese Zen today. Their different emphases, on koans, on just sitting, and on Chinese monastic forms, shaped how Zen was later understood abroad.",
+   "tradition": "Each school tells its history through lineage charts that link its teachers back to the Buddha through Bodhidharma.",
+   "documented": "The founding of temples, the patronage of the warrior governments and Ingen’s arrival in 1654 are historically documented. Lineage charts express religious succession more than a complete historical record.",
+   "connections": [
+    ["../z07/story-08.html", "Z.07, story 8: The Sound of One Hand", "A koan associated with Hakuin."],
+    ["../z07/story-03.html", "Z.07, story 3: Is That So?", "A story of Hakuin."],
+    ["../z06-koans.html", "Z.06 — Koans and Inquiry", "Koans, central to Rinzai training."],
+    ["../../knowledge-graph.html#n=c%3Az-05", "Z.05 — Meditation and Zazen", "Zazen and just sitting."]
+   ],
+   "refs": ["wp-jpzen", "sep-jpzen"]
+  },
+  {
+   "en": "The Global Transmission of Zen in the Modern Era",
+   "zh": "近代禪的全球傳播",
+   "period": "Late 19th century – present",
+   "place": "Japan, Korea, Vietnam, China, Europe and the Americas",
+   "alt": "Ink sketch: people from East and West, some in robes and some in plain clothes, sit together in meditation on cushions in a simple hall with a garden window.",
+   "narrative": [
+    "In the modern era Zen travelled far beyond East Asia. Shaku Sōen, a Japanese Rinzai teacher, spoke at the World’s Parliament of Religions in Chicago in 1893. His student D. T. Suzuki wrote many books in English and became the best-known interpreter of Zen in the West. Early teachers such as Nyogen Senzaki and Sokei-an taught sitting meditation in North America.",
+    "After the Second World War, Japanese teachers founded lasting practice communities abroad. Shunryū Suzuki founded the San Francisco Zen Center, and Taisen Deshimaru taught widely in Europe. Korean Sŏn teachers and Vietnamese Thiền teachers also reached the West; Thích Nhất Hạnh founded Plum Village in France. Zen also spread through books, poetry and the arts. The exchange went both ways: overseas communities translated texts and gave new roles to lay practitioners and women."
+   ],
+   "figures": [
+    ["Shaku Sōen (1860–1919)", "Rinzai teacher who spoke at the 1893 World’s Parliament of Religions."],
+    ["D. T. Suzuki (1870–1966)", "Writer who introduced Zen to many English-language readers."],
+    ["Shunryū Suzuki (1904–1971)", "Sōtō teacher and founder of the San Francisco Zen Center."],
+    ["Taisen Deshimaru (1914–1982)", "Sōtō teacher who established a large network in Europe."],
+    ["Thích Nhất Hạnh (1926–2022)", "Vietnamese Thiền teacher who founded Plum Village in France."]
+   ],
+   "significance": "Zen is now practised on every continent. Modern Zen includes monastic traditions in Asia and lay communities around the world, and it has become a subject of philosophy, psychology and the arts.",
+   "tradition": "Modern presentations often describe Zen as a timeless experience beyond religion and culture. Scholars have shown that these presentations were shaped by modern ideas, including claims about Japanese culture.",
+   "documented": "The dates of teachers, books and centres are well recorded. Historians also note that some Zen institutions supported Japanese nationalism and war before 1945, a history debated by scholars.",
+   "connections": [
+    ["../../zen.html#z-08", "Z.08 — Zen in Everyday Life", "Zen in ordinary activities, art and culture, including its modern forms."],
+    ["../../knowledge-graph.html#n=c%3Azen", "Zen, in the knowledge graph", "The Zen hub of this monograph."],
+    ["../z07/index.html", "Z.07 — Zen Masters and Their Stories", "Classic stories that modern Zen readers around the world still read."]
+   ],
+   "refs": ["wp-jpzen", "wp-us", "wp-vn", "sep-jpzen"]
+  }
+ ]
+}

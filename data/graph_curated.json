@@ -2380,6 +2380,20 @@
      "Zen Masters and Their Stories"
     ]
    ]
+  },
+  {
+   "id": "z01-timeline",
+   "label": "Z.01 — Origins and Evolution: illustrated historical timeline",
+   "anchor": "zen/z01/index.html",
+   "term": "Origins and Evolution",
+   "people": [],
+   "text": "The illustrated timeline in Zen node Z.01: 12 milestones from the Indian Buddhist origins and the meditation tradition of dhyāna, through the coming of Buddhism to China, Bodhidharma and Huineng, the Tang and Song flourishing and the five houses of Chan, the spread to Korea, Vietnam and Japan, Eisai and Dōgen, the Rinzai, Sōtō and Ōbaku schools, and the global spread of Zen in the modern era. Each milestone has an ink-sketch illustration, an editorial narrative, and a distinction between traditional lineage accounts and documented history. Editorial content.",
+   "sub": "Zen interactive experience",
+   "aliases": [
+    "禪宗源流",
+    "Zen history",
+    "Zen timeline"
+   ]
   }
  ],
  "relations": [
@@ -4538,6 +4552,68 @@
    "why": "The stories are set across the history of the tradition, from the Buddha and Bodhidharma through Huineng in Tang China to Hakuin and Ryōkan in Japan, the development traced in Z.01 — Origins and Evolution.",
    "ref": "zen.html#z-01",
    "l": "masters across Zen history"
+  },
+  {
+   "s": "c:z01-timeline",
+   "t": "c:z-01",
+   "k": "part",
+   "why": "The illustrated historical timeline is the interactive experience of Zen node Z.01 — Origins and Evolution, reached from the node's Interactive experiences part.",
+   "ref": "zen.html#z-01-interactive-slot"
+  },
+  {
+   "s": "c:z01-timeline",
+   "t": "c:z07-stories",
+   "k": "relates",
+   "why": "The timeline links to the Z.07 stories of Bodhidharma, Huineng, Dōgen and Hakuin instead of retelling them.",
+   "ref": "zen/z01/milestone-04.html",
+   "l": "illustrated by the stories of"
+  },
+  {
+   "s": "c:z01-timeline",
+   "t": "c:z06-koans",
+   "k": "relates",
+   "why": "The Song-dynasty flourishing of Chan produced the koan collections, including The Gateless Gate (1228) presented in Z.06.",
+   "ref": "zen/z01/milestone-06.html",
+   "l": "background to"
+  },
+  {
+   "s": "c:z01-timeline",
+   "t": "c:z-05",
+   "k": "relates",
+   "why": "The timeline begins with the Indian meditation tradition of dhyāna, from which the name Chan and Zen comes, the practice explored in Z.05 — Meditation and Zazen.",
+   "ref": "zen/z01/milestone-01.html",
+   "l": "history of the practice of"
+  },
+  {
+   "s": "c:z01-timeline",
+   "t": "c:samadhi",
+   "k": "relates",
+   "why": "Meditative absorption (samadhi, dhyāna) is part of the Indian Buddhist meditation traditions at the start of the timeline.",
+   "ref": "zen/z01/milestone-01.html",
+   "l": "meditation traditions"
+  },
+  {
+   "s": "c:z01-timeline",
+   "t": "c:taoism",
+   "k": "relates",
+   "why": "When Buddhism was translated into Chinese, translators borrowed Daoist terms; the timeline presents this as historical and linguistic background, not shared doctrine.",
+   "ref": "zen/z01/milestone-03.html",
+   "l": "historical and linguistic background"
+  },
+  {
+   "s": "c:z01-timeline",
+   "t": "c:z-02",
+   "k": "relates",
+   "why": "Mahāyāna ideas such as emptiness, Buddha-nature and nonduality, and the debate on sudden and gradual awakening, entered Zen's history and are explored in Z.02 — Foundational Teachings.",
+   "ref": "zen/z01/milestone-02.html",
+   "l": "historical setting of the teachings of"
+  },
+  {
+   "s": "c:z01-timeline",
+   "t": "c:direct-experience",
+   "k": "parallel",
+   "why": "Editorial comparison: Chan presented itself as a direct transmission of awakening from teacher to disciple, set beside direct spiritual experience in this book.",
+   "ref": "zen/z01/milestone-04.html"
   }
  ]
 }
